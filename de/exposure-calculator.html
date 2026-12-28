@@ -1,0 +1,119 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Belichtungsrechner: EV, Blende, Verschlusszeit und ISO</title>
+<meta name="description" content="Kostenloser Belichtungsrechner: EV in Verschlusszeit oder Blende umrechnen, bei jeder ISO, mit gleichwertigen Belichtungen und Sunny-16-Vorgabe. Offline.">
+<meta name="apple-itunes-app" content="app-id=6837139467">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="Belichtungsrechner: EV, Blende, Verschlusszeit und ISO"><meta property="og:description" content="Kostenloser Belichtungsrechner: EV in Verschlusszeit oder Blende umrechnen, bei jeder ISO, mit gleichwertigen Belichtungen und Sunny-16-Vorgabe. Offline.">
+<meta property="og:url" content="https://scottzhu.com/luxmark-site/de/exposure-calculator.html"><meta property="og:image" content="https://scottzhu.com/luxmark-site/shot.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Belichtungsrechner: EV, Blende, Verschlusszeit und ISO">
+<meta name="twitter:description" content="Kostenloser Belichtungsrechner: EV in Verschlusszeit oder Blende umrechnen, bei jeder ISO, mit gleichwertigen Belichtungen und Sunny-16-Vorgabe. Offline."><meta name="twitter:image" content="https://scottzhu.com/luxmark-site/shot.png">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/luxmark-site/de/exposure-calculator.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/luxmark-site/exposure-calculator.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/luxmark-site/de/exposure-calculator.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/luxmark-site/es/exposure-calculator.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/luxmark-site/fr/exposure-calculator.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/luxmark-site/ja/exposure-calculator.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/luxmark-site/ko/exposure-calculator.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/luxmark-site/zh-hans/exposure-calculator.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/luxmark-site/zh-hant/exposure-calculator.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/luxmark-site/exposure-calculator.html"><meta property="og:locale" content="de_DE"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="ko_KR"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="zh_TW"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Belichtungsrechner", "url": "https://scottzhu.com/luxmark-site/de/exposure-calculator.html", "description": "EV bei jeder ISO in Verschlusszeit oder Blende umrechnen, mit gleichwertigen Belichtungen und einer Sunny-16-Vorgabe.", "applicationCategory": "PhotographyApplication", "operatingSystem": "Any", "browserRequirements": "Erfordert JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type":"Person","name":"Scott Zhu","alternateName":"建慧 朱","url":"https://scottzhu.com/","sameAs":["https://apps.apple.com/us/developer/id1037626265"]}, "inLanguage": "de"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "de", "mainEntity": [{"@type": "Question", "name": "Was ist EV in der Fotografie?", "acceptedAnswer": {"@type": "Answer", "text": "EV (Lichtwert, englisch Exposure Value) ist eine einzige Zahl dafür, wie hell eine Szene ist. EV 15 ist helle Sonne, EV 12 ist bedeckter Himmel. Jeder Schritt von 1 EV ist eine Blendenstufe: doppelt oder halb so viel Licht."}}, {"@type": "Question", "name": "Gilt der EV hier für ISO 100?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Das EV-Feld ist EV100, der Lichtwert der Szene bei ISO 100, so wie Belichtungsmesser und EV-Tabellen ihn angeben. Eine andere ISO ändert die Verschlusszeit oder die Blende, nicht den EV der Szene."}}, {"@type": "Question", "name": "Warum passt die Verschlusszeit nicht zu einer Zeit an meiner Kamera?", "acceptedAnswer": {"@type": "Answer", "text": "Der Rechner zeigt die nächste markierte Drittelstufe, etwa 1/125 oder 1/250, und darunter den exakten Wert. Bei älteren Kameras mit nur ganzen Stufen musst du eventuell auf die nächste vorhandene Zeit runden."}}, {"@type": "Question", "name": "Woher weiß ich den EV meiner Szene?", "acceptedAnswer": {"@type": "Answer", "text": "Nimm die Szenenvorgaben für einen groben Wert oder miss ihn. Ein Belichtungsmesser oder die App Luxmark auf dem iPhone liest den EV direkt aus der Szene."}}]}</script>
+</head><body><main>
+<nav><a href="./">Luxmark</a><a href="exposure-calculator.html">Belichtung</a><a href="reciprocity-calculator.html">Schwarzschild</a><a href="nd-filter-calculator.html">ND-Filter</a><a href="sunny-16-rule.html">Sunny 16</a><a href="../support">Support</a></nav>
+<p class="k">Kostenloses Werkzeug · läuft im Browser</p>
+<h1>Belichtungsrechner</h1>
+<p>Rechne einen EV in die Verschlusszeit oder Blende um, die du bei beliebiger ISO an der Kamera einstellst, oder ermittle den EV deiner Einstellungen. Alles läuft auf dieser Seite; nichts wird irgendwohin gesendet.</p>
+
+<form class="tool" id="calc" onsubmit="return false">
+<fieldset><legend>Gesucht</legend><div class="seg">
+<label><input type="radio" name="solve" value="shutter" checked> Verschlusszeit</label>
+<label><input type="radio" name="solve" value="aperture"> Blende</label>
+<label><input type="radio" name="solve" value="ev"> EV</label></div></fieldset>
+<label for="scene">Szene (setzt den EV)</label>
+<select id="scene"><option value="">Typische Szene wählen …</option>
+<option value="16">Helle Sonne auf Sand oder Schnee · EV 16</option><option value="15">Helle Sonne, harte Schatten · EV 15</option>
+<option value="14">Diesige Sonne, weiche Schatten · EV 14</option><option value="13">Hell bewölkt, keine Schatten · EV 13</option>
+<option value="12">Bedeckt oder offener Schatten · EV 12</option><option value="11">Stark bedeckt · EV 11</option>
+<option value="8">Helles Geschäft oder Büro · EV 8</option><option value="6">Wohnung abends · EV 6</option>
+<option value="5">Beleuchtete Straße bei Nacht · EV 5</option><option value="-3">Landschaft bei Vollmond · EV −3</option></select>
+<div class="grid">
+<div><label for="ev">EV (bei ISO 100)</label><input id="ev" type="number" inputmode="decimal" step="0.1" min="-10" max="22" value="15"></div>
+<div><label for="iso">ISO</label><select id="iso"></select></div>
+<div><label for="ap">Blende</label><select id="ap"></select></div>
+<div><label for="sh">Verschlusszeit</label><select id="sh"></select></div></div>
+<button type="button" id="s16">Sunny-16-Vorgabe</button>
+<div class="out" aria-live="polite"><p class="big" id="res">–</p><p id="detail"></p></div>
+</form>
+
+<h2>Gleichwertige Belichtungen</h2>
+<p>Dieselbe Lichtmenge bei jeder ganzen Blendenstufe, für deinen EV und deine ISO.</p>
+<table><thead><tr><th scope="col">Blende</th><th scope="col">Verschlusszeit</th></tr></thead><tbody id="eq"></tbody></table>
+
+<h2>So funktioniert es</h2>
+<p>Wähle, was du suchst. Für eine Verschlusszeit stellst du den EV der Szene, die ISO deines Films oder Sensors und die gewünschte Blende ein; das Feld Verschlusszeit wird für dich ausgefüllt. Für eine Blende stellst du stattdessen die Verschlusszeit ein. Für den EV einer bereits gemessenen Szene gibst du Blende, Verschlusszeit und ISO ein, die dein Belichtungsmesser angezeigt hat.</p>
+<p>Wenn du den EV nicht kennst, liefern die Szenenvorgaben aus den klassischen Belichtungstabellen einen Ausgangspunkt. Sie sind grob: Eine sonnige Straße kann im Freien EV 15 haben und im Schatten eines Gebäudes EV 12. Miss also, wenn es darauf ankommt.</p>
+<p>Die <strong>Sunny-16-Vorgabe</strong> setzt EV 15 und f/16. Die Verschlusszeit ergibt sich dann zu etwa 1/ISO: 1/125 bei Film mit ISO 100, 1/400 bei ISO 400. Das ist die <a href="sunny-16-rule.html">Sunny-16-Regel</a>.</p>
+<h2>Was die Zahlen bedeuten</h2>
+<p><strong>EV</strong> (Lichtwert) beschreibt das Licht in der Szene. Diese Seite nutzt EV100, den Wert bei ISO 100, genau wie Belichtungsmesser und EV-Tabellen. Ein EV ist eine Blendenstufe: EV 14 hat halb so viel Licht wie EV 15.</p>
+<p>Die Formel lautet EV = log₂(N² ÷ t) − log₂(ISO ÷ 100), wobei N die Blendenzahl und t die Zeit in Sekunden ist. Die ISO verdoppeln, die Blende um eine Stufe öffnen oder die Zeit verdoppeln ergibt jeweils eine Stufe mehr Belichtung.</p>
+<p>Die Ergebnisse rasten auf die nächste markierte Drittelstufe ein (1/125, 1/160, 1/200; f/5.6, f/6.3, f/7.1), damit du sie wirklich einstellen kannst; der exakte Wert steht darunter. Zeiten über 30 Sekunden werden als Bulb-Zeit wie 2′ 08″ angezeigt. Bei Langzeitbelichtungen auf Film korrigiere zusätzlich den <a href="reciprocity-calculator.html">Schwarzschild-Effekt</a>, und wenn du einen ND-Filter nutzt, sieh dir den <a href="nd-filter-calculator.html">ND-Filter-Rechner</a> an.</p>
+<p>Lux wird für eine durchschnittliche Szene angezeigt, mit der Messkonstante, die auch die App Luxmark verwendet (2,5 × 2<sup>EV</sup>). Das ist ein grober Richtwert, keine Lichtmessung.</p>
+
+<h2>Häufige Fragen</h2>
+<h3>Was ist EV in der Fotografie?</h3>
+<p>EV (Lichtwert, englisch Exposure Value) ist eine einzige Zahl dafür, wie hell eine Szene ist. EV 15 ist helle Sonne, EV 12 ist bedeckter Himmel. Jeder Schritt von 1 EV ist eine Blendenstufe: doppelt oder halb so viel Licht.</p>
+<h3>Gilt der EV hier für ISO 100?</h3>
+<p>Ja. Das EV-Feld ist EV100, der Lichtwert der Szene bei ISO 100, so wie Belichtungsmesser und EV-Tabellen ihn angeben. Eine andere ISO ändert die Verschlusszeit oder die Blende, nicht den EV der Szene.</p>
+<h3>Warum passt die Verschlusszeit nicht zu einer Zeit an meiner Kamera?</h3>
+<p>Der Rechner zeigt die nächste markierte Drittelstufe, etwa 1/125 oder 1/250, und darunter den exakten Wert. Bei älteren Kameras mit nur ganzen Stufen musst du eventuell auf die nächste vorhandene Zeit runden.</p>
+<h3>Woher weiß ich den EV meiner Szene?</h3>
+<p>Nimm die Szenenvorgaben für einen groben Wert oder miss ihn. Ein Belichtungsmesser oder die App Luxmark auf dem iPhone liest den EV direkt aus der Szene.</p>
+
+<div class="cta"><h2>Die volle Version fürs iPhone</h2>
+<p>Für diesen Rechner musst du den EV kennen. Luxmark misst ihn: Richte dein iPhone auf das Motiv, und es zeigt die einzustellende Verschlusszeit oder Blende, mit derselben Rechnung wie diese Seite. Der Belichtungsmesser ist kostenlos, mit einem kleinen Werbebanner. Luxmark Pro, ein Einmalkauf, bringt Spotmessung, Filmsorten mit Schwarzschild-Korrektur, ND-Filter und ein Belichtungsprotokoll.</p>
+<p><a class="btn" href="https://apps.apple.com/app/id6837139467?ct=web-luxmark-de">Luxmark im App Store laden</a></p></div>
+<footer>© 2026 Scott Zhu (Entwicklername im App Store: 建慧 朱) · <a href="../privacy">Datenschutz</a> · <a href="../support">Support</a> · <a href="https://scottzhu.com/apps.html">Weitere Apps</a><!--langs--><br><span class="langs"><a href="../exposure-calculator.html" hreflang="en" lang="en">English</a> · <span lang="de" aria-current="page">Deutsch</span> · <a href="../es/exposure-calculator.html" hreflang="es" lang="es">Español</a> · <a href="../fr/exposure-calculator.html" hreflang="fr" lang="fr">Français</a> · <a href="../ja/exposure-calculator.html" hreflang="ja" lang="ja">日本語</a> · <a href="../ko/exposure-calculator.html" hreflang="ko" lang="ko">한국어</a> · <a href="../zh-hans/exposure-calculator.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-hant/exposure-calculator.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></span><!--/langs--></footer></main>
+<script src="../tools.js"></script>
+<script>
+(function () {
+  var L = window.Lux, $ = function (id) { return document.getElementById(id); };
+  function fill(sel, values, label, pick) {
+    values.forEach(function (v) { var o = document.createElement("option"); o.value = v; o.textContent = label(v); if (v === pick) o.selected = true; sel.appendChild(o); });
+  }
+  fill($("iso"), L.ISOS, String, 100);
+  fill($("ap"), L.APERTURES, L.apertureLabel, 16);
+  fill($("sh"), L.SHUTTERS, L.shutterLabel, 1 / 125);
+  function exact(t) { return t >= 1 ? (+t.toPrecision(3)).toLocaleString("de-DE") + " s" : "1/" + (+(1 / t).toPrecision(3)).toLocaleString("de-DE") + " s"; }
+  function speed(t) {
+    if (t < 1 / 8000 / 1.26) return "kürzer als 1/8000";
+    return t > 31 ? "B " + L.longLabel(t) : L.shutterLabel(L.nearest(t, L.SHUTTERS));
+  }
+  function mode() { return document.querySelector("input[name=solve]:checked").value; }
+  function update() {
+    var m = mode(), iso = +$("iso").value, ev = parseFloat($("ev").value), n = +$("ap").value, t = +$("sh").value;
+    $("ev").disabled = m === "ev"; $("ap").disabled = m === "aperture"; $("sh").disabled = m === "shutter";
+    $("scene").disabled = m === "ev";
+    if (m === "ev") { ev = L.ev100(n, t, iso); $("ev").value = ev.toFixed(1); }
+    if (!isFinite(ev)) { $("res").textContent = "EV eingeben"; $("detail").textContent = ""; $("eq").innerHTML = ""; return; }
+    if (m === "shutter") {
+      t = L.seconds(ev, n, iso);
+      $("res").textContent = speed(t) + " bei " + L.apertureLabel(n);
+      $("detail").textContent = "Exakt: " + exact(t) + " · ISO " + iso + " · EV " + ev.toFixed(1) + (t > 31 ? " · länger als 30 s, Bulb verwenden" : "");
+      var near = L.nearest(t, L.SHUTTERS); if (t <= 30 && Math.abs(Math.log2(near / t)) < 0.2) $("sh").value = String(near);
+    } else if (m === "aperture") {
+      n = L.aperture(ev, t, iso);
+      var snapped = L.nearest(n, L.APERTURES), out = Math.log2(1 / n) > 1 / 3 ? "offener als f/1.0" : Math.log2(n / 32) > 1 / 3 ? "kleiner als f/32" : "";
+      $("res").textContent = (out || L.apertureLabel(snapped)) + " bei " + L.shutterLabel(t);
+      $("detail").textContent = "Exakt: f/" + n.toFixed(2) + " · ISO " + iso + " · EV " + ev.toFixed(1) + (out ? " · Verschlusszeit oder ISO ändern" : "");
+      if (!out) $("ap").value = String(snapped);
+    } else {
+      $("res").textContent = "EV " + ev.toFixed(1);
+      $("detail").textContent = L.apertureLabel(n) + " bei " + L.shutterLabel(t) + ", ISO " + iso;
+    }
+    $("detail").textContent += " · etwa " + Math.round(L.lux(ev)).toLocaleString("de-DE") + " Lux";
+    var rows = "";
+    L.FULL_APERTURES.forEach(function (a) { rows += "<tr><td>" + L.apertureLabel(a) + "</td><td>" + speed(L.seconds(ev, a, iso)) + "</td></tr>"; });
+    $("eq").innerHTML = rows;
+  }
+  $("scene").addEventListener("change", function () { if (this.value !== "") { $("ev").value = this.value; update(); } });
+  $("s16").addEventListener("click", function () {
+    document.querySelector("input[value=shutter]").checked = true; $("ev").value = "15"; $("ap").value = "16"; $("scene").value = "15"; update();
+  });
+  ["ev", "iso", "ap", "sh"].forEach(function (id) { $(id).addEventListener("input", update); $(id).addEventListener("change", update); });
+  document.querySelectorAll("input[name=solve]").forEach(function (r) { r.addEventListener("change", update); });
+  update();
+})();
+</script></body></html>

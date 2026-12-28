@@ -1,0 +1,79 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>상반칙 불궤 계산기 | 필름 장노출</title>
+<meta name="description" content="무료 상반칙 불궤 계산기. 측광 시간을 넣고 HP5, FP4, Delta, Tri-X, T-Max 100, Acros II를 고르면 보정된 장노출 시간을 알려 줍니다.">
+<meta name="apple-itunes-app" content="app-id=6837139467">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="상반칙 불궤 계산기 | 필름 장노출"><meta property="og:description" content="무료 상반칙 불궤 계산기. 측광 시간을 넣고 HP5, FP4, Delta, Tri-X, T-Max 100, Acros II를 고르면 보정된 장노출 시간을 알려 줍니다.">
+<meta property="og:url" content="https://scottzhu.com/luxmark-site/ko/reciprocity-calculator.html"><meta property="og:image" content="https://scottzhu.com/luxmark-site/shot.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="상반칙 불궤 계산기 | 필름 장노출">
+<meta name="twitter:description" content="무료 상반칙 불궤 계산기. 측광 시간을 넣고 HP5, FP4, Delta, Tri-X, T-Max 100, Acros II를 고르면 보정된 장노출 시간을 알려 줍니다."><meta name="twitter:image" content="https://scottzhu.com/luxmark-site/shot.png">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/luxmark-site/ko/reciprocity-calculator.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/luxmark-site/reciprocity-calculator.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/luxmark-site/de/reciprocity-calculator.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/luxmark-site/es/reciprocity-calculator.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/luxmark-site/fr/reciprocity-calculator.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/luxmark-site/ja/reciprocity-calculator.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/luxmark-site/ko/reciprocity-calculator.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/luxmark-site/zh-hans/reciprocity-calculator.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/luxmark-site/zh-hant/reciprocity-calculator.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/luxmark-site/reciprocity-calculator.html"><meta property="og:locale" content="ko_KR"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="zh_TW"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "상반칙 불궤 계산기", "url": "https://scottzhu.com/luxmark-site/ko/reciprocity-calculator.html", "description": "Ilford, Kodak, Fujifilm 필름 11종의 장노출 측광값을 제조사 공개 데이터로 상반칙 불궤 보정합니다.", "applicationCategory": "PhotographyApplication", "operatingSystem": "Any", "browserRequirements": "JavaScript 필요", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type":"Person","name":"Scott Zhu","alternateName":"建慧 朱","url":"https://scottzhu.com/","sameAs":["https://apps.apple.com/us/developer/id1037626265"]}, "inLanguage": "ko"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ko", "mainEntity": [{"@type": "Question", "name": "상반칙 불궤 보정은 언제 필요한가요?", "acceptedAnswer": {"@type": "Answer", "text": "대부분의 필름은 측광 시간이 약 1초를 넘으면 필요합니다. Fujifilm Acros II는 120초까지 보정이 필요 없습니다."}}, {"@type": "Question", "name": "수치는 어디에서 나온 것인가요?", "acceptedAnswer": {"@type": "Answer", "text": "제조사 기술 자료에서 나왔습니다. Ilford는 필름마다 지수 하나(보정 시간 = 측광 시간의 p제곱)를, Kodak Tri-X 400, Kodak T-Max 100, Fujifilm Acros II는 공개된 표를 로그 눈금으로 보간해 씁니다."}}, {"@type": "Question", "name": "ND 필터 스톱은 보정 전에 더하나요, 후에 더하나요?", "acceptedAnswer": {"@type": "Answer", "text": "보정 전입니다. 먼저 측광 시간에 ND 필터를 더한 다음, 그 결과를 필름에 맞게 보정하세요. 이 사이트의 ND 필터 계산기가 두 가지를 모두 해 줍니다."}}, {"@type": "Question", "name": "보정은 정확한가요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 제조사 데이터는 출발점일 뿐이며 현상, 온도, 장면에 따라 달라집니다. 중요한 컷은 1스톱 길게 브라케팅하세요."}}]}</script>
+</head><body><main>
+<nav><a href="./">Luxmark</a><a href="exposure-calculator.html">노출</a><a href="reciprocity-calculator.html">상반칙 불궤</a><a href="nd-filter-calculator.html">ND 필터</a><a href="sunny-16-rule.html">써니 16</a><a href="../support">지원</a></nav>
+<p class="k">무료 도구 · 브라우저에서 작동</p>
+<h1>상반칙 불궤 계산기</h1>
+<p>노출계가 알려 준 시간을 넣고 필름을 고르세요. Luxmark 앱과 같은 필름별 데이터로 실제로 노출해야 할 시간을 알려 줍니다.</p>
+
+<form class="tool" onsubmit="return false">
+<label for="film">필름</label><select id="film"></select>
+<label for="t">측광 시간</label>
+<input id="t" type="text" inputmode="decimal" value="10" aria-describedby="thelp" autocomplete="off">
+<p class="note" id="thelp">초 단위 숫자, 1/2 같은 분수, 또는 2m이나 1:30 같은 분 단위로 입력하세요.</p>
+<div class="out" aria-live="polite"><p class="big" id="res">–</p><p id="detail"></p></div>
+</form>
+
+<h2 id="tabh">보정표</h2>
+<table aria-labelledby="tabh"><thead><tr><th scope="col">측광값</th><th scope="col">노출 시간</th><th scope="col">추가 스톱</th></tr></thead><tbody id="tab"></tbody></table>
+
+<h2>사용 방법</h2>
+<ol><li>쓰려는 조리개로 장면을 측광하세요. ND 필터를 쓴다면 필터를 끼운 상태의 시간을 쓰세요(<a href="nd-filter-calculator.html">ND 필터 계산기</a>로 둘 다 더할 수 있습니다).</li>
+<li>넣어 둔 필름을 고르고 측광 시간을 입력하세요.</li>
+<li>릴리즈와 타이머를 써서 벌브로 보정된 시간만큼 노출하세요.</li></ol>
+<p>시간을 늘릴 수 없다면 대신 「추가 스톱」만큼 조리개를 여세요. 예를 들어 HP5 Plus에서 측광값 10초는 약 20초, 즉 1스톱 더 필요하므로 10초를 유지하고 f/16에서 f/11로 열어도 됩니다.</p>
+<h2>공식</h2>
+<p>Ilford는 필름마다 지수 p 하나를 공개합니다. 측광 시간이 1초를 넘으면 보정 시간 = 측광 시간<sup>p</sup>입니다. 여기서 쓰는 지수는 HP5 Plus 1.31, FP4 Plus 1.26, Delta 100 1.26, Delta 400 1.41, Delta 3200 1.33, Pan F Plus 1.33, SFX 200 1.43, XP2 Super 1.31입니다.</p>
+<p>Kodak과 Fujifilm은 대신 표를 공개하며, 계산기는 점 사이를 로그–로그 눈금으로 보간합니다.</p>
+<ul><li>Kodak Tri-X 400: 1초 → 2초, 10초 → 50초, 100초 → 1200초.</li>
+<li>Kodak T-Max 100: 1초 → 1.26초, 10초 → 15초, 100초 → 200초.</li>
+<li>Fujifilm Acros II: 120초까지 보정 없음, 이후 1000초까지 +½스톱.</li></ul>
+<p>표의 마지막 점을 넘어서면 앱과 마찬가지로 마지막 구간의 기울기를 그대로 이어 갑니다. 아주 긴 외삽 시간은 추정치로 보세요. 「추가 스톱」 열은 log₂(보정 시간 ÷ 측광 시간)입니다. 배경 설명, 차트, 계산 예시는 <a href="../reciprocity-failure-calculator.html">상반칙 불궤 가이드(영어)</a>를 읽어 보세요.</p>
+
+<h2>자주 묻는 질문</h2>
+<h3>상반칙 불궤 보정은 언제 필요한가요?</h3>
+<p>대부분의 필름은 측광 시간이 약 1초를 넘으면 필요합니다. Fujifilm Acros II는 120초까지 보정이 필요 없습니다.</p>
+<h3>수치는 어디에서 나온 것인가요?</h3>
+<p>제조사 기술 자료에서 나왔습니다. Ilford는 필름마다 지수 하나(보정 시간 = 측광 시간의 p제곱)를, Kodak Tri-X 400, Kodak T-Max 100, Fujifilm Acros II는 공개된 표를 로그 눈금으로 보간해 씁니다.</p>
+<h3>ND 필터 스톱은 보정 전에 더하나요, 후에 더하나요?</h3>
+<p>보정 전입니다. 먼저 측광 시간에 ND 필터를 더한 다음, 그 결과를 필름에 맞게 보정하세요. <a href="nd-filter-calculator.html">ND 필터 계산기</a>가 두 가지를 모두 해 줍니다.</p>
+<h3>보정은 정확한가요?</h3>
+<p>아니요. 제조사 데이터는 출발점일 뿐이며 현상, 온도, 장면에 따라 달라집니다. 중요한 컷은 1스톱 길게 브라케팅하세요.</p>
+
+<div class="cta"><h2>iPhone에서 정식 버전 사용하기</h2>
+<p>Luxmark는 iPhone 카메라로 장면을 측광하고 이 보정을 자동으로 적용합니다. 1회 구매인 Luxmark Pro에서 이 11종 필름 중 하나를 고르면 공칭 감도를 설정하고, 1~20스톱 ND 필터를 더해 보정된 벌브 시간을 보여 주거나 셔터 우선에서 조리개를 엽니다. 노출계 자체는 무료이며, 각 Pro 기능은 3번 무료로 써 볼 수 있습니다.</p>
+<p><a class="btn" href="https://apps.apple.com/app/id6837139467?ct=web-luxmark-ko">App Store에서 Luxmark 다운로드</a></p></div>
+<footer>© 2026 Scott Zhu (App Store 개발자 이름: 建慧 朱) · <a href="../privacy">개인정보 처리방침</a> · <a href="../support">지원</a> · <a href="https://scottzhu.com/apps.html">다른 앱</a><!--langs--><br><span class="langs"><a href="../reciprocity-calculator.html" hreflang="en" lang="en">English</a> · <a href="../de/reciprocity-calculator.html" hreflang="de" lang="de">Deutsch</a> · <a href="../es/reciprocity-calculator.html" hreflang="es" lang="es">Español</a> · <a href="../fr/reciprocity-calculator.html" hreflang="fr" lang="fr">Français</a> · <a href="../ja/reciprocity-calculator.html" hreflang="ja" lang="ja">日本語</a> · <span lang="ko" aria-current="page">한국어</span> · <a href="../zh-hans/reciprocity-calculator.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-hant/reciprocity-calculator.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></span><!--/langs--></footer></main>
+<script src="../tools.js"></script>
+<script>
+(function () {
+  var L = window.Lux, $ = function (id) { return document.getElementById(id); };
+  L.FILMS.forEach(function (f) { var o = document.createElement("option"); o.value = f.id; o.textContent = f.name + " (ISO " + f.iso + ")"; $("film").appendChild(o); });
+  function fmt(t) { return t < 1 ? "1/" + Math.round(1 / t) + "초" : t < 60 ? (+t.toPrecision(3)) + "초" : L.longLabel(t); }
+  function stops(a, b) { var s = Math.log2(b / a); return s < 0.05 ? "없음" : "+" + s.toFixed(1); }
+  function update() {
+    var f = L.film($("film").value), t = L.parseTime($("t").value);
+    var rows = "";
+    [1, 2, 4, 8, 15, 30, 60, 120, 240, 480].forEach(function (m) { var c = L.corrected(f, m); rows += "<tr><td>" + fmt(m) + "</td><td>" + fmt(c) + "</td><td>" + stops(m, c) + "</td></tr>"; });
+    $("tab").innerHTML = rows;
+    if (!(t > 0)) { $("res").textContent = "시간을 입력하세요"; $("detail").textContent = "예: 10, 1/2, 2m, 1:30"; $("t").setAttribute("aria-invalid", "true"); return; }
+    $("t").removeAttribute("aria-invalid");
+    var c = L.corrected(f, t);
+    $("res").textContent = fmt(c) + " 노출";
+    $("detail").textContent = f.name + ", 측광값 " + fmt(t) + (c / t < 1.035 ? " · 보정 필요 없음" : " · 측광값보다 " + stops(t, c).slice(1) + "스톱 더(" + (+c.toFixed(1)) + "초)");
+  }
+  $("film").addEventListener("change", update); $("t").addEventListener("input", update);
+  update();
+})();
+</script></body></html>

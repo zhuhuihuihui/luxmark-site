@@ -90,10 +90,19 @@
   }
 
   function ndSeconds(base, stops) { return base * Math.pow(2, stops); }
+  // UI strings for the translated pages, keyed by <html lang>; English is the fallback.
+  var LANG = (typeof document !== "undefined" && document.documentElement.lang) || "en";
+  var ND_TEXT = {
+    en: ["No filter", " stop", " stops", "."], de: ["Kein Filter", " Blendenstufe", " Blendenstufen", ","],
+    es: ["Sin filtro", " paso", " pasos", ","], fr: ["Sans filtre", " IL", " IL", ","],
+    ja: ["フィルターなし", "段", "段", "."], ko: ["필터 없음", "스톱", "스톱", "."],
+    "zh-Hans": ["无滤镜", " 档", " 档", "."], "zh-Hant": ["無濾鏡", " 格", " 格", "."]
+  };
   function ndLabel(stops) {
-    if (stops === 0) return "No filter";
+    var tx = ND_TEXT[LANG] || ND_TEXT.en;
+    if (stops === 0) return tx[0];
     var name = stops === 10 ? "ND1000" : "ND" + Math.pow(2, stops);
-    return stops + (stops === 1 ? " stop" : " stops") + " \u00b7 " + name + " \u00b7 " + (0.3 * stops).toFixed(1);
+    return stops + (stops === 1 ? tx[1] : tx[2]) + " \u00b7 " + name + " \u00b7 " + (0.3 * stops).toFixed(1).replace(".", tx[3]);
   }
 
   // Parses "1/125", "0.5", "30", "30s", "2m", "1:30", "2′ 08″". Returns seconds or NaN.

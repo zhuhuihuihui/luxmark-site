@@ -1,0 +1,80 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ND-Filter-Rechner: Belichtungszeit mit ND8, ND64, ND1000</title>
+<meta name="description" content="ND-Filter-Rechner: Verschlusszeit und 1 bis 20 Stufen ND (ND8, ND64, ND1000) eingeben, Langzeitbelichtung erhalten, optional mit Filmkorrektur.">
+<meta name="apple-itunes-app" content="app-id=6837139467">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="ND-Filter-Rechner: Belichtungszeit mit ND8, ND64, ND1000"><meta property="og:description" content="ND-Filter-Rechner: Verschlusszeit und 1 bis 20 Stufen ND (ND8, ND64, ND1000) eingeben, Langzeitbelichtung erhalten, optional mit Filmkorrektur.">
+<meta property="og:url" content="https://scottzhu.com/luxmark-site/de/nd-filter-calculator.html"><meta property="og:image" content="https://scottzhu.com/luxmark-site/shot.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="ND-Filter-Rechner: Belichtungszeit mit ND8, ND64, ND1000">
+<meta name="twitter:description" content="ND-Filter-Rechner: Verschlusszeit und 1 bis 20 Stufen ND (ND8, ND64, ND1000) eingeben, Langzeitbelichtung erhalten, optional mit Filmkorrektur."><meta name="twitter:image" content="https://scottzhu.com/luxmark-site/shot.png">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/luxmark-site/de/nd-filter-calculator.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/luxmark-site/nd-filter-calculator.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/luxmark-site/de/nd-filter-calculator.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/luxmark-site/es/nd-filter-calculator.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/luxmark-site/fr/nd-filter-calculator.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/luxmark-site/ja/nd-filter-calculator.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/luxmark-site/ko/nd-filter-calculator.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/luxmark-site/zh-hans/nd-filter-calculator.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/luxmark-site/zh-hant/nd-filter-calculator.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/luxmark-site/nd-filter-calculator.html"><meta property="og:locale" content="de_DE"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="ko_KR"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="zh_TW"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "ND-Filter-Rechner", "url": "https://scottzhu.com/luxmark-site/de/nd-filter-calculator.html", "description": "Berechnet die Belichtungszeit hinter einem ND-Filter mit 1 bis 20 Stufen, optional mit Schwarzschild-Korrektur für Film.", "applicationCategory": "PhotographyApplication", "operatingSystem": "Any", "browserRequirements": "Erfordert JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type":"Person","name":"Scott Zhu","alternateName":"建慧 朱","url":"https://scottzhu.com/","sameAs":["https://apps.apple.com/us/developer/id1037626265"]}, "inLanguage": "de"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "de", "mainEntity": [{"@type": "Question", "name": "Wie lang ist die Belichtung mit einem ND1000-Filter?", "acceptedAnswer": {"@type": "Answer", "text": "Ein ND1000 hat 10 Stufen, die Zeit wird also mit 1024 multipliziert. Aus 1/125 s werden etwa 8 Sekunden, aus 1/15 s etwa 1 Minute 8 Sekunden."}}, {"@type": "Question", "name": "Was bedeuten ND8, ND64 und ND1000?", "acceptedAnswer": {"@type": "Answer", "text": "Die Zahl gibt an, wie stark der Filter das Licht reduziert: ND8 lässt 1/8 durch (3 Stufen), ND64 1/64 (6 Stufen) und ND1000 etwa 1/1000 (10 Stufen). Die optische Dichte, etwa 0,9, 1,8 oder 3,0, beträgt 0,3 pro Stufe."}}, {"@type": "Question", "name": "Muss ich mit ND-Filter den Schwarzschild-Effekt des Films korrigieren?", "acceptedAnswer": {"@type": "Answer", "text": "Bei Film ja, sobald die Zeit hinter dem Filter über etwa einer Sekunde liegt. Wähle deinen Film im Rechner, und er wendet nach dem Filter die Schwarzschild-Korrektur des Herstellers an."}}, {"@type": "Question", "name": "Kann ich durch einen starken ND-Filter messen?", "acceptedAnswer": {"@type": "Answer", "text": "Oft nicht zuverlässig: Ein Filter mit 10 Stufen ist für viele Belichtungsmesser und Sucher zu dunkel. Miss ohne Filter und nutze dann diesen Rechner."}}]}</script>
+</head><body><main>
+<nav><a href="./">Luxmark</a><a href="exposure-calculator.html">Belichtung</a><a href="reciprocity-calculator.html">Schwarzschild</a><a href="nd-filter-calculator.html">ND-Filter</a><a href="sunny-16-rule.html">Sunny 16</a><a href="../support">Support</a></nav>
+<p class="k">Kostenloses Werkzeug · läuft im Browser</p>
+<h1>ND-Filter-Rechner</h1>
+<p>Gib die Verschlusszeit ein, die du ohne Filter gemessen hast, und die Stärke deines ND-Filters. Der Rechner liefert die neue Belichtungszeit und kann bei Film auch die Schwarzschild-Korrektur einrechnen.</p>
+
+<form class="tool" onsubmit="return false">
+<label for="t">Verschlusszeit ohne Filter</label>
+<input id="t" type="text" inputmode="decimal" value="1/125" aria-describedby="thelp" autocomplete="off">
+<p class="note" id="thelp">Ein Bruch wie 1/125, Sekunden wie 2 oder Minuten wie 1:30.</p>
+<label for="nd">ND-Filter</label><select id="nd"></select>
+<label for="film">Film (optional, mit Schwarzschild-Korrektur)</label><select id="film"><option value="">Digital oder ohne Korrektur</option></select>
+<div class="out" aria-live="polite"><p class="big" id="res">–</p><p id="detail"></p></div>
+</form>
+
+<h2 id="tabh">Alle Filter bei dieser Verschlusszeit</h2>
+<table aria-labelledby="tabh"><thead><tr><th scope="col">Filter</th><th scope="col">Zeit</th></tr></thead><tbody id="tab"></tbody></table>
+
+<h2>So funktioniert es</h2>
+<ol><li>Miss die Szene ohne Filter, mit der gewünschten Blende. Starke ND-Filter sind für viele Belichtungsmesser und Sucher zu dunkel.</li>
+<li>Tippe diese Verschlusszeit ein und wähle deinen Filter nach Stufen oder Namen: ND8 hat 3 Stufen, ND64 hat 6 und ND1000 hat 10.</li>
+<li>Wenn du auf Film fotografierst, wähle den Film, damit die Zeit um den Schwarzschild-Effekt korrigiert wird.</li>
+<li>Setze den Filter auf, stelle die Kamera auf Bulb und miss die Belichtung mit Drahtauslöser.</li></ol>
+<h2>Was die Zahlen bedeuten</h2>
+<p>Jede ND-Stufe halbiert das Licht, die Zeit verdoppelt sich also: neue Zeit = Zeit × 2<sup>Stufen</sup>. Ein Filter mit 10 Stufen multipliziert mit 1024 und macht aus 1/125 s etwa 8 Sekunden. Filter werden unter drei Bezeichnungen für dasselbe verkauft: Stufen (10), Verlängerungsfaktor (ND1000, eigentlich 1024) und optische Dichte (3,0, also 0,3 pro Stufe).</p>
+<p>Zeiten unter einer Sekunde werden als nächste markierte Verschlusszeit angezeigt. Ab 60 Sekunden erscheinen sie als Bulb-Zeit: 2′ 08″ heißt 2 Minuten 8 Sekunden, 1h 04′ heißt 1 Stunde 4 Minuten.</p>
+<p>Bei Film wird die Zeit mit Filter anschließend nach den veröffentlichten Schwarzschild-Daten des Filmherstellers korrigiert, denselben Daten wie im <a href="reciprocity-calculator.html">Schwarzschild-Rechner</a>. Digitale Sensoren brauchen keine Korrektur. Echte Filter sind selten exakt, und manche erzeugen einen Farbstich. Teste deinen also einmal und mach eine Belichtungsreihe, wenn es darauf ankommt.</p>
+
+<h2>Häufige Fragen</h2>
+<h3>Wie lang ist die Belichtung mit einem ND1000-Filter?</h3>
+<p>Ein ND1000 hat 10 Stufen, die Zeit wird also mit 1024 multipliziert. Aus 1/125 s werden etwa 8 Sekunden, aus 1/15 s etwa 1 Minute 8 Sekunden.</p>
+<h3>Was bedeuten ND8, ND64 und ND1000?</h3>
+<p>Die Zahl gibt an, wie stark der Filter das Licht reduziert: ND8 lässt 1/8 durch (3 Stufen), ND64 1/64 (6 Stufen) und ND1000 etwa 1/1000 (10 Stufen). Die optische Dichte, etwa 0,9, 1,8 oder 3,0, beträgt 0,3 pro Stufe.</p>
+<h3>Muss ich mit ND-Filter den Schwarzschild-Effekt des Films korrigieren?</h3>
+<p>Bei Film ja, sobald die Zeit hinter dem Filter über etwa einer Sekunde liegt. Wähle deinen Film im Rechner, und er wendet nach dem Filter die Schwarzschild-Korrektur des Herstellers an.</p>
+<h3>Kann ich durch einen starken ND-Filter messen?</h3>
+<p>Oft nicht zuverlässig: Ein Filter mit 10 Stufen ist für viele Belichtungsmesser und Sucher zu dunkel. Miss ohne Filter und nutze dann diesen Rechner.</p>
+
+<div class="cta"><h2>Die volle Version fürs iPhone</h2>
+<p>Luxmark übernimmt auch das Messen. Richte dein iPhone auf das Motiv, stelle ND-Filter und Film ein, und Luxmark Pro zeigt die Bulb-Zeit mit bereits eingerechneter Schwarzschild-Korrektur. Der Belichtungsmesser ist kostenlos, mit einem kleinen Werbebanner; Luxmark Pro ist ein Einmalkauf, und jedes Pro-Werkzeug lässt sich 3-mal kostenlos testen.</p>
+<p><a class="btn" href="https://apps.apple.com/app/id6837139467?ct=web-luxmark-de">Luxmark im App Store laden</a></p></div>
+<footer>© 2026 Scott Zhu (Entwicklername im App Store: 建慧 朱) · <a href="../privacy">Datenschutz</a> · <a href="../support">Support</a> · <a href="https://scottzhu.com/apps.html">Weitere Apps</a><!--langs--><br><span class="langs"><a href="../nd-filter-calculator.html" hreflang="en" lang="en">English</a> · <span lang="de" aria-current="page">Deutsch</span> · <a href="../es/nd-filter-calculator.html" hreflang="es" lang="es">Español</a> · <a href="../fr/nd-filter-calculator.html" hreflang="fr" lang="fr">Français</a> · <a href="../ja/nd-filter-calculator.html" hreflang="ja" lang="ja">日本語</a> · <a href="../ko/nd-filter-calculator.html" hreflang="ko" lang="ko">한국어</a> · <a href="../zh-hans/nd-filter-calculator.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-hant/nd-filter-calculator.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></span><!--/langs--></footer></main>
+<script src="../tools.js"></script>
+<script>
+(function () {
+  var L = window.Lux, $ = function (id) { return document.getElementById(id); };
+  for (var s = 0; s <= 20; s++) { var o = document.createElement("option"); o.value = s; o.textContent = L.ndLabel(s); if (s === 10) o.selected = true; $("nd").appendChild(o); }
+  L.FILMS.forEach(function (f) { var o = document.createElement("option"); o.value = f.id; o.textContent = f.name; $("film").appendChild(o); });
+  function fmt(t) { return t >= 60 ? L.longLabel(t) : t > 30 ? Math.round(t) + "\u2033" : L.shutterLabel(L.nearest(t, L.SHUTTERS)); }
+  function total(base, stops, f) { var t = L.ndSeconds(base, stops); return f ? L.corrected(f, t) : t; }
+  function update() {
+    var base = L.parseTime($("t").value), stops = +$("nd").value, f = L.film($("film").value);
+    if (!(base > 0)) { $("res").textContent = "Verschlusszeit eingeben"; $("detail").textContent = "Zum Beispiel 1/125, 2 oder 1:30."; $("tab").innerHTML = ""; $("t").setAttribute("aria-invalid", "true"); return; }
+    $("t").removeAttribute("aria-invalid");
+    var nd = L.ndSeconds(base, stops), t = total(base, stops, f);
+    $("res").textContent = (t >= 1 ? "B " : "") + fmt(t);
+    var d = (+t.toPrecision(4)).toLocaleString("de-DE") + " s";
+    if (f) d += " · " + fmt(nd) + " durch den Filter, " + fmt(t) + " nach Korrektur für " + f.name;
+    $("detail").textContent = d;
+    var rows = "";
+    for (var s = 1; s <= 20; s++) rows += "<tr><td>" + L.ndLabel(s) + "</td><td>" + fmt(total(base, s, f)) + "</td></tr>";
+    $("tab").innerHTML = rows;
+  }
+  ["t", "nd", "film"].forEach(function (id) { $(id).addEventListener("input", update); $(id).addEventListener("change", update); });
+  update();
+})();
+</script></body></html>

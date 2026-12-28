@@ -1,0 +1,119 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>曝光計算機：EV、光圈、快門與 ISO</title>
+<meta name="description" content="免費線上曝光計算機：在任何 ISO 下把 EV 換算成快門速度或光圈，查看等效曝光組合，並內建陽光 16 法則預設。可離線使用。">
+<meta name="apple-itunes-app" content="app-id=6837139467">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="曝光計算機：EV、光圈、快門與 ISO"><meta property="og:description" content="免費線上曝光計算機：在任何 ISO 下把 EV 換算成快門速度或光圈，查看等效曝光組合，並內建陽光 16 法則預設。可離線使用。">
+<meta property="og:url" content="https://scottzhu.com/luxmark-site/zh-hant/exposure-calculator.html"><meta property="og:image" content="https://scottzhu.com/luxmark-site/shot.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="曝光計算機：EV、光圈、快門與 ISO">
+<meta name="twitter:description" content="免費線上曝光計算機：在任何 ISO 下把 EV 換算成快門速度或光圈，查看等效曝光組合，並內建陽光 16 法則預設。可離線使用。"><meta name="twitter:image" content="https://scottzhu.com/luxmark-site/shot.png">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/luxmark-site/zh-hant/exposure-calculator.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/luxmark-site/exposure-calculator.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/luxmark-site/de/exposure-calculator.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/luxmark-site/es/exposure-calculator.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/luxmark-site/fr/exposure-calculator.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/luxmark-site/ja/exposure-calculator.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/luxmark-site/ko/exposure-calculator.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/luxmark-site/zh-hans/exposure-calculator.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/luxmark-site/zh-hant/exposure-calculator.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/luxmark-site/exposure-calculator.html"><meta property="og:locale" content="zh_TW"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="ko_KR"><meta property="og:locale:alternate" content="zh_CN"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "曝光計算機", "url": "https://scottzhu.com/luxmark-site/zh-hant/exposure-calculator.html", "description": "在任何 ISO 下把 EV 換算成快門速度或光圈，附等效曝光組合與陽光 16 法則預設。", "applicationCategory": "PhotographyApplication", "operatingSystem": "Any", "browserRequirements": "需要 JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type":"Person","name":"Scott Zhu","alternateName":"建慧 朱","url":"https://scottzhu.com/","sameAs":["https://apps.apple.com/us/developer/id1037626265"]}, "inLanguage": "zh-Hant"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "zh-Hant", "mainEntity": [{"@type": "Question", "name": "攝影中的 EV 是什麼？", "acceptedAnswer": {"@type": "Answer", "text": "EV（曝光值）是用一個數字表示場景有多亮。EV 15 是大太陽，EV 12 是陰天。每差 1 EV 就是一級：光量加倍或減半。"}}, {"@type": "Question", "name": "這裡的 EV 是以 ISO 100 為準嗎？", "acceptedAnswer": {"@type": "Answer", "text": "是的。EV 欄位是 EV100，也就是場景在 ISO 100 時的曝光值，測光錶和 EV 對照表都用這種標示方式。改變 ISO 會改變快門速度或光圈，但不會改變場景的 EV。"}}, {"@type": "Question", "name": "為什麼算出來的快門速度和相機上的不一樣？", "acceptedAnswer": {"@type": "Answer", "text": "計算機會顯示最接近的 1/3 級標示快門，例如 1/125 或 1/250，並在下方列出精確值。只有整級快門的老相機，需要你自行取最接近的檔位。"}}, {"@type": "Question", "name": "怎麼知道場景的 EV？", "acceptedAnswer": {"@type": "Answer", "text": "可以用場景預設取得大概的數值，或實際測光。測光錶或 iPhone 上的 Luxmark App 都能直接從場景讀出 EV。"}}]}</script>
+</head><body><main>
+<nav><a href="./">Luxmark</a><a href="exposure-calculator.html">曝光</a><a href="reciprocity-calculator.html">倒易律</a><a href="nd-filter-calculator.html">ND 減光鏡</a><a href="sunny-16-rule.html">陽光 16</a><a href="../support">支援</a></nav>
+<p class="k">免費工具 · 直接在瀏覽器使用</p>
+<h1>曝光計算機</h1>
+<p>在任何 ISO 下，把 EV 換算成要在相機上設定的快門速度或光圈，或是算出你目前設定的 EV。所有計算都在這個頁面上完成，不會傳送任何資料。</p>
+
+<form class="tool" id="calc" onsubmit="return false">
+<fieldset><legend>要計算</legend><div class="seg">
+<label><input type="radio" name="solve" value="shutter" checked> 快門速度</label>
+<label><input type="radio" name="solve" value="aperture"> 光圈</label>
+<label><input type="radio" name="solve" value="ev"> EV</label></div></fieldset>
+<label for="scene">場景（設定 EV）</label>
+<select id="scene"><option value="">選擇常見場景…</option>
+<option value="16">沙灘或雪地上的強烈陽光 · EV 16</option><option value="15">晴天陽光，影子清晰 · EV 15</option>
+<option value="14">薄霧陽光，影子柔和 · EV 14</option><option value="13">明亮多雲，沒有影子 · EV 13</option>
+<option value="12">陰天或背光陰影處 · EV 12</option><option value="11">濃厚陰天 · EV 11</option>
+<option value="8">明亮的商店或辦公室 · EV 8</option><option value="6">夜晚的室內 · EV 6</option>
+<option value="5">有路燈的夜間街道 · EV 5</option><option value="-3">滿月下的風景 · EV −3</option></select>
+<div class="grid">
+<div><label for="ev">EV（ISO 100）</label><input id="ev" type="number" inputmode="decimal" step="0.1" min="-10" max="22" value="15"></div>
+<div><label for="iso">ISO</label><select id="iso"></select></div>
+<div><label for="ap">光圈</label><select id="ap"></select></div>
+<div><label for="sh">快門速度</label><select id="sh"></select></div></div>
+<button type="button" id="s16">陽光 16 預設</button>
+<div class="out" aria-live="polite"><p class="big" id="res">–</p><p id="detail"></p></div>
+</form>
+
+<h2>等效曝光</h2>
+<p>在你的 EV 和 ISO 下，每一個整級光圈對應的相同曝光量。</p>
+<table><thead><tr><th scope="col">光圈</th><th scope="col">快門速度</th></tr></thead><tbody id="eq"></tbody></table>
+
+<h2>使用方式</h2>
+<p>先選擇要計算的項目。要算快門速度，就設定場景的 EV、底片或感光元件的 ISO，以及想用的光圈，快門速度欄位會自動填入。要算光圈，就改為設定快門速度。如果已經測過光、想知道場景的 EV，就輸入測光錶給你的光圈、快門速度和 ISO。</p>
+<p>如果不知道 EV，場景預設可以根據經典曝光表提供一個起點。這些數值只是大概：同一條晴天街道，空曠處可能是 EV 15，大樓陰影下卻是 EV 12，重要時還是要實際測光。</p>
+<p><strong>陽光 16 預設</strong>會設定 EV 15 和 f/16。算出來的快門速度約為 1/ISO：ISO 100 底片是 1/125，ISO 400 是 1/400。這就是<a href="sunny-16-rule.html">陽光 16 法則</a>。</p>
+<h2>數值的意義</h2>
+<p><strong>EV</strong>（曝光值）描述場景中的光線。這個頁面使用 EV100，也就是 ISO 100 時的數值，和測光錶及 EV 對照表的用法相同。1 EV 就是一級：EV 14 的光量是 EV 15 的一半。</p>
+<p>公式為 EV = log₂(N² ÷ t) − log₂(ISO ÷ 100)，其中 N 是光圈值，t 是以秒為單位的時間。ISO 加倍、光圈開大一級，或時間加倍，都會讓曝光多一級。</p>
+<p>結果會對齊到最接近的 1/3 級標示（1/125、1/160、1/200；f/5.6、f/6.3、f/7.1），都是能實際轉到的設定，精確值則顯示在下方。超過 30 秒的時間會以 B 快門時間顯示，例如 2′ 08″。底片長曝光時，還要修正<a href="reciprocity-calculator.html">倒易律失效</a>；如果使用 ND 減光鏡，請看 <a href="nd-filter-calculator.html">ND 減光鏡計算機</a>。</p>
+<p>照度（lux）以一般場景估算，採用 Luxmark App 相同的測光常數（2.5 × 2<sup>EV</sup>）。這只是粗略參考，不是入射式讀數。</p>
+
+<h2>常見問題</h2>
+<h3>攝影中的 EV 是什麼？</h3>
+<p>EV（曝光值）是用一個數字表示場景有多亮。EV 15 是大太陽，EV 12 是陰天。每差 1 EV 就是一級：光量加倍或減半。</p>
+<h3>這裡的 EV 是以 ISO 100 為準嗎？</h3>
+<p>是的。EV 欄位是 EV100，也就是場景在 ISO 100 時的曝光值，測光錶和 EV 對照表都用這種標示方式。改變 ISO 會改變快門速度或光圈，但不會改變場景的 EV。</p>
+<h3>為什麼算出來的快門速度和相機上的不一樣？</h3>
+<p>計算機會顯示最接近的 1/3 級標示快門，例如 1/125 或 1/250，並在下方列出精確值。只有整級快門的老相機，需要你自行取最接近的檔位。</p>
+<h3>怎麼知道場景的 EV？</h3>
+<p>可以用場景預設取得大概的數值，或實際測光。測光錶或 iPhone 上的 Luxmark App 都能直接從場景讀出 EV。</p>
+
+<div class="cta"><h2>在 iPhone 上使用完整版</h2>
+<p>這個計算機需要你先知道 EV，而 Luxmark 可以直接測量：把 iPhone 對準場景，就能讀出要設定的快門速度或光圈，計算方式和本頁相同。測光功能免費，只有一則小橫幅廣告。Luxmark Pro 為一次性購買，加入點測光、附倒易律修正的底片預設、ND 減光鏡和曝光紀錄。</p>
+<p><a class="btn" href="https://apps.apple.com/app/id6837139467?ct=web-luxmark-zh-Hant">從 App Store 下載 Luxmark</a></p></div>
+<footer>© 2026 Scott Zhu（App Store 開發者名稱：建慧 朱） · <a href="../privacy">隱私權</a> · <a href="../support">支援</a> · <a href="https://scottzhu.com/apps.html">更多 App</a><!--langs--><br><span class="langs"><a href="../exposure-calculator.html" hreflang="en" lang="en">English</a> · <a href="../de/exposure-calculator.html" hreflang="de" lang="de">Deutsch</a> · <a href="../es/exposure-calculator.html" hreflang="es" lang="es">Español</a> · <a href="../fr/exposure-calculator.html" hreflang="fr" lang="fr">Français</a> · <a href="../ja/exposure-calculator.html" hreflang="ja" lang="ja">日本語</a> · <a href="../ko/exposure-calculator.html" hreflang="ko" lang="ko">한국어</a> · <a href="../zh-hans/exposure-calculator.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <span lang="zh-Hant" aria-current="page">繁體中文</span></span><!--/langs--></footer></main>
+<script src="../tools.js"></script>
+<script>
+(function () {
+  var L = window.Lux, $ = function (id) { return document.getElementById(id); };
+  function fill(sel, values, label, pick) {
+    values.forEach(function (v) { var o = document.createElement("option"); o.value = v; o.textContent = label(v); if (v === pick) o.selected = true; sel.appendChild(o); });
+  }
+  fill($("iso"), L.ISOS, String, 100);
+  fill($("ap"), L.APERTURES, L.apertureLabel, 16);
+  fill($("sh"), L.SHUTTERS, L.shutterLabel, 1 / 125);
+  function exact(t) { return t >= 1 ? (+t.toPrecision(3)) + " 秒" : "1/" + (+(1 / t).toPrecision(3)) + " 秒"; }
+  function speed(t) {
+    if (t < 1 / 8000 / 1.26) return "快於 1/8000";
+    return t > 31 ? "B " + L.longLabel(t) : L.shutterLabel(L.nearest(t, L.SHUTTERS));
+  }
+  function mode() { return document.querySelector("input[name=solve]:checked").value; }
+  function update() {
+    var m = mode(), iso = +$("iso").value, ev = parseFloat($("ev").value), n = +$("ap").value, t = +$("sh").value;
+    $("ev").disabled = m === "ev"; $("ap").disabled = m === "aperture"; $("sh").disabled = m === "shutter";
+    $("scene").disabled = m === "ev";
+    if (m === "ev") { ev = L.ev100(n, t, iso); $("ev").value = ev.toFixed(1); }
+    if (!isFinite(ev)) { $("res").textContent = "請輸入 EV"; $("detail").textContent = ""; $("eq").innerHTML = ""; return; }
+    if (m === "shutter") {
+      t = L.seconds(ev, n, iso);
+      $("res").textContent = speed(t) + "，" + L.apertureLabel(n);
+      $("detail").textContent = "精確值：" + exact(t) + " · ISO " + iso + " · EV " + ev.toFixed(1) + (t > 31 ? " · 超過 30 秒，請用 B 快門" : "");
+      var near = L.nearest(t, L.SHUTTERS); if (t <= 30 && Math.abs(Math.log2(near / t)) < 0.2) $("sh").value = String(near);
+    } else if (m === "aperture") {
+      n = L.aperture(ev, t, iso);
+      var snapped = L.nearest(n, L.APERTURES), out = Math.log2(1 / n) > 1 / 3 ? "大於 f/1.0" : Math.log2(n / 32) > 1 / 3 ? "小於 f/32" : "";
+      $("res").textContent = (out || L.apertureLabel(snapped)) + "，" + L.shutterLabel(t);
+      $("detail").textContent = "精確值：f/" + n.toFixed(2) + " · ISO " + iso + " · EV " + ev.toFixed(1) + (out ? " · 請改變快門速度或 ISO" : "");
+      if (!out) $("ap").value = String(snapped);
+    } else {
+      $("res").textContent = "EV " + ev.toFixed(1);
+      $("detail").textContent = L.apertureLabel(n) + "，" + L.shutterLabel(t) + "，ISO " + iso;
+    }
+    $("detail").textContent += " · 約 " + Math.round(L.lux(ev)).toLocaleString("zh-Hant") + " lux";
+    var rows = "";
+    L.FULL_APERTURES.forEach(function (a) { rows += "<tr><td>" + L.apertureLabel(a) + "</td><td>" + speed(L.seconds(ev, a, iso)) + "</td></tr>"; });
+    $("eq").innerHTML = rows;
+  }
+  $("scene").addEventListener("change", function () { if (this.value !== "") { $("ev").value = this.value; update(); } });
+  $("s16").addEventListener("click", function () {
+    document.querySelector("input[value=shutter]").checked = true; $("ev").value = "15"; $("ap").value = "16"; $("scene").value = "15"; update();
+  });
+  ["ev", "iso", "ap", "sh"].forEach(function (id) { $(id).addEventListener("input", update); $(id).addEventListener("change", update); });
+  document.querySelectorAll("input[name=solve]").forEach(function (r) { r.addEventListener("change", update); });
+  update();
+})();
+</script></body></html>

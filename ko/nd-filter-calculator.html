@@ -1,0 +1,80 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ND 필터 계산기: ND8·ND64·ND1000</title>
+<meta name="description" content="무료 ND 필터 계산기. 셔터 속도와 ND 1~20스톱(ND8, ND64, ND1000)을 넣으면 장노출 시간을 알려 주고, 필름 상반칙 불궤 보정도 더할 수 있습니다.">
+<meta name="apple-itunes-app" content="app-id=6837139467">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="ND 필터 계산기: ND8·ND64·ND1000"><meta property="og:description" content="무료 ND 필터 계산기. 셔터 속도와 ND 1~20스톱(ND8, ND64, ND1000)을 넣으면 장노출 시간을 알려 주고, 필름 상반칙 불궤 보정도 더할 수 있습니다.">
+<meta property="og:url" content="https://scottzhu.com/luxmark-site/ko/nd-filter-calculator.html"><meta property="og:image" content="https://scottzhu.com/luxmark-site/shot.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="ND 필터 계산기: ND8·ND64·ND1000">
+<meta name="twitter:description" content="무료 ND 필터 계산기. 셔터 속도와 ND 1~20스톱(ND8, ND64, ND1000)을 넣으면 장노출 시간을 알려 주고, 필름 상반칙 불궤 보정도 더할 수 있습니다."><meta name="twitter:image" content="https://scottzhu.com/luxmark-site/shot.png">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/luxmark-site/ko/nd-filter-calculator.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/luxmark-site/nd-filter-calculator.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/luxmark-site/de/nd-filter-calculator.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/luxmark-site/es/nd-filter-calculator.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/luxmark-site/fr/nd-filter-calculator.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/luxmark-site/ja/nd-filter-calculator.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/luxmark-site/ko/nd-filter-calculator.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/luxmark-site/zh-hans/nd-filter-calculator.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/luxmark-site/zh-hant/nd-filter-calculator.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/luxmark-site/nd-filter-calculator.html"><meta property="og:locale" content="ko_KR"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="zh_TW"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "ND 필터 계산기", "url": "https://scottzhu.com/luxmark-site/ko/nd-filter-calculator.html", "description": "1~20스톱 ND 필터를 끼웠을 때의 셔터 시간을 계산하고, 필름이라면 상반칙 불궤 보정도 선택해 적용합니다.", "applicationCategory": "PhotographyApplication", "operatingSystem": "Any", "browserRequirements": "JavaScript 필요", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type":"Person","name":"Scott Zhu","alternateName":"建慧 朱","url":"https://scottzhu.com/","sameAs":["https://apps.apple.com/us/developer/id1037626265"]}, "inLanguage": "ko"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ko", "mainEntity": [{"@type": "Question", "name": "ND1000 필터를 끼우면 노출 시간은 얼마나 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "ND1000은 10스톱이므로 시간이 1024배가 됩니다. 1/125초는 약 8초, 1/15초는 약 1분 8초가 됩니다."}}, {"@type": "Question", "name": "ND8, ND64, ND1000은 무슨 뜻인가요?", "acceptedAnswer": {"@type": "Answer", "text": "숫자는 필터가 빛을 얼마나 줄이는지를 뜻합니다. ND8은 1/8(3스톱), ND64는 1/64(6스톱), ND1000은 약 1/1000(10스톱)을 통과시킵니다. 0.9, 1.8, 3.0 같은 광학 농도는 1스톱당 0.3입니다."}}, {"@type": "Question", "name": "ND 필터를 쓸 때도 필름 상반칙 불궤를 보정해야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "필름이라면 필터를 끼운 시간이 약 1초를 넘을 때부터 필요합니다. 계산기에서 필름을 고르면 필터 적용 후 제조사의 상반칙 불궤 보정을 적용합니다."}}, {"@type": "Question", "name": "진한 ND 필터를 끼운 채로 측광할 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "믿을 만하지 않은 경우가 많습니다. 10스톱 필터는 많은 노출계와 뷰파인더에 너무 어둡습니다. 필터 없이 측광한 뒤 이 계산기를 쓰세요."}}]}</script>
+</head><body><main>
+<nav><a href="./">Luxmark</a><a href="exposure-calculator.html">노출</a><a href="reciprocity-calculator.html">상반칙 불궤</a><a href="nd-filter-calculator.html">ND 필터</a><a href="sunny-16-rule.html">써니 16</a><a href="../support">지원</a></nav>
+<p class="k">무료 도구 · 브라우저에서 작동</p>
+<h1>ND 필터 계산기</h1>
+<p>필터 없이 측광한 셔터 속도와 ND 필터의 농도를 넣으세요. 새 노출 시간을 알려 주며, 필름이라면 상반칙 불궤 보정도 더할 수 있습니다.</p>
+
+<form class="tool" onsubmit="return false">
+<label for="t">필터 없을 때의 셔터 속도</label>
+<input id="t" type="text" inputmode="decimal" value="1/125" aria-describedby="thelp" autocomplete="off">
+<p class="note" id="thelp">1/125 같은 분수, 2 같은 초, 또는 1:30 같은 분 단위로 입력하세요.</p>
+<label for="nd">ND 필터</label><select id="nd"></select>
+<label for="film">필름(선택, 상반칙 불궤 보정 추가)</label><select id="film"><option value="">디지털 또는 보정 없음</option></select>
+<div class="out" aria-live="polite"><p class="big" id="res">–</p><p id="detail"></p></div>
+</form>
+
+<h2 id="tabh">이 셔터 속도에서 필터별 시간</h2>
+<table aria-labelledby="tabh"><thead><tr><th scope="col">필터</th><th scope="col">시간</th></tr></thead><tbody id="tab"></tbody></table>
+
+<h2>사용 방법</h2>
+<ol><li>원하는 조리개로 필터 없이 장면을 측광하세요. 진한 ND 필터는 많은 노출계와 뷰파인더에 너무 어둡습니다.</li>
+<li>그 셔터 속도를 입력하고 스톱 수나 이름으로 필터를 고르세요. ND8은 3스톱, ND64는 6스톱, ND1000은 10스톱입니다.</li>
+<li>필름으로 찍는다면 필름을 골라 상반칙 불궤 보정을 적용하세요.</li>
+<li>필터를 끼우고 카메라를 벌브에 둔 뒤 릴리즈로 시간을 재며 노출하세요.</li></ol>
+<h2>숫자의 의미</h2>
+<p>ND 1스톱마다 빛이 절반이 되므로 시간은 두 배가 됩니다. 새 시간 = 시간 × 2<sup>스톱</sup>. 10스톱 필터는 1024배이므로 1/125초가 약 8초가 됩니다. 필터는 같은 것을 세 가지 이름으로 팝니다. 스톱(10), 필터 계수(ND1000, 실제로는 1024), 광학 농도(3.0, 1스톱당 0.3)입니다.</p>
+<p>1초 미만의 시간은 가장 가까운 셔터 속도 눈금으로 표시합니다. 60초부터는 벌브 시간으로 표시하며, 2′ 08″는 2분 8초, 1h 04′는 1시간 4분입니다.</p>
+<p>필름이라면 필터로 늘어난 시간을 다시 필름 제조사의 공개 상반칙 불궤 데이터로 보정합니다. <a href="reciprocity-calculator.html">상반칙 불궤 계산기</a>와 같은 데이터입니다. 디지털 센서는 보정이 필요 없습니다. 실제 필터는 표기와 정확히 같은 경우가 드물고 색이 끼는 것도 있으니, 한 번 테스트해 보고 중요하면 브라케팅하세요.</p>
+
+<h2>자주 묻는 질문</h2>
+<h3>ND1000 필터를 끼우면 노출 시간은 얼마나 되나요?</h3>
+<p>ND1000은 10스톱이므로 시간이 1024배가 됩니다. 1/125초는 약 8초, 1/15초는 약 1분 8초가 됩니다.</p>
+<h3>ND8, ND64, ND1000은 무슨 뜻인가요?</h3>
+<p>숫자는 필터가 빛을 얼마나 줄이는지를 뜻합니다. ND8은 1/8(3스톱), ND64는 1/64(6스톱), ND1000은 약 1/1000(10스톱)을 통과시킵니다. 0.9, 1.8, 3.0 같은 광학 농도는 1스톱당 0.3입니다.</p>
+<h3>ND 필터를 쓸 때도 필름 상반칙 불궤를 보정해야 하나요?</h3>
+<p>필름이라면 필터를 끼운 시간이 약 1초를 넘을 때부터 필요합니다. 계산기에서 필름을 고르면 필터 적용 후 제조사의 상반칙 불궤 보정을 적용합니다.</p>
+<h3>진한 ND 필터를 끼운 채로 측광할 수 있나요?</h3>
+<p>믿을 만하지 않은 경우가 많습니다. 10스톱 필터는 많은 노출계와 뷰파인더에 너무 어둡습니다. 필터 없이 측광한 뒤 이 계산기를 쓰세요.</p>
+
+<div class="cta"><h2>iPhone에서 정식 버전 사용하기</h2>
+<p>Luxmark는 측광까지 해 줍니다. iPhone을 장면에 대고 ND 필터와 필름을 설정하면, Luxmark Pro가 상반칙 불궤 보정을 적용한 벌브 시간을 보여 줍니다. 노출계는 무료이며 작은 배너 광고 1개가 표시됩니다. Luxmark Pro는 1회 구매이며, 각 Pro 기능은 3번 무료로 써 볼 수 있습니다.</p>
+<p><a class="btn" href="https://apps.apple.com/app/id6837139467?ct=web-luxmark-ko">App Store에서 Luxmark 다운로드</a></p></div>
+<footer>© 2026 Scott Zhu (App Store 개발자 이름: 建慧 朱) · <a href="../privacy">개인정보 처리방침</a> · <a href="../support">지원</a> · <a href="https://scottzhu.com/apps.html">다른 앱</a><!--langs--><br><span class="langs"><a href="../nd-filter-calculator.html" hreflang="en" lang="en">English</a> · <a href="../de/nd-filter-calculator.html" hreflang="de" lang="de">Deutsch</a> · <a href="../es/nd-filter-calculator.html" hreflang="es" lang="es">Español</a> · <a href="../fr/nd-filter-calculator.html" hreflang="fr" lang="fr">Français</a> · <a href="../ja/nd-filter-calculator.html" hreflang="ja" lang="ja">日本語</a> · <span lang="ko" aria-current="page">한국어</span> · <a href="../zh-hans/nd-filter-calculator.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-hant/nd-filter-calculator.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></span><!--/langs--></footer></main>
+<script src="../tools.js"></script>
+<script>
+(function () {
+  var L = window.Lux, $ = function (id) { return document.getElementById(id); };
+  for (var s = 0; s <= 20; s++) { var o = document.createElement("option"); o.value = s; o.textContent = L.ndLabel(s); if (s === 10) o.selected = true; $("nd").appendChild(o); }
+  L.FILMS.forEach(function (f) { var o = document.createElement("option"); o.value = f.id; o.textContent = f.name; $("film").appendChild(o); });
+  function fmt(t) { return t >= 60 ? L.longLabel(t) : t > 30 ? Math.round(t) + "\u2033" : L.shutterLabel(L.nearest(t, L.SHUTTERS)); }
+  function total(base, stops, f) { var t = L.ndSeconds(base, stops); return f ? L.corrected(f, t) : t; }
+  function update() {
+    var base = L.parseTime($("t").value), stops = +$("nd").value, f = L.film($("film").value);
+    if (!(base > 0)) { $("res").textContent = "셔터 속도를 입력하세요"; $("detail").textContent = "예: 1/125, 2, 1:30"; $("tab").innerHTML = ""; $("t").setAttribute("aria-invalid", "true"); return; }
+    $("t").removeAttribute("aria-invalid");
+    var nd = L.ndSeconds(base, stops), t = total(base, stops, f);
+    $("res").textContent = (t >= 1 ? "B " : "") + fmt(t);
+    var d = (+t.toPrecision(4)) + "초";
+    if (f) d += " · 필터 적용 " + fmt(nd) + ", " + f.name + " 보정 후 " + fmt(t);
+    $("detail").textContent = d;
+    var rows = "";
+    for (var s = 1; s <= 20; s++) rows += "<tr><td>" + L.ndLabel(s) + "</td><td>" + fmt(total(base, s, f)) + "</td></tr>";
+    $("tab").innerHTML = rows;
+  }
+  ["t", "nd", "film"].forEach(function (id) { $(id).addEventListener("input", update); $(id).addEventListener("change", update); });
+  update();
+})();
+</script></body></html>

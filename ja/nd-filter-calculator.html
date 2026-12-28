@@ -1,0 +1,80 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NDフィルター計算｜ND8・ND64・ND1000</title>
+<meta name="description" content="無料のNDフィルター計算ツール。シャッター速度と1〜20段のND（ND8、ND64、ND1000）を入力すると長時間露光の時間を計算。フィルムの相反則不軌補正にも対応。">
+<meta name="apple-itunes-app" content="app-id=6837139467">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="NDフィルター計算｜ND8・ND64・ND1000"><meta property="og:description" content="無料のNDフィルター計算ツール。シャッター速度と1〜20段のND（ND8、ND64、ND1000）を入力すると長時間露光の時間を計算。フィルムの相反則不軌補正にも対応。">
+<meta property="og:url" content="https://scottzhu.com/luxmark-site/ja/nd-filter-calculator.html"><meta property="og:image" content="https://scottzhu.com/luxmark-site/shot.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="NDフィルター計算｜ND8・ND64・ND1000">
+<meta name="twitter:description" content="無料のNDフィルター計算ツール。シャッター速度と1〜20段のND（ND8、ND64、ND1000）を入力すると長時間露光の時間を計算。フィルムの相反則不軌補正にも対応。"><meta name="twitter:image" content="https://scottzhu.com/luxmark-site/shot.png">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/luxmark-site/ja/nd-filter-calculator.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/luxmark-site/nd-filter-calculator.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/luxmark-site/de/nd-filter-calculator.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/luxmark-site/es/nd-filter-calculator.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/luxmark-site/fr/nd-filter-calculator.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/luxmark-site/ja/nd-filter-calculator.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/luxmark-site/ko/nd-filter-calculator.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/luxmark-site/zh-hans/nd-filter-calculator.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/luxmark-site/zh-hant/nd-filter-calculator.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/luxmark-site/nd-filter-calculator.html"><meta property="og:locale" content="ja_JP"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ko_KR"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="zh_TW"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "NDフィルター計算ツール", "url": "https://scottzhu.com/luxmark-site/ja/nd-filter-calculator.html", "description": "1〜20段のNDフィルターを付けたときのシャッター時間を計算。フィルムの相反則不軌補正も任意で加えられます。", "applicationCategory": "PhotographyApplication", "operatingSystem": "Any", "browserRequirements": "JavaScriptが必要", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type":"Person","name":"Scott Zhu","alternateName":"建慧 朱","url":"https://scottzhu.com/","sameAs":["https://apps.apple.com/us/developer/id1037626265"]}, "inLanguage": "ja"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ja", "mainEntity": [{"@type": "Question", "name": "ND1000フィルターを付けると露光時間はどのくらいになりますか？", "acceptedAnswer": {"@type": "Answer", "text": "ND1000は10段なので、時間は1024倍になります。1/125秒は約8秒に、1/15秒は約1分8秒になります。"}}, {"@type": "Question", "name": "ND8、ND64、ND1000とはどういう意味ですか？", "acceptedAnswer": {"@type": "Answer", "text": "数字はフィルターが光をどれだけ減らすかを表します。ND8は光を1/8（3段）、ND64は1/64（6段）、ND1000は約1/1000（10段）だけ通します。0.9、1.8、3.0などの光学濃度は、1段あたり0.3です。"}}, {"@type": "Question", "name": "NDフィルターを使うときもフィルムの相反則不軌を補正する必要がありますか？", "acceptedAnswer": {"@type": "Answer", "text": "フィルムなら、フィルターを付けたときの時間が約1秒を超えたら必要です。計算ツールでフィルムを選ぶと、フィルターの計算のあとにメーカーの相反則不軌補正が加わります。"}}, {"@type": "Question", "name": "濃いNDフィルター越しに測光できますか？", "acceptedAnswer": {"@type": "Answer", "text": "多くの場合、正確にはできません。10段のフィルターは、多くの露出計やファインダーには暗すぎます。フィルターなしで測光してから、この計算ツールを使ってください。"}}]}</script>
+</head><body><main>
+<nav><a href="./">Luxmark</a><a href="exposure-calculator.html">露出計算</a><a href="reciprocity-calculator.html">相反則不軌</a><a href="nd-filter-calculator.html">NDフィルター</a><a href="sunny-16-rule.html">サニー16</a><a href="../support">サポート</a></nav>
+<p class="k">無料ツール · ブラウザで動作</p>
+<h1>NDフィルター計算ツール</h1>
+<p>フィルターなしで測光したシャッター速度と、NDフィルターの濃さを入力してください。新しい露光時間を計算し、フィルムなら相反則不軌の補正も加えられます。</p>
+
+<form class="tool" onsubmit="return false">
+<label for="t">フィルターなしのシャッター速度</label>
+<input id="t" type="text" inputmode="decimal" value="1/125" aria-describedby="thelp" autocomplete="off">
+<p class="note" id="thelp">1/125のような分数、2のような秒数、または1:30のような分で入力。</p>
+<label for="nd">NDフィルター</label><select id="nd"></select>
+<label for="film">フィルム（任意、相反則不軌補正を追加）</label><select id="film"><option value="">デジタル、または補正なし</option></select>
+<div class="out" aria-live="polite"><p class="big" id="res">–</p><p id="detail"></p></div>
+</form>
+
+<h2 id="tabh">このシャッター速度での各フィルターの時間</h2>
+<table aria-labelledby="tabh"><thead><tr><th scope="col">フィルター</th><th scope="col">時間</th></tr></thead><tbody id="tab"></tbody></table>
+
+<h2>使い方</h2>
+<ol><li>使いたい絞りで、フィルターを付けずに被写体を測光します。濃いNDフィルターは、多くの露出計やファインダーには暗すぎます。</li>
+<li>そのシャッター速度を入力し、段数または名前でフィルターを選びます。ND8は3段、ND64は6段、ND1000は10段です。</li>
+<li>フィルムで撮る場合は、相反則不軌を補正できるようフィルムを選びます。</li>
+<li>フィルターを付け、カメラをバルブにして、レリーズで時間を計って露光します。</li></ol>
+<h2>数値の意味</h2>
+<p>NDが1段増えるごとに光は半分になるので、時間は2倍になります。新しい時間 = 時間 × 2<sup>段数</sup>です。10段のフィルターでは1024倍になり、1/125秒が約8秒になります。フィルターは同じものが3通りの表記で売られています。段数（10）、減光倍率（ND1000、実際は1024）、光学濃度（3.0、1段あたり0.3）です。</p>
+<p>1秒未満の時間は、最も近いシャッター速度の目盛りで表示します。60秒以上はバルブの時間で表示し、2′ 08″は2分8秒、1h 04′は1時間4分を意味します。</p>
+<p>フィルムの場合は、フィルターで求めた時間を、フィルムメーカーが公表している相反則不軌データで補正します。<a href="reciprocity-calculator.html">相反則不軌の計算ツール</a>と同じデータです。デジタルのセンサーには補正は不要です。実際のフィルターは表示どおりの濃さとは限らず、色かぶりが出るものもあるので、一度テストし、大事な撮影ではブラケットしてください。</p>
+
+<h2>よくある質問</h2>
+<h3>ND1000フィルターを付けると露光時間はどのくらいになりますか？</h3>
+<p>ND1000は10段なので、時間は1024倍になります。1/125秒は約8秒に、1/15秒は約1分8秒になります。</p>
+<h3>ND8、ND64、ND1000とはどういう意味ですか？</h3>
+<p>数字はフィルターが光をどれだけ減らすかを表します。ND8は光を1/8（3段）、ND64は1/64（6段）、ND1000は約1/1000（10段）だけ通します。0.9、1.8、3.0などの光学濃度は、1段あたり0.3です。</p>
+<h3>NDフィルターを使うときもフィルムの相反則不軌を補正する必要がありますか？</h3>
+<p>フィルムなら、フィルターを付けたときの時間が約1秒を超えたら必要です。計算ツールでフィルムを選ぶと、フィルターの計算のあとにメーカーの相反則不軌補正が加わります。</p>
+<h3>濃いNDフィルター越しに測光できますか？</h3>
+<p>多くの場合、正確にはできません。10段のフィルターは、多くの露出計やファインダーには暗すぎます。フィルターなしで測光してから、この計算ツールを使ってください。</p>
+
+<div class="cta"><h2>iPhoneで完全版を使う</h2>
+<p>Luxmarkなら測光もできます。iPhoneを被写体に向け、NDフィルターとフィルムを設定すると、Luxmark Proが相反則不軌補正を加えたバルブの時間を表示します。露出計は無料で、小さなバナー広告が1つ表示されます。Luxmark Proは買い切りで、各Pro機能は3回まで無料で試せます。</p>
+<p><a class="btn" href="https://apps.apple.com/app/id6837139467?ct=web-luxmark-ja">App Store で Luxmark をダウンロード</a></p></div>
+<footer>© 2026 Scott Zhu (App Store のデベロッパ名: 建慧 朱) · <a href="../privacy">プライバシー</a> · <a href="../support">サポート</a> · <a href="https://scottzhu.com/apps.html">その他のアプリ</a><!--langs--><br><span class="langs"><a href="../nd-filter-calculator.html" hreflang="en" lang="en">English</a> · <a href="../de/nd-filter-calculator.html" hreflang="de" lang="de">Deutsch</a> · <a href="../es/nd-filter-calculator.html" hreflang="es" lang="es">Español</a> · <a href="../fr/nd-filter-calculator.html" hreflang="fr" lang="fr">Français</a> · <span lang="ja" aria-current="page">日本語</span> · <a href="../ko/nd-filter-calculator.html" hreflang="ko" lang="ko">한국어</a> · <a href="../zh-hans/nd-filter-calculator.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-hant/nd-filter-calculator.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></span><!--/langs--></footer></main>
+<script src="../tools.js"></script>
+<script>
+(function () {
+  var L = window.Lux, $ = function (id) { return document.getElementById(id); };
+  for (var s = 0; s <= 20; s++) { var o = document.createElement("option"); o.value = s; o.textContent = L.ndLabel(s); if (s === 10) o.selected = true; $("nd").appendChild(o); }
+  L.FILMS.forEach(function (f) { var o = document.createElement("option"); o.value = f.id; o.textContent = f.name; $("film").appendChild(o); });
+  function fmt(t) { return t >= 60 ? L.longLabel(t) : t > 30 ? Math.round(t) + "\u2033" : L.shutterLabel(L.nearest(t, L.SHUTTERS)); }
+  function total(base, stops, f) { var t = L.ndSeconds(base, stops); return f ? L.corrected(f, t) : t; }
+  function update() {
+    var base = L.parseTime($("t").value), stops = +$("nd").value, f = L.film($("film").value);
+    if (!(base > 0)) { $("res").textContent = "シャッター速度を入力してください"; $("detail").textContent = "例：1/125、2、1:30。"; $("tab").innerHTML = ""; $("t").setAttribute("aria-invalid", "true"); return; }
+    $("t").removeAttribute("aria-invalid");
+    var nd = L.ndSeconds(base, stops), t = total(base, stops, f);
+    $("res").textContent = (t >= 1 ? "B " : "") + fmt(t);
+    var d = (+t.toPrecision(4)) + " 秒";
+    if (f) d += " · フィルターで " + fmt(nd) + "、" + f.name + " の補正後 " + fmt(t);
+    $("detail").textContent = d;
+    var rows = "";
+    for (var s = 1; s <= 20; s++) rows += "<tr><td>" + L.ndLabel(s) + "</td><td>" + fmt(total(base, s, f)) + "</td></tr>";
+    $("tab").innerHTML = rows;
+  }
+  ["t", "nd", "film"].forEach(function (id) { $(id).addEventListener("input", update); $(id).addEventListener("change", update); });
+  update();
+})();
+</script></body></html>

@@ -1,0 +1,80 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calcul de l'effet Schwarzschild : Ilford, Kodak, Fuji</title>
+<meta name="description" content="Calculateur gratuit de l'effet Schwarzschild : saisissez le temps mesuré, choisissez HP5, FP4, Delta, Tri-X, T-Max 100 ou Acros II et obtenez la pose corrigée.">
+<meta name="apple-itunes-app" content="app-id=6837139467">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="Calcul de l'effet Schwarzschild : Ilford, Kodak, Fuji"><meta property="og:description" content="Calculateur gratuit de l'effet Schwarzschild : saisissez le temps mesuré, choisissez HP5, FP4, Delta, Tri-X, T-Max 100 ou Acros II et obtenez la pose corrigée.">
+<meta property="og:url" content="https://scottzhu.com/luxmark-site/fr/reciprocity-calculator.html"><meta property="og:image" content="https://scottzhu.com/luxmark-site/shot.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Calcul de l'effet Schwarzschild : Ilford, Kodak, Fuji">
+<meta name="twitter:description" content="Calculateur gratuit de l'effet Schwarzschild : saisissez le temps mesuré, choisissez HP5, FP4, Delta, Tri-X, T-Max 100 ou Acros II et obtenez la pose corrigée."><meta name="twitter:image" content="https://scottzhu.com/luxmark-site/shot.png">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/luxmark-site/fr/reciprocity-calculator.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/luxmark-site/reciprocity-calculator.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/luxmark-site/de/reciprocity-calculator.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/luxmark-site/es/reciprocity-calculator.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/luxmark-site/fr/reciprocity-calculator.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/luxmark-site/ja/reciprocity-calculator.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/luxmark-site/ko/reciprocity-calculator.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/luxmark-site/zh-hans/reciprocity-calculator.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/luxmark-site/zh-hant/reciprocity-calculator.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/luxmark-site/reciprocity-calculator.html"><meta property="og:locale" content="fr_FR"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="ko_KR"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="zh_TW"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculateur de l'effet Schwarzschild", "url": "https://scottzhu.com/luxmark-site/fr/reciprocity-calculator.html", "description": "Corrige les poses longues mesurées de l'effet Schwarzschild (défaut de réciprocité) pour 11 pellicules Ilford, Kodak et Fujifilm, d'après les données publiées par les fabricants.", "applicationCategory": "PhotographyApplication", "operatingSystem": "Any", "browserRequirements": "Nécessite JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type":"Person","name":"Scott Zhu","alternateName":"建慧 朱","url":"https://scottzhu.com/","sameAs":["https://apps.apple.com/us/developer/id1037626265"]}, "inLanguage": "fr"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "fr", "mainEntity": [{"@type": "Question", "name": "Quand faut-il corriger l'effet Schwarzschild ?", "acceptedAnswer": {"@type": "Answer", "text": "Pour la plupart des pellicules, dès que le temps mesuré dépasse environ 1 seconde. Le Fujifilm Acros II ne demande aucune correction jusqu'à 120 secondes."}}, {"@type": "Question", "name": "D'où viennent les chiffres ?", "acceptedAnswer": {"@type": "Answer", "text": "Des données techniques des fabricants : un exposant par pellicule pour Ilford (temps corrigé = temps mesuré à la puissance p), et les tables publiées pour Kodak Tri-X 400, Kodak T-Max 100 et Fujifilm Acros II, interpolées sur une échelle logarithmique."}}, {"@type": "Question", "name": "Faut-il appliquer le filtre ND avant ou après la correction ?", "acceptedAnswer": {"@type": "Answer", "text": "Avant. Ajoutez d'abord le filtre ND au temps mesuré, puis corrigez le résultat pour la pellicule. Le calculateur de filtre ND de ce site fait les deux."}}, {"@type": "Question", "name": "La correction est-elle exacte ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Les données des fabricants sont un point de départ ; le développement, la température et la scène jouent aussi. Pour les photos importantes, faites un bracketing avec un diaphragme de plus."}}]}</script>
+</head><body><main>
+<nav><a href="./">Luxmark</a><a href="exposure-calculator.html">Exposition</a><a href="reciprocity-calculator.html">Schwarzschild</a><a href="nd-filter-calculator.html">Filtre ND</a><a href="sunny-16-rule.html">f/16 ensoleillé</a><a href="../support">Assistance</a></nav>
+<p class="k">Outil gratuit · fonctionne dans votre navigateur</p>
+<h1>Calculateur de l'effet Schwarzschild</h1>
+<p>Saisissez le temps donné par votre posemètre et choisissez votre pellicule. Le calculateur indique le temps de pose réel, avec les mêmes données par pellicule que l'application Luxmark.</p>
+
+<form class="tool" onsubmit="return false">
+<label for="film">Pellicule</label><select id="film"></select>
+<label for="t">Temps mesuré</label>
+<input id="t" type="text" inputmode="decimal" value="10" aria-describedby="thelp" autocomplete="off">
+<p class="note" id="thelp">En secondes, en fraction comme 1/2, ou en minutes comme 2m ou 1:30.</p>
+<div class="out" aria-live="polite"><p class="big" id="res">–</p><p id="detail"></p></div>
+</form>
+
+<h2 id="tabh">Table de correction</h2>
+<table aria-labelledby="tabh"><thead><tr><th scope="col">Mesuré</th><th scope="col">Pose réelle</th><th scope="col">IL en plus</th></tr></thead><tbody id="tab"></tbody></table>
+
+<h2>Mode d'emploi</h2>
+<ol><li>Mesurez la scène à l'ouverture que vous voulez utiliser. Si vous utilisez un filtre ND, prenez le temps avec le filtre (le <a href="nd-filter-calculator.html">calculateur de filtre ND</a> peut additionner les deux).</li>
+<li>Choisissez la pellicule chargée et saisissez le temps mesuré.</li>
+<li>Exposez pendant le temps corrigé en pose B, avec un déclencheur souple et un minuteur.</li></ol>
+<p>Si vous ne pouvez pas allonger le temps, ouvrez plutôt le diaphragme de la valeur « IL en plus ». Par exemple, la HP5 Plus mesurée à 10 s demande environ 20 s, soit un diaphragme de plus : vous pouvez garder 10 s et ouvrir de f/16 à f/11.</p>
+<h2>Les formules</h2>
+<p>Ilford publie un exposant p par pellicule : pour les temps mesurés de plus de 1 seconde, temps corrigé = temps mesuré<sup>p</sup>. Les exposants utilisés ici sont HP5 Plus 1,31, FP4 Plus 1,26, Delta 100 1,26, Delta 400 1,41, Delta 3200 1,33, Pan F Plus 1,33, SFX 200 1,43 et XP2 Super 1,31.</p>
+<p>Kodak et Fujifilm publient plutôt des tables, et le calculateur interpole entre les points sur une échelle log–log :</p>
+<ul><li>Kodak Tri-X 400 : 1 s → 2 s, 10 s → 50 s, 100 s → 1200 s.</li>
+<li>Kodak T-Max 100 : 1 s → 1,26 s, 10 s → 15 s, 100 s → 200 s.</li>
+<li>Fujifilm Acros II : aucune correction jusqu'à 120 s, puis +½ diaphragme jusqu'à 1000 s.</li></ul>
+<p>Au-delà du dernier point d'une table, le calculateur prolonge le dernier segment, comme l'application. Considérez les temps très longs extrapolés comme une estimation. La colonne « IL en plus » vaut log₂(corrigé ÷ mesuré). Pour le contexte, les courbes et des exemples détaillés, lisez le <a href="../reciprocity-failure-calculator.html">guide de l'effet Schwarzschild</a> (en anglais).</p>
+
+<h2>Questions fréquentes</h2>
+<h3>Quand faut-il corriger l'effet Schwarzschild ?</h3>
+<p>Pour la plupart des pellicules, dès que le temps mesuré dépasse environ 1 seconde. Le Fujifilm Acros II ne demande aucune correction jusqu'à 120 secondes.</p>
+<h3>D'où viennent les chiffres ?</h3>
+<p>Des données techniques des fabricants : un exposant par pellicule pour Ilford (temps corrigé = temps mesuré à la puissance p), et les tables publiées pour Kodak Tri-X 400, Kodak T-Max 100 et Fujifilm Acros II, interpolées sur une échelle logarithmique.</p>
+<h3>Faut-il appliquer le filtre ND avant ou après la correction ?</h3>
+<p>Avant. Ajoutez d'abord le filtre ND au temps mesuré, puis corrigez le résultat pour la pellicule. Le <a href="nd-filter-calculator.html">calculateur de filtre ND</a> fait les deux.</p>
+<h3>La correction est-elle exacte ?</h3>
+<p>Non. Les données des fabricants sont un point de départ ; le développement, la température et la scène jouent aussi. Pour les photos importantes, faites un bracketing avec un diaphragme de plus.</p>
+
+<div class="cta"><h2>La version complète sur iPhone</h2>
+<p>Luxmark mesure la scène avec la caméra de votre iPhone et applique cette correction pour vous. Avec Luxmark Pro, en achat unique, choisissez l'une de ces 11 pellicules : l'application fixe la sensibilité nominale, ajoute un filtre ND de 1 à 20 IL et affiche le temps de pose B corrigé, ou ouvre le diaphragme en priorité à la vitesse. Le posemètre lui-même est gratuit ; chaque outil Pro peut être essayé 3 fois gratuitement.</p>
+<p><a class="btn" href="https://apps.apple.com/app/id6837139467?ct=web-luxmark-fr">Télécharger Luxmark dans l'App Store</a></p></div>
+<footer>© 2026 Scott Zhu (nom de développeur sur l'App Store : 建慧 朱) · <a href="../privacy">Confidentialité</a> · <a href="../support">Assistance</a> · <a href="https://scottzhu.com/apps.html">Autres apps</a><!--langs--><br><span class="langs"><a href="../reciprocity-calculator.html" hreflang="en" lang="en">English</a> · <a href="../de/reciprocity-calculator.html" hreflang="de" lang="de">Deutsch</a> · <a href="../es/reciprocity-calculator.html" hreflang="es" lang="es">Español</a> · <span lang="fr" aria-current="page">Français</span> · <a href="../ja/reciprocity-calculator.html" hreflang="ja" lang="ja">日本語</a> · <a href="../ko/reciprocity-calculator.html" hreflang="ko" lang="ko">한국어</a> · <a href="../zh-hans/reciprocity-calculator.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-hant/reciprocity-calculator.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></span><!--/langs--></footer></main>
+<script src="../tools.js"></script>
+<script>
+(function () {
+  var L = window.Lux, $ = function (id) { return document.getElementById(id); };
+  L.FILMS.forEach(function (f) { var o = document.createElement("option"); o.value = f.id; o.textContent = f.name + " (ISO " + f.iso + ")"; $("film").appendChild(o); });
+  function num(x) { return String(x).replace(".", ","); }
+  function fmt(t) { return t < 1 ? "1/" + Math.round(1 / t) + " s" : t < 60 ? num(+t.toPrecision(3)) + " s" : L.longLabel(t); }
+  function stops(a, b) { var s = Math.log2(b / a); return s < 0.05 ? "aucun" : "+" + num(s.toFixed(1)); }
+  function update() {
+    var f = L.film($("film").value), t = L.parseTime($("t").value.replace(/,/g, "."));
+    var rows = "";
+    [1, 2, 4, 8, 15, 30, 60, 120, 240, 480].forEach(function (m) { var c = L.corrected(f, m); rows += "<tr><td>" + fmt(m) + "</td><td>" + fmt(c) + "</td><td>" + stops(m, c) + "</td></tr>"; });
+    $("tab").innerHTML = rows;
+    if (!(t > 0)) { $("res").textContent = "Saisissez un temps"; $("detail").textContent = "Par exemple 10, 1/2, 2m ou 1:30."; $("t").setAttribute("aria-invalid", "true"); return; }
+    $("t").removeAttribute("aria-invalid");
+    var c = L.corrected(f, t);
+    $("res").textContent = "Posez " + fmt(c);
+    $("detail").textContent = f.name + ", mesuré " + fmt(t) + (c / t < 1.035 ? " · aucune correction nécessaire" : " · " + stops(t, c).slice(1) + " IL de plus que la mesure (" + num(+c.toFixed(1)) + " s)");
+  }
+  $("film").addEventListener("change", update); $("t").addEventListener("input", update);
+  update();
+})();
+</script></body></html>

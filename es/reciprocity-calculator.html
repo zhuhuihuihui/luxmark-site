@@ -1,0 +1,80 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculadora de reciprocidad para Ilford, Kodak y Fuji</title>
+<meta name="description" content="Calculadora de reciprocidad gratis: introduce el tiempo medido, elige HP5, FP4, Delta, Tri-X, T-Max 100 o Acros II y obtén la exposición larga corregida.">
+<meta name="apple-itunes-app" content="app-id=6837139467">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="Calculadora de reciprocidad para Ilford, Kodak y Fuji"><meta property="og:description" content="Calculadora de reciprocidad gratis: introduce el tiempo medido, elige HP5, FP4, Delta, Tri-X, T-Max 100 o Acros II y obtén la exposición larga corregida.">
+<meta property="og:url" content="https://scottzhu.com/luxmark-site/es/reciprocity-calculator.html"><meta property="og:image" content="https://scottzhu.com/luxmark-site/shot.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Calculadora de reciprocidad para Ilford, Kodak y Fuji">
+<meta name="twitter:description" content="Calculadora de reciprocidad gratis: introduce el tiempo medido, elige HP5, FP4, Delta, Tri-X, T-Max 100 o Acros II y obtén la exposición larga corregida."><meta name="twitter:image" content="https://scottzhu.com/luxmark-site/shot.png">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/luxmark-site/es/reciprocity-calculator.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/luxmark-site/reciprocity-calculator.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/luxmark-site/de/reciprocity-calculator.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/luxmark-site/es/reciprocity-calculator.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/luxmark-site/fr/reciprocity-calculator.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/luxmark-site/ja/reciprocity-calculator.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/luxmark-site/ko/reciprocity-calculator.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/luxmark-site/zh-hans/reciprocity-calculator.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/luxmark-site/zh-hant/reciprocity-calculator.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/luxmark-site/reciprocity-calculator.html"><meta property="og:locale" content="es_ES"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="ko_KR"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="zh_TW"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de reciprocidad", "url": "https://scottzhu.com/luxmark-site/es/reciprocity-calculator.html", "description": "Corrige las exposiciones largas medidas por el fallo de reciprocidad en 11 películas de Ilford, Kodak y Fujifilm, con los datos publicados por los fabricantes.", "applicationCategory": "PhotographyApplication", "operatingSystem": "Any", "browserRequirements": "Requiere JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type":"Person","name":"Scott Zhu","alternateName":"建慧 朱","url":"https://scottzhu.com/","sameAs":["https://apps.apple.com/us/developer/id1037626265"]}, "inLanguage": "es"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿Cuándo tengo que corregir el fallo de reciprocidad?", "acceptedAnswer": {"@type": "Answer", "text": "En la mayoría de las películas, en cuanto el tiempo medido supera aproximadamente 1 segundo. Fujifilm Acros II no necesita corrección hasta 120 segundos."}}, {"@type": "Question", "name": "¿De dónde salen los números?", "acceptedAnswer": {"@type": "Answer", "text": "De los datos técnicos de los fabricantes: un exponente por película para Ilford (corregido = medido elevado a p), y las tablas publicadas para Kodak Tri-X 400, Kodak T-Max 100 y Fujifilm Acros II, interpoladas en escala logarítmica."}}, {"@type": "Question", "name": "¿Aplico los pasos del filtro ND antes o después de la corrección?", "acceptedAnswer": {"@type": "Answer", "text": "Antes. Suma primero el filtro ND al tiempo medido y después corrige el resultado para la película. La calculadora de filtros ND de este sitio hace las dos cosas."}}, {"@type": "Question", "name": "¿La corrección es exacta?", "acceptedAnswer": {"@type": "Answer", "text": "No. Los datos del fabricante son un punto de partida; el revelado, la temperatura y la escena también influyen. En las tomas importantes, haz un horquillado de un paso más largo."}}]}</script>
+</head><body><main>
+<nav><a href="./">Luxmark</a><a href="exposure-calculator.html">Exposición</a><a href="reciprocity-calculator.html">Reciprocidad</a><a href="nd-filter-calculator.html">Filtro ND</a><a href="sunny-16-rule.html">Sol 16</a><a href="../support">Soporte</a></nav>
+<p class="k">Herramienta gratuita · funciona en el navegador</p>
+<h1>Calculadora de reciprocidad</h1>
+<p>Introduce el tiempo que te dio el fotómetro y elige tu película. La calculadora te da el tiempo real de exposición, con los mismos datos por película que la app Luxmark.</p>
+
+<form class="tool" onsubmit="return false">
+<label for="film">Película</label><select id="film"></select>
+<label for="t">Tiempo medido</label>
+<input id="t" type="text" inputmode="decimal" value="10" aria-describedby="thelp" autocomplete="off">
+<p class="note" id="thelp">Segundos, una fracción como 1/2, o minutos como 2m o 1:30.</p>
+<div class="out" aria-live="polite"><p class="big" id="res">–</p><p id="detail"></p></div>
+</form>
+
+<h2 id="tabh">Tabla de corrección</h2>
+<table aria-labelledby="tabh"><thead><tr><th scope="col">Medido</th><th scope="col">Exponer</th><th scope="col">Pasos extra</th></tr></thead><tbody id="tab"></tbody></table>
+
+<h2>Cómo usarla</h2>
+<ol><li>Mide la escena con el diafragma que quieres usar. Si usas un filtro ND, toma el tiempo con el filtro (la <a href="nd-filter-calculator.html">calculadora de filtros ND</a> puede sumar las dos cosas).</li>
+<li>Elige la película que llevas cargada y escribe el tiempo medido.</li>
+<li>Expón el tiempo corregido en posición B, con un cable disparador y un temporizador.</li></ol>
+<p>Si no puedes alargar el tiempo, abre el diafragma según la cifra de «pasos extra». Por ejemplo, HP5 Plus con 10 s medidos necesita unos 20 s, un paso extra, así que podrías mantener 10 s y abrir de f/16 a f/11.</p>
+<h2>Las fórmulas</h2>
+<p>Ilford publica un exponente p por película: para tiempos medidos de más de 1 segundo, tiempo corregido = tiempo medido<sup>p</sup>. Los exponentes que se usan aquí son HP5 Plus 1,31, FP4 Plus 1,26, Delta 100 1,26, Delta 400 1,41, Delta 3200 1,33, Pan F Plus 1,33, SFX 200 1,43 y XP2 Super 1,31.</p>
+<p>Kodak y Fujifilm publican tablas, y la calculadora interpola entre los puntos en escala log–log:</p>
+<ul><li>Kodak Tri-X 400: 1 s → 2 s, 10 s → 50 s, 100 s → 1200 s.</li>
+<li>Kodak T-Max 100: 1 s → 1,26 s, 10 s → 15 s, 100 s → 200 s.</li>
+<li>Fujifilm Acros II: sin corrección hasta 120 s, después +½ paso hasta 1000 s.</li></ul>
+<p>Más allá del último punto de una tabla, la calculadora sigue la pendiente del último tramo, igual que la app. Toma los tiempos muy largos extrapolados como una estimación. La columna «pasos extra» es log₂(corregido ÷ medido). Para la teoría, gráficos y ejemplos resueltos, lee la <a href="../reciprocity-failure-calculator.html">guía del fallo de reciprocidad</a> (en inglés).</p>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Cuándo tengo que corregir el fallo de reciprocidad?</h3>
+<p>En la mayoría de las películas, en cuanto el tiempo medido supera aproximadamente 1 segundo. Fujifilm Acros II no necesita corrección hasta 120 segundos.</p>
+<h3>¿De dónde salen los números?</h3>
+<p>De los datos técnicos de los fabricantes: un exponente por película para Ilford (corregido = medido elevado a p), y las tablas publicadas para Kodak Tri-X 400, Kodak T-Max 100 y Fujifilm Acros II, interpoladas en escala logarítmica.</p>
+<h3>¿Aplico los pasos del filtro ND antes o después de la corrección?</h3>
+<p>Antes. Suma primero el filtro ND al tiempo medido y después corrige el resultado para la película. La <a href="nd-filter-calculator.html">calculadora de filtros ND</a> hace las dos cosas.</p>
+<h3>¿La corrección es exacta?</h3>
+<p>No. Los datos del fabricante son un punto de partida; el revelado, la temperatura y la escena también influyen. En las tomas importantes, haz un horquillado de un paso más largo.</p>
+
+<div class="cta"><h2>Consigue la versión completa en el iPhone</h2>
+<p>Luxmark mide la escena con la cámara del iPhone y aplica esta corrección por ti. Con Luxmark Pro, una compra única, elige una de estas 11 películas y fija la sensibilidad nominal, añade un filtro ND de 1 a 20 pasos y muestra el tiempo en B corregido, o abre el diafragma en prioridad a la velocidad. El fotómetro es gratis; cada herramienta Pro se puede probar 3 veces gratis.</p>
+<p><a class="btn" href="https://apps.apple.com/app/id6837139467?ct=web-luxmark-es">Descargar Luxmark en el App Store</a></p></div>
+<footer>© 2026 Scott Zhu (nombre de desarrollador en el App Store: 建慧 朱) · <a href="../privacy">Privacidad</a> · <a href="../support">Soporte</a> · <a href="https://scottzhu.com/apps.html">Más apps</a><!--langs--><br><span class="langs"><a href="../reciprocity-calculator.html" hreflang="en" lang="en">English</a> · <a href="../de/reciprocity-calculator.html" hreflang="de" lang="de">Deutsch</a> · <span lang="es" aria-current="page">Español</span> · <a href="../fr/reciprocity-calculator.html" hreflang="fr" lang="fr">Français</a> · <a href="../ja/reciprocity-calculator.html" hreflang="ja" lang="ja">日本語</a> · <a href="../ko/reciprocity-calculator.html" hreflang="ko" lang="ko">한국어</a> · <a href="../zh-hans/reciprocity-calculator.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-hant/reciprocity-calculator.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></span><!--/langs--></footer></main>
+<script src="../tools.js"></script>
+<script>
+(function () {
+  var L = window.Lux, $ = function (id) { return document.getElementById(id); };
+  function dec(x) { return String(x).replace(".", ","); }
+  L.FILMS.forEach(function (f) { var o = document.createElement("option"); o.value = f.id; o.textContent = f.name + " (ISO " + f.iso + ")"; $("film").appendChild(o); });
+  function fmt(t) { return t < 1 ? "1/" + Math.round(1 / t) + " s" : t < 60 ? dec(+t.toPrecision(3)) + " s" : L.longLabel(t); }
+  function stops(a, b) { var s = Math.log2(b / a); return s < 0.05 ? "ninguno" : "+" + dec(s.toFixed(1)); }
+  function update() {
+    var f = L.film($("film").value), t = L.parseTime($("t").value.replace(",", "."));
+    var rows = "";
+    [1, 2, 4, 8, 15, 30, 60, 120, 240, 480].forEach(function (m) { var c = L.corrected(f, m); rows += "<tr><td>" + fmt(m) + "</td><td>" + fmt(c) + "</td><td>" + stops(m, c) + "</td></tr>"; });
+    $("tab").innerHTML = rows;
+    if (!(t > 0)) { $("res").textContent = "Introduce un tiempo"; $("detail").textContent = "Por ejemplo 10, 1/2, 2m o 1:30."; $("t").setAttribute("aria-invalid", "true"); return; }
+    $("t").removeAttribute("aria-invalid");
+    var c = L.corrected(f, t);
+    $("res").textContent = "Exponer " + fmt(c);
+    $("detail").textContent = f.name + ", medido " + fmt(t) + (c / t < 1.035 ? " · no hace falta corrección" : " · " + stops(t, c).slice(1) + " pasos más que lo medido (" + dec(+c.toFixed(1)) + " s)");
+  }
+  $("film").addEventListener("change", update); $("t").addEventListener("input", update);
+  update();
+})();
+</script></body></html>

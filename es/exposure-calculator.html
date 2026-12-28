@@ -1,0 +1,120 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculadora de exposición: EV, diafragma, velocidad e ISO</title>
+<meta name="description" content="Calculadora de exposición gratis: de EV a velocidad o diafragma con cualquier ISO, ve exposiciones equivalentes y usa la regla del sol 16 sin conexión.">
+<meta name="apple-itunes-app" content="app-id=6837139467">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="Calculadora de exposición: EV, diafragma, velocidad e ISO"><meta property="og:description" content="Calculadora de exposición gratis: de EV a velocidad o diafragma con cualquier ISO, ve exposiciones equivalentes y usa la regla del sol 16 sin conexión.">
+<meta property="og:url" content="https://scottzhu.com/luxmark-site/es/exposure-calculator.html"><meta property="og:image" content="https://scottzhu.com/luxmark-site/shot.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Calculadora de exposición: EV, diafragma, velocidad e ISO">
+<meta name="twitter:description" content="Calculadora de exposición gratis: de EV a velocidad o diafragma con cualquier ISO, ve exposiciones equivalentes y usa la regla del sol 16 sin conexión."><meta name="twitter:image" content="https://scottzhu.com/luxmark-site/shot.png">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/luxmark-site/es/exposure-calculator.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/luxmark-site/exposure-calculator.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/luxmark-site/de/exposure-calculator.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/luxmark-site/es/exposure-calculator.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/luxmark-site/fr/exposure-calculator.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/luxmark-site/ja/exposure-calculator.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/luxmark-site/ko/exposure-calculator.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/luxmark-site/zh-hans/exposure-calculator.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/luxmark-site/zh-hant/exposure-calculator.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/luxmark-site/exposure-calculator.html"><meta property="og:locale" content="es_ES"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="ko_KR"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="zh_TW"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de exposición", "url": "https://scottzhu.com/luxmark-site/es/exposure-calculator.html", "description": "Convierte EV en velocidad de obturación o diafragma con cualquier ISO, con exposiciones equivalentes y un preajuste de la regla del sol 16.", "applicationCategory": "PhotographyApplication", "operatingSystem": "Any", "browserRequirements": "Requiere JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type":"Person","name":"Scott Zhu","alternateName":"建慧 朱","url":"https://scottzhu.com/","sameAs":["https://apps.apple.com/us/developer/id1037626265"]}, "inLanguage": "es"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿Qué es el EV en fotografía?", "acceptedAnswer": {"@type": "Answer", "text": "El EV (valor de exposición) es un único número que indica lo luminosa que es una escena. EV 15 es sol intenso y EV 12 es cielo cubierto. Cada paso de 1 EV es un paso de luz: el doble o la mitad de luz."}}, {"@type": "Question", "name": "¿El EV de esta página es a ISO 100?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. El campo EV es EV100, el valor de exposición de la escena a ISO 100, que es como lo indican los fotómetros y las tablas de EV. Al cambiar el ISO cambia la velocidad o el diafragma, no el EV de la escena."}}, {"@type": "Question", "name": "¿Por qué la velocidad no coincide con ninguna de mi cámara?", "acceptedAnswer": {"@type": "Answer", "text": "La calculadora muestra la velocidad marcada en tercios de paso más cercana, como 1/125 o 1/250, y debajo el valor exacto. En cámaras antiguas que solo tienen pasos completos, quizá tengas que redondear a la velocidad más cercana que ofrezcan."}}, {"@type": "Question", "name": "¿Cómo sé el EV de mi escena?", "acceptedAnswer": {"@type": "Answer", "text": "Usa los preajustes de escena para un valor aproximado, o mídela. Un fotómetro, o la app Luxmark en el iPhone, lee el EV directamente de la escena."}}]}</script>
+</head><body><main>
+<nav><a href="./">Luxmark</a><a href="exposure-calculator.html">Exposición</a><a href="reciprocity-calculator.html">Reciprocidad</a><a href="nd-filter-calculator.html">Filtro ND</a><a href="sunny-16-rule.html">Sol 16</a><a href="../support">Soporte</a></nav>
+<p class="k">Herramienta gratuita · funciona en el navegador</p>
+<h1>Calculadora de exposición</h1>
+<p>Convierte un EV en la velocidad de obturación o el diafragma que debes poner en tu cámara con cualquier ISO, o calcula el EV de los ajustes que ya tienes. Todo se ejecuta en esta página; no se envía nada a ningún sitio.</p>
+
+<form class="tool" id="calc" onsubmit="return false">
+<fieldset><legend>Calcular</legend><div class="seg">
+<label><input type="radio" name="solve" value="shutter" checked> Velocidad</label>
+<label><input type="radio" name="solve" value="aperture"> Diafragma</label>
+<label><input type="radio" name="solve" value="ev"> EV</label></div></fieldset>
+<label for="scene">Escena (fija el EV)</label>
+<select id="scene"><option value="">Elige una escena típica…</option>
+<option value="16">Sol intenso sobre arena o nieve · EV 16</option><option value="15">Sol intenso, sombras duras · EV 15</option>
+<option value="14">Sol velado, sombras suaves · EV 14</option><option value="13">Nublado luminoso, sin sombras · EV 13</option>
+<option value="12">Cubierto, o sombra abierta · EV 12</option><option value="11">Muy cubierto · EV 11</option>
+<option value="8">Tienda u oficina bien iluminada · EV 8</option><option value="6">Interior de casa de noche · EV 6</option>
+<option value="5">Calle iluminada de noche · EV 5</option><option value="-3">Paisaje con luna llena · EV −3</option></select>
+<div class="grid">
+<div><label for="ev">EV (a ISO 100)</label><input id="ev" type="number" inputmode="decimal" step="0.1" min="-10" max="22" value="15"></div>
+<div><label for="iso">ISO</label><select id="iso"></select></div>
+<div><label for="ap">Diafragma</label><select id="ap"></select></div>
+<div><label for="sh">Velocidad de obturación</label><select id="sh"></select></div></div>
+<button type="button" id="s16">Preajuste sol 16</button>
+<div class="out" aria-live="polite"><p class="big" id="res">–</p><p id="detail"></p></div>
+</form>
+
+<h2>Exposiciones equivalentes</h2>
+<p>La misma cantidad de luz en cada diafragma de paso completo, con tu EV e ISO.</p>
+<table><thead><tr><th scope="col">Diafragma</th><th scope="col">Velocidad de obturación</th></tr></thead><tbody id="eq"></tbody></table>
+
+<h2>Cómo usarla</h2>
+<p>Elige qué quieres calcular. Para obtener una velocidad, indica el EV de la escena, el ISO de tu película o sensor y el diafragma que quieres; el campo de velocidad se rellena solo. Para obtener un diafragma, fija la velocidad en su lugar. Para saber el EV de una escena que ya has medido, introduce el diafragma, la velocidad y el ISO que te dio el fotómetro.</p>
+<p>Si no conoces el EV, los preajustes de escena te dan un punto de partida basado en las tablas de exposición clásicas. Son aproximados: una calle soleada puede estar a EV 15 a pleno sol y a EV 12 a la sombra de un edificio, así que mide cuando importe.</p>
+<p>El <strong>preajuste sol 16</strong> fija EV 15 y f/16. La velocidad sale aproximadamente a 1/ISO: 1/125 para película ISO 100, 1/400 para ISO 400. Es la <a href="sunny-16-rule.html">regla del sol 16</a>.</p>
+<h2>Qué significan los números</h2>
+<p>El <strong>EV</strong> (valor de exposición) describe la luz de la escena. Esta página usa EV100, el valor a ISO 100, igual que los fotómetros y las tablas de EV. Un EV es un paso: EV 14 tiene la mitad de luz que EV 15.</p>
+<p>La fórmula es EV = log₂(N² ÷ t) − log₂(ISO ÷ 100), donde N es el número f y t el tiempo en segundos. Duplicar el ISO, abrir el diafragma un paso o duplicar el tiempo da, en cada caso, un paso más de exposición.</p>
+<p>Los resultados se ajustan al tercio de paso marcado más cercano (1/125, 1/160, 1/200; f/5.6, f/6.3, f/7.1) para que sean ajustes que de verdad puedes poner, con el valor exacto debajo. Los tiempos de más de 30 segundos se muestran como tiempo en B, por ejemplo 2′ 08″. Para exposiciones largas en película, corrige también el <a href="reciprocity-calculator.html">fallo de reciprocidad</a>, y si usas un filtro ND, consulta la <a href="nd-filter-calculator.html">calculadora de filtros ND</a>.</p>
+<p>Los lux se muestran para una escena media, con la constante de fotómetro que usa la app Luxmark (2,5 × 2<sup>EV</sup>). Es una referencia aproximada, no una lectura de luz incidente.</p>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Qué es el EV en fotografía?</h3>
+<p>El EV (valor de exposición) es un único número que indica lo luminosa que es una escena. EV 15 es sol intenso y EV 12 es cielo cubierto. Cada paso de 1 EV es un paso de luz: el doble o la mitad de luz.</p>
+<h3>¿El EV de esta página es a ISO 100?</h3>
+<p>Sí. El campo EV es EV100, el valor de exposición de la escena a ISO 100, que es como lo indican los fotómetros y las tablas de EV. Al cambiar el ISO cambia la velocidad o el diafragma, no el EV de la escena.</p>
+<h3>¿Por qué la velocidad no coincide con ninguna de mi cámara?</h3>
+<p>La calculadora muestra la velocidad marcada en tercios de paso más cercana, como 1/125 o 1/250, y debajo el valor exacto. En cámaras antiguas que solo tienen pasos completos, quizá tengas que redondear a la velocidad más cercana que ofrezcan.</p>
+<h3>¿Cómo sé el EV de mi escena?</h3>
+<p>Usa los preajustes de escena para un valor aproximado, o mídela. Un fotómetro, o la app Luxmark en el iPhone, lee el EV directamente de la escena.</p>
+
+<div class="cta"><h2>Consigue la versión completa en el iPhone</h2>
+<p>Esta calculadora necesita que sepas el EV. Luxmark lo mide: apunta el iPhone a la escena y lee la velocidad o el diafragma que debes poner, con los mismos cálculos que esta página. El fotómetro es gratis con un pequeño banner de anuncios. Luxmark Pro, una compra única, añade medición puntual, películas con corrección de reciprocidad, filtros ND y un registro de exposición.</p>
+<p><a class="btn" href="https://apps.apple.com/app/id6837139467?ct=web-luxmark-es">Descargar Luxmark en el App Store</a></p></div>
+<footer>© 2026 Scott Zhu (nombre de desarrollador en el App Store: 建慧 朱) · <a href="../privacy">Privacidad</a> · <a href="../support">Soporte</a> · <a href="https://scottzhu.com/apps.html">Más apps</a><!--langs--><br><span class="langs"><a href="../exposure-calculator.html" hreflang="en" lang="en">English</a> · <a href="../de/exposure-calculator.html" hreflang="de" lang="de">Deutsch</a> · <span lang="es" aria-current="page">Español</span> · <a href="../fr/exposure-calculator.html" hreflang="fr" lang="fr">Français</a> · <a href="../ja/exposure-calculator.html" hreflang="ja" lang="ja">日本語</a> · <a href="../ko/exposure-calculator.html" hreflang="ko" lang="ko">한국어</a> · <a href="../zh-hans/exposure-calculator.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-hant/exposure-calculator.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></span><!--/langs--></footer></main>
+<script src="../tools.js"></script>
+<script>
+(function () {
+  var L = window.Lux, $ = function (id) { return document.getElementById(id); };
+  function dec(x) { return String(x).replace(".", ","); }
+  function fill(sel, values, label, pick) {
+    values.forEach(function (v) { var o = document.createElement("option"); o.value = v; o.textContent = label(v); if (v === pick) o.selected = true; sel.appendChild(o); });
+  }
+  fill($("iso"), L.ISOS, String, 100);
+  fill($("ap"), L.APERTURES, L.apertureLabel, 16);
+  fill($("sh"), L.SHUTTERS, L.shutterLabel, 1 / 125);
+  function exact(t) { return t >= 1 ? dec(+t.toPrecision(3)) + " s" : "1/" + dec(+(1 / t).toPrecision(3)) + " s"; }
+  function speed(t) {
+    if (t < 1 / 8000 / 1.26) return "más rápida que 1/8000";
+    return t > 31 ? "B " + L.longLabel(t) : L.shutterLabel(L.nearest(t, L.SHUTTERS));
+  }
+  function mode() { return document.querySelector("input[name=solve]:checked").value; }
+  function update() {
+    var m = mode(), iso = +$("iso").value, ev = parseFloat($("ev").value), n = +$("ap").value, t = +$("sh").value;
+    $("ev").disabled = m === "ev"; $("ap").disabled = m === "aperture"; $("sh").disabled = m === "shutter";
+    $("scene").disabled = m === "ev";
+    if (m === "ev") { ev = L.ev100(n, t, iso); $("ev").value = ev.toFixed(1); }
+    if (!isFinite(ev)) { $("res").textContent = "Introduce un EV"; $("detail").textContent = ""; $("eq").innerHTML = ""; return; }
+    if (m === "shutter") {
+      t = L.seconds(ev, n, iso);
+      $("res").textContent = speed(t) + " a " + L.apertureLabel(n);
+      $("detail").textContent = "Exacto: " + exact(t) + " · ISO " + iso + " · EV " + dec(ev.toFixed(1)) + (t > 31 ? " · más de 30 s, usa la posición B" : "");
+      var near = L.nearest(t, L.SHUTTERS); if (t <= 30 && Math.abs(Math.log2(near / t)) < 0.2) $("sh").value = String(near);
+    } else if (m === "aperture") {
+      n = L.aperture(ev, t, iso);
+      var snapped = L.nearest(n, L.APERTURES), out = Math.log2(1 / n) > 1 / 3 ? "más abierto que f/1.0" : Math.log2(n / 32) > 1 / 3 ? "más cerrado que f/32" : "";
+      $("res").textContent = (out || L.apertureLabel(snapped)) + " a " + L.shutterLabel(t);
+      $("detail").textContent = "Exacto: f/" + n.toFixed(2) + " · ISO " + iso + " · EV " + dec(ev.toFixed(1)) + (out ? " · cambia la velocidad o el ISO" : "");
+      if (!out) $("ap").value = String(snapped);
+    } else {
+      $("res").textContent = "EV " + dec(ev.toFixed(1));
+      $("detail").textContent = L.apertureLabel(n) + " a " + L.shutterLabel(t) + ", ISO " + iso;
+    }
+    $("detail").textContent += " · unos " + Math.round(L.lux(ev)).toLocaleString("es-ES") + " lux";
+    var rows = "";
+    L.FULL_APERTURES.forEach(function (a) { rows += "<tr><td>" + L.apertureLabel(a) + "</td><td>" + speed(L.seconds(ev, a, iso)) + "</td></tr>"; });
+    $("eq").innerHTML = rows;
+  }
+  $("scene").addEventListener("change", function () { if (this.value !== "") { $("ev").value = this.value; update(); } });
+  $("s16").addEventListener("click", function () {
+    document.querySelector("input[value=shutter]").checked = true; $("ev").value = "15"; $("ap").value = "16"; $("scene").value = "15"; update();
+  });
+  ["ev", "iso", "ap", "sh"].forEach(function (id) { $(id).addEventListener("input", update); $(id).addEventListener("change", update); });
+  document.querySelectorAll("input[name=solve]").forEach(function (r) { r.addEventListener("change", update); });
+  update();
+})();
+</script></body></html>

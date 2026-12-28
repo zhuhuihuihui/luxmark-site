@@ -1,0 +1,79 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Schwarzschild-Rechner für Ilford-, Kodak- und Fuji-Filme</title>
+<meta name="description" content="Schwarzschild-Rechner: gemessene Zeit eingeben, HP5, FP4, Delta, Tri-X, T-Max 100 oder Acros II wählen, korrigierte Langzeitbelichtung erhalten.">
+<meta name="apple-itunes-app" content="app-id=6837139467">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="Schwarzschild-Rechner für Ilford-, Kodak- und Fuji-Filme"><meta property="og:description" content="Schwarzschild-Rechner: gemessene Zeit eingeben, HP5, FP4, Delta, Tri-X, T-Max 100 oder Acros II wählen, korrigierte Langzeitbelichtung erhalten.">
+<meta property="og:url" content="https://scottzhu.com/luxmark-site/de/reciprocity-calculator.html"><meta property="og:image" content="https://scottzhu.com/luxmark-site/shot.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Schwarzschild-Rechner für Ilford-, Kodak- und Fuji-Filme">
+<meta name="twitter:description" content="Schwarzschild-Rechner: gemessene Zeit eingeben, HP5, FP4, Delta, Tri-X, T-Max 100 oder Acros II wählen, korrigierte Langzeitbelichtung erhalten."><meta name="twitter:image" content="https://scottzhu.com/luxmark-site/shot.png">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/luxmark-site/de/reciprocity-calculator.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/luxmark-site/reciprocity-calculator.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/luxmark-site/de/reciprocity-calculator.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/luxmark-site/es/reciprocity-calculator.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/luxmark-site/fr/reciprocity-calculator.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/luxmark-site/ja/reciprocity-calculator.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/luxmark-site/ko/reciprocity-calculator.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/luxmark-site/zh-hans/reciprocity-calculator.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/luxmark-site/zh-hant/reciprocity-calculator.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/luxmark-site/reciprocity-calculator.html"><meta property="og:locale" content="de_DE"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="ko_KR"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="zh_TW"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Schwarzschild-Rechner", "url": "https://scottzhu.com/luxmark-site/de/reciprocity-calculator.html", "description": "Korrigiert gemessene Langzeitbelichtungen um den Schwarzschild-Effekt für 11 Filme von Ilford, Kodak und Fujifilm, nach den veröffentlichten Herstellerdaten.", "applicationCategory": "PhotographyApplication", "operatingSystem": "Any", "browserRequirements": "Erfordert JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type":"Person","name":"Scott Zhu","alternateName":"建慧 朱","url":"https://scottzhu.com/","sameAs":["https://apps.apple.com/us/developer/id1037626265"]}, "inLanguage": "de"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "de", "mainEntity": [{"@type": "Question", "name": "Ab wann muss ich den Schwarzschild-Effekt korrigieren?", "acceptedAnswer": {"@type": "Answer", "text": "Bei den meisten Filmen, sobald die gemessene Zeit länger als etwa 1 Sekunde ist. Fujifilm Acros II braucht bis 120 Sekunden keine Korrektur."}}, {"@type": "Question", "name": "Woher stammen die Zahlen?", "acceptedAnswer": {"@type": "Answer", "text": "Aus den technischen Datenblättern der Hersteller: ein Exponent pro Film bei Ilford (korrigiert = gemessen hoch p) und veröffentlichte Tabellen für Kodak Tri-X 400, Kodak T-Max 100 und Fujifilm Acros II, auf logarithmischer Skala interpoliert."}}, {"@type": "Question", "name": "Rechne ich die ND-Filterstufen vor oder nach der Korrektur ein?", "acceptedAnswer": {"@type": "Answer", "text": "Vorher. Rechne zuerst den ND-Filter auf die gemessene Zeit und korrigiere dann das Ergebnis für den Film. Der ND-Filter-Rechner auf dieser Website erledigt beides."}}, {"@type": "Question", "name": "Ist die Korrektur exakt?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Herstellerdaten sind ein Ausgangspunkt; Entwicklung, Temperatur und Motiv spielen mit hinein. Bei wichtigen Aufnahmen mach eine Belichtungsreihe mit einer Stufe länger."}}]}</script>
+</head><body><main>
+<nav><a href="./">Luxmark</a><a href="exposure-calculator.html">Belichtung</a><a href="reciprocity-calculator.html">Schwarzschild</a><a href="nd-filter-calculator.html">ND-Filter</a><a href="sunny-16-rule.html">Sunny 16</a><a href="../support">Support</a></nav>
+<p class="k">Kostenloses Werkzeug · läuft im Browser</p>
+<h1>Schwarzschild-Rechner</h1>
+<p>Gib die Zeit ein, die dein Belichtungsmesser anzeigt, und wähle deinen Film. Der Rechner liefert die Zeit, die du tatsächlich belichten musst, mit denselben Filmdaten wie die App Luxmark.</p>
+
+<form class="tool" onsubmit="return false">
+<label for="film">Film</label><select id="film"></select>
+<label for="t">Gemessene Zeit</label>
+<input id="t" type="text" inputmode="decimal" value="10" aria-describedby="thelp" autocomplete="off">
+<p class="note" id="thelp">Sekunden, ein Bruch wie 1/2 oder Minuten wie 2m oder 1:30.</p>
+<div class="out" aria-live="polite"><p class="big" id="res">–</p><p id="detail"></p></div>
+</form>
+
+<h2 id="tabh">Korrekturtabelle</h2>
+<table aria-labelledby="tabh"><thead><tr><th scope="col">Gemessen</th><th scope="col">Belichten</th><th scope="col">Zusätzliche Stufen</th></tr></thead><tbody id="tab"></tbody></table>
+
+<h2>So funktioniert es</h2>
+<ol><li>Miss die Szene mit der Blende, die du verwenden willst. Wenn du einen ND-Filter nutzt, nimm die Zeit mit Filter (der <a href="nd-filter-calculator.html">ND-Filter-Rechner</a> kann beides zusammenrechnen).</li>
+<li>Wähle den eingelegten Film und tippe die gemessene Zeit ein.</li>
+<li>Belichte die korrigierte Zeit auf Bulb, mit Drahtauslöser und Timer.</li></ol>
+<p>Wenn du die Zeit nicht verlängern kannst, öffne stattdessen die Blende um den Wert „Zusätzliche Stufen“. Beispiel: HP5 Plus braucht bei gemessenen 10 s etwa 20 s, also eine Stufe mehr. Du könntest also bei 10 s bleiben und von f/16 auf f/11 öffnen.</p>
+<h2>Die Formeln</h2>
+<p>Ilford veröffentlicht einen Exponenten p pro Film: Für gemessene Zeiten über 1 Sekunde gilt korrigierte Zeit = gemessene Zeit<sup>p</sup>. Die hier verwendeten Exponenten sind HP5 Plus 1,31, FP4 Plus 1,26, Delta 100 1,26, Delta 400 1,41, Delta 3200 1,33, Pan F Plus 1,33, SFX 200 1,43 und XP2 Super 1,31.</p>
+<p>Kodak und Fujifilm veröffentlichen stattdessen Tabellen, und der Rechner interpoliert zwischen den Punkten auf doppelt logarithmischer Skala:</p>
+<ul><li>Kodak Tri-X 400: 1 s → 2 s, 10 s → 50 s, 100 s → 1200 s.</li>
+<li>Kodak T-Max 100: 1 s → 1,26 s, 10 s → 15 s, 100 s → 200 s.</li>
+<li>Fujifilm Acros II: keine Korrektur bis 120 s, danach +½ Stufe bis 1000 s.</li></ul>
+<p>Hinter dem letzten Tabellenpunkt rechnet der Rechner auf dem letzten Abschnitt weiter, genau wie die App. Sehr lange, so extrapolierte Zeiten sind eine Schätzung. Die Spalte „Zusätzliche Stufen“ ist log₂(korrigiert ÷ gemessen). Hintergründe, Diagramme und Rechenbeispiele findest du im <a href="../reciprocity-failure-calculator.html">Leitfaden zum Schwarzschild-Effekt</a> (Englisch).</p>
+
+<h2>Häufige Fragen</h2>
+<h3>Ab wann muss ich den Schwarzschild-Effekt korrigieren?</h3>
+<p>Bei den meisten Filmen, sobald die gemessene Zeit länger als etwa 1 Sekunde ist. Fujifilm Acros II braucht bis 120 Sekunden keine Korrektur.</p>
+<h3>Woher stammen die Zahlen?</h3>
+<p>Aus den technischen Datenblättern der Hersteller: ein Exponent pro Film bei Ilford (korrigiert = gemessen hoch p) und veröffentlichte Tabellen für Kodak Tri-X 400, Kodak T-Max 100 und Fujifilm Acros II, auf logarithmischer Skala interpoliert.</p>
+<h3>Rechne ich die ND-Filterstufen vor oder nach der Korrektur ein?</h3>
+<p>Vorher. Rechne zuerst den ND-Filter auf die gemessene Zeit und korrigiere dann das Ergebnis für den Film. Der <a href="nd-filter-calculator.html">ND-Filter-Rechner</a> erledigt beides.</p>
+<h3>Ist die Korrektur exakt?</h3>
+<p>Nein. Herstellerdaten sind ein Ausgangspunkt; Entwicklung, Temperatur und Motiv spielen mit hinein. Bei wichtigen Aufnahmen mach eine Belichtungsreihe mit einer Stufe länger.</p>
+
+<div class="cta"><h2>Die volle Version fürs iPhone</h2>
+<p>Luxmark misst die Szene mit deiner iPhone-Kamera und wendet diese Korrektur für dich an. Mit Luxmark Pro, einem Einmalkauf, wählst du einen dieser 11 Filme: Die App setzt die Nennempfindlichkeit, rechnet einen ND-Filter von 1 bis 20 Stufen ein und zeigt die korrigierte Bulb-Zeit an, oder sie öffnet bei Blendenautomatik die Blende. Der Belichtungsmesser selbst ist kostenlos; jedes Pro-Werkzeug lässt sich 3-mal kostenlos testen.</p>
+<p><a class="btn" href="https://apps.apple.com/app/id6837139467?ct=web-luxmark-de">Luxmark im App Store laden</a></p></div>
+<footer>© 2026 Scott Zhu (Entwicklername im App Store: 建慧 朱) · <a href="../privacy">Datenschutz</a> · <a href="../support">Support</a> · <a href="https://scottzhu.com/apps.html">Weitere Apps</a><!--langs--><br><span class="langs"><a href="../reciprocity-calculator.html" hreflang="en" lang="en">English</a> · <span lang="de" aria-current="page">Deutsch</span> · <a href="../es/reciprocity-calculator.html" hreflang="es" lang="es">Español</a> · <a href="../fr/reciprocity-calculator.html" hreflang="fr" lang="fr">Français</a> · <a href="../ja/reciprocity-calculator.html" hreflang="ja" lang="ja">日本語</a> · <a href="../ko/reciprocity-calculator.html" hreflang="ko" lang="ko">한국어</a> · <a href="../zh-hans/reciprocity-calculator.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-hant/reciprocity-calculator.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></span><!--/langs--></footer></main>
+<script src="../tools.js"></script>
+<script>
+(function () {
+  var L = window.Lux, $ = function (id) { return document.getElementById(id); };
+  L.FILMS.forEach(function (f) { var o = document.createElement("option"); o.value = f.id; o.textContent = f.name + " (ISO " + f.iso + ")"; $("film").appendChild(o); });
+  function fmt(t) { return t < 1 ? "1/" + Math.round(1 / t) + " s" : t < 60 ? (+t.toPrecision(3)).toLocaleString("de-DE") + " s" : L.longLabel(t); }
+  function stops(a, b) { var s = Math.log2(b / a); return s < 0.05 ? "keine" : "+" + s.toFixed(1).replace(".", ","); }
+  function update() {
+    var f = L.film($("film").value), t = L.parseTime($("t").value);
+    var rows = "";
+    [1, 2, 4, 8, 15, 30, 60, 120, 240, 480].forEach(function (m) { var c = L.corrected(f, m); rows += "<tr><td>" + fmt(m) + "</td><td>" + fmt(c) + "</td><td>" + stops(m, c) + "</td></tr>"; });
+    $("tab").innerHTML = rows;
+    if (!(t > 0)) { $("res").textContent = "Zeit eingeben"; $("detail").textContent = "Zum Beispiel 10, 1/2, 2m oder 1:30."; $("t").setAttribute("aria-invalid", "true"); return; }
+    $("t").removeAttribute("aria-invalid");
+    var c = L.corrected(f, t);
+    $("res").textContent = "Belichten: " + fmt(c);
+    $("detail").textContent = f.name + ", gemessen " + fmt(t) + (c / t < 1.035 ? " · keine Korrektur nötig" : " · " + stops(t, c).slice(1) + " Stufen mehr als gemessen (" + (+c.toFixed(1)).toLocaleString("de-DE") + " s)");
+  }
+  $("film").addEventListener("change", update); $("t").addEventListener("input", update);
+  update();
+})();
+</script></body></html>

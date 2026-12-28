@@ -1,0 +1,120 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculateur d'exposition : IL, ouverture, vitesse, ISO</title>
+<meta name="description" content="Calculateur d'exposition gratuit : convertissez l'IL en vitesse ou en ouverture à tout ISO, voyez les couples équivalents et la règle du f/16. Hors ligne.">
+<meta name="apple-itunes-app" content="app-id=6837139467">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="Calculateur d'exposition : IL, ouverture, vitesse, ISO"><meta property="og:description" content="Calculateur d'exposition gratuit : convertissez l'IL en vitesse ou en ouverture à tout ISO, voyez les couples équivalents et la règle du f/16. Hors ligne.">
+<meta property="og:url" content="https://scottzhu.com/luxmark-site/fr/exposure-calculator.html"><meta property="og:image" content="https://scottzhu.com/luxmark-site/shot.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Calculateur d'exposition : IL, ouverture, vitesse, ISO">
+<meta name="twitter:description" content="Calculateur d'exposition gratuit : convertissez l'IL en vitesse ou en ouverture à tout ISO, voyez les couples équivalents et la règle du f/16. Hors ligne."><meta name="twitter:image" content="https://scottzhu.com/luxmark-site/shot.png">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/luxmark-site/fr/exposure-calculator.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/luxmark-site/exposure-calculator.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/luxmark-site/de/exposure-calculator.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/luxmark-site/es/exposure-calculator.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/luxmark-site/fr/exposure-calculator.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/luxmark-site/ja/exposure-calculator.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/luxmark-site/ko/exposure-calculator.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/luxmark-site/zh-hans/exposure-calculator.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/luxmark-site/zh-hant/exposure-calculator.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/luxmark-site/exposure-calculator.html"><meta property="og:locale" content="fr_FR"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="ko_KR"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="zh_TW"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculateur d'exposition", "url": "https://scottzhu.com/luxmark-site/fr/exposure-calculator.html", "description": "Convertissez l'IL en vitesse d'obturation ou en ouverture à tout ISO, avec les couples équivalents et un préréglage f/16 ensoleillé.", "applicationCategory": "PhotographyApplication", "operatingSystem": "Any", "browserRequirements": "Nécessite JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type":"Person","name":"Scott Zhu","alternateName":"建慧 朱","url":"https://scottzhu.com/","sameAs":["https://apps.apple.com/us/developer/id1037626265"]}, "inLanguage": "fr"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "fr", "mainEntity": [{"@type": "Question", "name": "Qu'est-ce que l'IL en photographie ?", "acceptedAnswer": {"@type": "Answer", "text": "L'IL (indice de lumination, EV en anglais) est un seul nombre qui exprime la luminosité d'une scène. IL 15 correspond à un grand soleil et IL 12 à un ciel couvert. Chaque pas de 1 IL vaut un diaphragme : deux fois plus ou deux fois moins de lumière."}}, {"@type": "Question", "name": "L'IL est-il ici exprimé à ISO 100 ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Le champ IL est l'IL100, l'indice de lumination de la scène à ISO 100, tel que l'indiquent les posemètres et les tables d'exposition. Changer l'ISO modifie la vitesse ou l'ouverture, pas l'IL de la scène."}}, {"@type": "Question", "name": "Pourquoi la vitesse ne correspond-elle pas à une vitesse de mon appareil ?", "acceptedAnswer": {"@type": "Answer", "text": "Le calculateur affiche la vitesse la plus proche au tiers de diaphragme, comme 1/125 ou 1/250, et la valeur exacte en dessous. Sur un appareil ancien qui n'a que des diaphragmes entiers, arrondissez à la vitesse disponible la plus proche."}}, {"@type": "Question", "name": "Comment connaître l'IL de ma scène ?", "acceptedAnswer": {"@type": "Answer", "text": "Utilisez les scènes types pour une valeur approximative, ou mesurez-la. Un posemètre, ou l'application Luxmark sur iPhone, lit l'IL directement sur la scène."}}]}</script>
+</head><body><main>
+<nav><a href="./">Luxmark</a><a href="exposure-calculator.html">Exposition</a><a href="reciprocity-calculator.html">Schwarzschild</a><a href="nd-filter-calculator.html">Filtre ND</a><a href="sunny-16-rule.html">f/16 ensoleillé</a><a href="../support">Assistance</a></nav>
+<p class="k">Outil gratuit · fonctionne dans votre navigateur</p>
+<h1>Calculateur d'exposition</h1>
+<p>Transformez un IL en vitesse d'obturation ou en ouverture à régler sur votre appareil, à tout ISO, ou calculez l'IL de vos réglages. Tout se passe sur cette page ; rien n'est envoyé nulle part.</p>
+
+<form class="tool" id="calc" onsubmit="return false">
+<fieldset><legend>Calculer</legend><div class="seg">
+<label><input type="radio" name="solve" value="shutter" checked> Vitesse</label>
+<label><input type="radio" name="solve" value="aperture"> Ouverture</label>
+<label><input type="radio" name="solve" value="ev"> IL</label></div></fieldset>
+<label for="scene">Scène (fixe l'IL)</label>
+<select id="scene"><option value="">Choisissez une scène type…</option>
+<option value="16">Grand soleil sur sable ou neige · IL 16</option><option value="15">Grand soleil, ombres nettes · IL 15</option>
+<option value="14">Soleil voilé, ombres douces · IL 14</option><option value="13">Nuageux lumineux, sans ombres · IL 13</option>
+<option value="12">Couvert, ou à l'ombre · IL 12</option><option value="11">Très couvert · IL 11</option>
+<option value="8">Magasin ou bureau bien éclairé · IL 8</option><option value="6">Intérieur de maison la nuit · IL 6</option>
+<option value="5">Rue éclairée la nuit · IL 5</option><option value="-3">Paysage sous la pleine lune · IL −3</option></select>
+<div class="grid">
+<div><label for="ev">IL (à ISO 100)</label><input id="ev" type="number" inputmode="decimal" step="0.1" min="-10" max="22" value="15"></div>
+<div><label for="iso">ISO</label><select id="iso"></select></div>
+<div><label for="ap">Ouverture</label><select id="ap"></select></div>
+<div><label for="sh">Vitesse</label><select id="sh"></select></div></div>
+<button type="button" id="s16">Préréglage f/16 ensoleillé</button>
+<div class="out" aria-live="polite"><p class="big" id="res">–</p><p id="detail"></p></div>
+</form>
+
+<h2>Couples équivalents</h2>
+<p>La même quantité de lumière à chaque diaphragme entier, pour votre IL et votre ISO.</p>
+<table><thead><tr><th scope="col">Ouverture</th><th scope="col">Vitesse</th></tr></thead><tbody id="eq"></tbody></table>
+
+<h2>Mode d'emploi</h2>
+<p>Choisissez ce que vous voulez calculer. Pour obtenir une vitesse, indiquez l'IL de la scène, l'ISO de votre pellicule ou de votre capteur et l'ouverture souhaitée ; le champ de vitesse se remplit tout seul. Pour obtenir une ouverture, fixez plutôt la vitesse. Pour connaître l'IL d'une scène déjà mesurée, saisissez l'ouverture, la vitesse et l'ISO donnés par votre posemètre.</p>
+<p>Si vous ne connaissez pas l'IL, les scènes types donnent un point de départ tiré des tables d'exposition classiques. Elles restent approximatives : une rue ensoleillée peut être à IL 15 en plein soleil et à IL 12 à l'ombre d'un immeuble, alors mesurez quand c'est important.</p>
+<p>Le <strong>préréglage f/16 ensoleillé</strong> fixe IL 15 et f/16. La vitesse obtenue est d'environ 1/ISO : 1/125 pour une pellicule ISO 100, 1/400 pour ISO 400. C'est la <a href="sunny-16-rule.html">règle du f/16 ensoleillé</a>.</p>
+<h2>Ce que signifient les chiffres</h2>
+<p>L'<strong>IL</strong> (indice de lumination, EV en anglais) décrit la lumière de la scène. Cette page utilise l'IL100, la valeur à ISO 100, comme les posemètres et les tables d'IL. Un IL vaut un diaphragme : IL 14 a deux fois moins de lumière qu'IL 15.</p>
+<p>La formule est IL = log₂(N² ÷ t) − log₂(ISO ÷ 100), où N est le nombre f et t le temps en secondes. Doubler l'ISO, ouvrir d'un diaphragme ou doubler le temps donne chacun un diaphragme d'exposition en plus.</p>
+<p>Les résultats sont arrondis au tiers de diaphragme marqué le plus proche (1/125, 1/160, 1/200 ; f/5.6, f/6.3, f/7.1) pour que vous puissiez vraiment les régler, avec la valeur exacte affichée en dessous. Les temps de plus de 30 secondes s'affichent en temps de pose B, par exemple 2′ 08″. Pour les poses longues sur pellicule, corrigez aussi l'<a href="reciprocity-calculator.html">effet Schwarzschild</a>, et si vous utilisez un filtre ND, voyez le <a href="nd-filter-calculator.html">calculateur de filtre ND</a>.</p>
+<p>Les lux sont indiqués pour une scène moyenne, avec la constante de posemètre qu'utilise l'application Luxmark (2,5 × 2<sup>IL</sup>). C'est une indication approximative, pas une mesure en lumière incidente.</p>
+
+<h2>Questions fréquentes</h2>
+<h3>Qu'est-ce que l'IL en photographie ?</h3>
+<p>L'IL (indice de lumination, EV en anglais) est un seul nombre qui exprime la luminosité d'une scène. IL 15 correspond à un grand soleil et IL 12 à un ciel couvert. Chaque pas de 1 IL vaut un diaphragme : deux fois plus ou deux fois moins de lumière.</p>
+<h3>L'IL est-il ici exprimé à ISO 100 ?</h3>
+<p>Oui. Le champ IL est l'IL100, l'indice de lumination de la scène à ISO 100, tel que l'indiquent les posemètres et les tables d'exposition. Changer l'ISO modifie la vitesse ou l'ouverture, pas l'IL de la scène.</p>
+<h3>Pourquoi la vitesse ne correspond-elle pas à une vitesse de mon appareil ?</h3>
+<p>Le calculateur affiche la vitesse la plus proche au tiers de diaphragme, comme 1/125 ou 1/250, et la valeur exacte en dessous. Sur un appareil ancien qui n'a que des diaphragmes entiers, arrondissez à la vitesse disponible la plus proche.</p>
+<h3>Comment connaître l'IL de ma scène ?</h3>
+<p>Utilisez les scènes types pour une valeur approximative, ou mesurez-la. Un posemètre, ou l'application Luxmark sur iPhone, lit l'IL directement sur la scène.</p>
+
+<div class="cta"><h2>La version complète sur iPhone</h2>
+<p>Ce calculateur suppose que vous connaissez l'IL. Luxmark le mesure : visez la scène avec votre iPhone et il affiche la vitesse ou l'ouverture à régler, avec les mêmes calculs que cette page. Le posemètre est gratuit avec une petite bannière publicitaire. Luxmark Pro, en achat unique, ajoute la mesure spot, les pellicules avec correction de l'effet Schwarzschild, les filtres ND et un carnet d'exposition.</p>
+<p><a class="btn" href="https://apps.apple.com/app/id6837139467?ct=web-luxmark-fr">Télécharger Luxmark dans l'App Store</a></p></div>
+<footer>© 2026 Scott Zhu (nom de développeur sur l'App Store : 建慧 朱) · <a href="../privacy">Confidentialité</a> · <a href="../support">Assistance</a> · <a href="https://scottzhu.com/apps.html">Autres apps</a><!--langs--><br><span class="langs"><a href="../exposure-calculator.html" hreflang="en" lang="en">English</a> · <a href="../de/exposure-calculator.html" hreflang="de" lang="de">Deutsch</a> · <a href="../es/exposure-calculator.html" hreflang="es" lang="es">Español</a> · <span lang="fr" aria-current="page">Français</span> · <a href="../ja/exposure-calculator.html" hreflang="ja" lang="ja">日本語</a> · <a href="../ko/exposure-calculator.html" hreflang="ko" lang="ko">한국어</a> · <a href="../zh-hans/exposure-calculator.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-hant/exposure-calculator.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></span><!--/langs--></footer></main>
+<script src="../tools.js"></script>
+<script>
+(function () {
+  var L = window.Lux, $ = function (id) { return document.getElementById(id); };
+  function fill(sel, values, label, pick) {
+    values.forEach(function (v) { var o = document.createElement("option"); o.value = v; o.textContent = label(v); if (v === pick) o.selected = true; sel.appendChild(o); });
+  }
+  fill($("iso"), L.ISOS, String, 100);
+  fill($("ap"), L.APERTURES, L.apertureLabel, 16);
+  fill($("sh"), L.SHUTTERS, L.shutterLabel, 1 / 125);
+  function num(x) { return String(x).replace(".", ","); }
+  function exact(t) { return t >= 1 ? num(+t.toPrecision(3)) + " s" : "1/" + num(+(1 / t).toPrecision(3)) + " s"; }
+  function speed(t) {
+    if (t < 1 / 8000 / 1.26) return "plus rapide que 1/8000";
+    return t > 31 ? "B " + L.longLabel(t) : L.shutterLabel(L.nearest(t, L.SHUTTERS));
+  }
+  function mode() { return document.querySelector("input[name=solve]:checked").value; }
+  function update() {
+    var m = mode(), iso = +$("iso").value, ev = parseFloat($("ev").value), n = +$("ap").value, t = +$("sh").value;
+    $("ev").disabled = m === "ev"; $("ap").disabled = m === "aperture"; $("sh").disabled = m === "shutter";
+    $("scene").disabled = m === "ev";
+    if (m === "ev") { ev = L.ev100(n, t, iso); $("ev").value = ev.toFixed(1); }
+    if (!isFinite(ev)) { $("res").textContent = "Saisissez un IL"; $("detail").textContent = ""; $("eq").innerHTML = ""; return; }
+    if (m === "shutter") {
+      t = L.seconds(ev, n, iso);
+      $("res").textContent = speed(t) + " à " + L.apertureLabel(n);
+      $("detail").textContent = "Exact : " + exact(t) + " · ISO " + iso + " · IL " + num(ev.toFixed(1)) + (t > 31 ? " · plus de 30 s, utilisez la pose B" : "");
+      var near = L.nearest(t, L.SHUTTERS); if (t <= 30 && Math.abs(Math.log2(near / t)) < 0.2) $("sh").value = String(near);
+    } else if (m === "aperture") {
+      n = L.aperture(ev, t, iso);
+      var snapped = L.nearest(n, L.APERTURES), out = Math.log2(1 / n) > 1 / 3 ? "plus ouvert que f/1.0" : Math.log2(n / 32) > 1 / 3 ? "plus fermé que f/32" : "";
+      $("res").textContent = (out || L.apertureLabel(snapped)) + " à " + L.shutterLabel(t);
+      $("detail").textContent = "Exact : f/" + n.toFixed(2) + " · ISO " + iso + " · IL " + num(ev.toFixed(1)) + (out ? " · changez la vitesse ou l'ISO" : "");
+      if (!out) $("ap").value = String(snapped);
+    } else {
+      $("res").textContent = "IL " + num(ev.toFixed(1));
+      $("detail").textContent = L.apertureLabel(n) + " à " + L.shutterLabel(t) + ", ISO " + iso;
+    }
+    $("detail").textContent += " · environ " + Math.round(L.lux(ev)).toLocaleString("fr-FR") + " lux";
+    var rows = "";
+    L.FULL_APERTURES.forEach(function (a) { rows += "<tr><td>" + L.apertureLabel(a) + "</td><td>" + speed(L.seconds(ev, a, iso)) + "</td></tr>"; });
+    $("eq").innerHTML = rows;
+  }
+  $("scene").addEventListener("change", function () { if (this.value !== "") { $("ev").value = this.value; update(); } });
+  $("s16").addEventListener("click", function () {
+    document.querySelector("input[value=shutter]").checked = true; $("ev").value = "15"; $("ap").value = "16"; $("scene").value = "15"; update();
+  });
+  ["ev", "iso", "ap", "sh"].forEach(function (id) { $(id).addEventListener("input", update); $(id).addEventListener("change", update); });
+  document.querySelectorAll("input[name=solve]").forEach(function (r) { r.addEventListener("change", update); });
+  update();
+})();
+</script></body></html>

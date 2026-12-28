@@ -1,0 +1,119 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>露出計算ツール：EV・絞り・シャッター・ISO</title>
+<meta name="description" content="無料の露出計算ツール。EVから任意のISOでのシャッター速度や絞りを計算し、同じ露出の組み合わせを一覧表示。サニー16のプリセット付き、オフラインで動作。">
+<meta name="apple-itunes-app" content="app-id=6837139467">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="露出計算ツール：EV・絞り・シャッター・ISO"><meta property="og:description" content="無料の露出計算ツール。EVから任意のISOでのシャッター速度や絞りを計算し、同じ露出の組み合わせを一覧表示。サニー16のプリセット付き、オフラインで動作。">
+<meta property="og:url" content="https://scottzhu.com/luxmark-site/ja/exposure-calculator.html"><meta property="og:image" content="https://scottzhu.com/luxmark-site/shot.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="露出計算ツール：EV・絞り・シャッター・ISO">
+<meta name="twitter:description" content="無料の露出計算ツール。EVから任意のISOでのシャッター速度や絞りを計算し、同じ露出の組み合わせを一覧表示。サニー16のプリセット付き、オフラインで動作。"><meta name="twitter:image" content="https://scottzhu.com/luxmark-site/shot.png">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/luxmark-site/ja/exposure-calculator.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/luxmark-site/exposure-calculator.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/luxmark-site/de/exposure-calculator.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/luxmark-site/es/exposure-calculator.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/luxmark-site/fr/exposure-calculator.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/luxmark-site/ja/exposure-calculator.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/luxmark-site/ko/exposure-calculator.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/luxmark-site/zh-hans/exposure-calculator.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/luxmark-site/zh-hant/exposure-calculator.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/luxmark-site/exposure-calculator.html"><meta property="og:locale" content="ja_JP"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ko_KR"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="zh_TW"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "露出計算ツール", "url": "https://scottzhu.com/luxmark-site/ja/exposure-calculator.html", "description": "EVから任意のISOでのシャッター速度や絞りを計算。同じ露出の組み合わせとサニー16のプリセット付き。", "applicationCategory": "PhotographyApplication", "operatingSystem": "Any", "browserRequirements": "JavaScriptが必要", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type":"Person","name":"Scott Zhu","alternateName":"建慧 朱","url":"https://scottzhu.com/","sameAs":["https://apps.apple.com/us/developer/id1037626265"]}, "inLanguage": "ja"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ja", "mainEntity": [{"@type": "Question", "name": "写真のEVとは何ですか？", "acceptedAnswer": {"@type": "Answer", "text": "EV（露出値）は、被写体の明るさをひとつの数値で表したものです。EV 15は晴天の強い日差し、EV 12は曇りです。EVが1違うと1段、つまり光の量が2倍または半分になります。"}}, {"@type": "Question", "name": "このEVはISO 100での値ですか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。EVの欄はEV100、つまりISO 100での被写体の露出値で、露出計やEV表と同じ表し方です。ISOを変えると変わるのはシャッター速度や絞りで、被写体のEVは変わりません。"}}, {"@type": "Question", "name": "シャッター速度がカメラの目盛りと合わないのはなぜですか？", "acceptedAnswer": {"@type": "Answer", "text": "この計算ツールは、1/125や1/250など最も近い1/3段刻みの速度と、その下に正確な値を表示します。1段刻みの速度しかない古いカメラでは、いちばん近い速度に丸めてください。"}}, {"@type": "Question", "name": "撮りたい場面のEVはどうやって調べますか？", "acceptedAnswer": {"@type": "Answer", "text": "おおよその値なら場面のプリセットを使うか、測光してください。露出計やiPhoneのLuxmarkアプリなら、被写体そのものからEVを読み取れます。"}}]}</script>
+</head><body><main>
+<nav><a href="./">Luxmark</a><a href="exposure-calculator.html">露出計算</a><a href="reciprocity-calculator.html">相反則不軌</a><a href="nd-filter-calculator.html">NDフィルター</a><a href="sunny-16-rule.html">サニー16</a><a href="../support">サポート</a></nav>
+<p class="k">無料ツール · ブラウザで動作</p>
+<h1>露出計算ツール</h1>
+<p>EVから、任意のISOでカメラに設定するシャッター速度や絞りを求めたり、手元の設定のEVを計算したりできます。計算はすべてこのページの中で行われ、どこにも送信されません。</p>
+
+<form class="tool" id="calc" onsubmit="return false">
+<fieldset><legend>求める値</legend><div class="seg">
+<label><input type="radio" name="solve" value="shutter" checked> シャッター速度</label>
+<label><input type="radio" name="solve" value="aperture"> 絞り</label>
+<label><input type="radio" name="solve" value="ev"> EV</label></div></fieldset>
+<label for="scene">場面（EVを設定）</label>
+<select id="scene"><option value="">よくある場面を選ぶ…</option>
+<option value="16">砂浜や雪の上の強い日差し · EV 16</option><option value="15">晴天、くっきりした影 · EV 15</option>
+<option value="14">薄日、やわらかい影 · EV 14</option><option value="13">明るい曇り、影なし · EV 13</option>
+<option value="12">曇り、または日陰 · EV 12</option><option value="11">厚い曇り · EV 11</option>
+<option value="8">明るい店内やオフィス · EV 8</option><option value="6">夜の室内 · EV 6</option>
+<option value="5">街灯のある夜の通り · EV 5</option><option value="-3">満月の夜の風景 · EV −3</option></select>
+<div class="grid">
+<div><label for="ev">EV（ISO 100）</label><input id="ev" type="number" inputmode="decimal" step="0.1" min="-10" max="22" value="15"></div>
+<div><label for="iso">ISO</label><select id="iso"></select></div>
+<div><label for="ap">絞り</label><select id="ap"></select></div>
+<div><label for="sh">シャッター速度</label><select id="sh"></select></div></div>
+<button type="button" id="s16">サニー16のプリセット</button>
+<div class="out" aria-live="polite"><p class="big" id="res">–</p><p id="detail"></p></div>
+</form>
+
+<h2>同じ露出の組み合わせ</h2>
+<p>現在のEVとISOで、1段ごとの各絞りに対して同じ光量になるシャッター速度です。</p>
+<table><thead><tr><th scope="col">絞り</th><th scope="col">シャッター速度</th></tr></thead><tbody id="eq"></tbody></table>
+
+<h2>使い方</h2>
+<p>まず求めたい値を選びます。シャッター速度を求めるには、場面のEV、フィルムやセンサーのISO、使いたい絞りを設定すると、シャッター速度の欄が自動で埋まります。絞りを求めるときは、代わりにシャッター速度を設定します。すでに測光した場面のEVを知りたいときは、露出計が示した絞り、シャッター速度、ISOを入力してください。</p>
+<p>EVがわからない場合は、場面のプリセットが昔ながらの露出表にもとづく目安になります。あくまでおおよその値です。晴れた通りでも、ひらけた場所ではEV 15、建物の陰ではEV 12になることがあるので、大事な場面では測光してください。</p>
+<p><strong>サニー16のプリセット</strong>はEV 15とf/16を設定します。シャッター速度はおよそ1/ISOになり、ISO 100のフィルムなら1/125、ISO 400なら1/400です。これが<a href="sunny-16-rule.html">サニー16の法則</a>です。</p>
+<h2>数値の意味</h2>
+<p><strong>EV</strong>（露出値）は被写体の光の量を表します。このページでは露出計やEV表と同じく、ISO 100での値であるEV100を使います。EV 1は1段で、EV 14の光はEV 15の半分です。</p>
+<p>計算式は EV = log₂(N² ÷ t) − log₂(ISO ÷ 100) で、Nは絞り値（F値）、tは秒単位の時間です。ISOを2倍にする、絞りを1段開ける、時間を2倍にする、のいずれでも露出は1段増えます。</p>
+<p>結果は実際にダイヤルで設定できるよう、最も近い1/3段刻みの値（1/125、1/160、1/200、f/5.6、f/6.3、f/7.1）に合わせ、その下に正確な値を表示します。30秒を超える時間は「2′ 08″」のようなバルブの時間で表示します。フィルムで長時間露光をするなら<a href="reciprocity-calculator.html">相反則不軌</a>も補正し、NDフィルターを使うなら<a href="nd-filter-calculator.html">NDフィルター計算ツール</a>もご覧ください。</p>
+<p>ルクスは平均的な被写体として、Luxmarkアプリと同じ露出計定数（2.5 × 2<sup>EV</sup>）で表示しています。おおよその目安で、入射光式の測定値ではありません。</p>
+
+<h2>よくある質問</h2>
+<h3>写真のEVとは何ですか？</h3>
+<p>EV（露出値）は、被写体の明るさをひとつの数値で表したものです。EV 15は晴天の強い日差し、EV 12は曇りです。EVが1違うと1段、つまり光の量が2倍または半分になります。</p>
+<h3>このEVはISO 100での値ですか？</h3>
+<p>はい。EVの欄はEV100、つまりISO 100での被写体の露出値で、露出計やEV表と同じ表し方です。ISOを変えると変わるのはシャッター速度や絞りで、被写体のEVは変わりません。</p>
+<h3>シャッター速度がカメラの目盛りと合わないのはなぜですか？</h3>
+<p>この計算ツールは、1/125や1/250など最も近い1/3段刻みの速度と、その下に正確な値を表示します。1段刻みの速度しかない古いカメラでは、いちばん近い速度に丸めてください。</p>
+<h3>撮りたい場面のEVはどうやって調べますか？</h3>
+<p>おおよその値なら場面のプリセットを使うか、測光してください。露出計やiPhoneのLuxmarkアプリなら、被写体そのものからEVを読み取れます。</p>
+
+<div class="cta"><h2>iPhoneで完全版を使う</h2>
+<p>この計算ツールではEVを自分で知っている必要があります。LuxmarkならEVを測れます。iPhoneを被写体に向けるだけで、このページと同じ計算で設定すべきシャッター速度や絞りがわかります。露出計は無料で、小さなバナー広告が1つ表示されます。買い切りのLuxmark Proで、スポット測光、相反則不軌を補正するフィルムのプリセット、NDフィルター、露出メモが加わります。</p>
+<p><a class="btn" href="https://apps.apple.com/app/id6837139467?ct=web-luxmark-ja">App Store で Luxmark をダウンロード</a></p></div>
+<footer>© 2026 Scott Zhu (App Store のデベロッパ名: 建慧 朱) · <a href="../privacy">プライバシー</a> · <a href="../support">サポート</a> · <a href="https://scottzhu.com/apps.html">その他のアプリ</a><!--langs--><br><span class="langs"><a href="../exposure-calculator.html" hreflang="en" lang="en">English</a> · <a href="../de/exposure-calculator.html" hreflang="de" lang="de">Deutsch</a> · <a href="../es/exposure-calculator.html" hreflang="es" lang="es">Español</a> · <a href="../fr/exposure-calculator.html" hreflang="fr" lang="fr">Français</a> · <span lang="ja" aria-current="page">日本語</span> · <a href="../ko/exposure-calculator.html" hreflang="ko" lang="ko">한국어</a> · <a href="../zh-hans/exposure-calculator.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-hant/exposure-calculator.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></span><!--/langs--></footer></main>
+<script src="../tools.js"></script>
+<script>
+(function () {
+  var L = window.Lux, $ = function (id) { return document.getElementById(id); };
+  function fill(sel, values, label, pick) {
+    values.forEach(function (v) { var o = document.createElement("option"); o.value = v; o.textContent = label(v); if (v === pick) o.selected = true; sel.appendChild(o); });
+  }
+  fill($("iso"), L.ISOS, String, 100);
+  fill($("ap"), L.APERTURES, L.apertureLabel, 16);
+  fill($("sh"), L.SHUTTERS, L.shutterLabel, 1 / 125);
+  function exact(t) { return t >= 1 ? (+t.toPrecision(3)) + " 秒" : "1/" + (+(1 / t).toPrecision(3)) + " 秒"; }
+  function speed(t) {
+    if (t < 1 / 8000 / 1.26) return "1/8000より高速";
+    return t > 31 ? "B " + L.longLabel(t) : L.shutterLabel(L.nearest(t, L.SHUTTERS));
+  }
+  function mode() { return document.querySelector("input[name=solve]:checked").value; }
+  function update() {
+    var m = mode(), iso = +$("iso").value, ev = parseFloat($("ev").value), n = +$("ap").value, t = +$("sh").value;
+    $("ev").disabled = m === "ev"; $("ap").disabled = m === "aperture"; $("sh").disabled = m === "shutter";
+    $("scene").disabled = m === "ev";
+    if (m === "ev") { ev = L.ev100(n, t, iso); $("ev").value = ev.toFixed(1); }
+    if (!isFinite(ev)) { $("res").textContent = "EVを入力してください"; $("detail").textContent = ""; $("eq").innerHTML = ""; return; }
+    if (m === "shutter") {
+      t = L.seconds(ev, n, iso);
+      $("res").textContent = speed(t) + "・" + L.apertureLabel(n);
+      $("detail").textContent = "正確な値：" + exact(t) + " · ISO " + iso + " · EV " + ev.toFixed(1) + (t > 31 ? " · 30秒を超えるのでバルブを使用" : "");
+      var near = L.nearest(t, L.SHUTTERS); if (t <= 30 && Math.abs(Math.log2(near / t)) < 0.2) $("sh").value = String(near);
+    } else if (m === "aperture") {
+      n = L.aperture(ev, t, iso);
+      var snapped = L.nearest(n, L.APERTURES), out = Math.log2(1 / n) > 1 / 3 ? "f/1.0より明るい" : Math.log2(n / 32) > 1 / 3 ? "f/32より暗い" : "";
+      $("res").textContent = (out || L.apertureLabel(snapped)) + "・" + L.shutterLabel(t);
+      $("detail").textContent = "正確な値：f/" + n.toFixed(2) + " · ISO " + iso + " · EV " + ev.toFixed(1) + (out ? " · シャッター速度かISOを変えてください" : "");
+      if (!out) $("ap").value = String(snapped);
+    } else {
+      $("res").textContent = "EV " + ev.toFixed(1);
+      $("detail").textContent = L.apertureLabel(n) + "・" + L.shutterLabel(t) + "、ISO " + iso;
+    }
+    $("detail").textContent += " · 約" + Math.round(L.lux(ev)).toLocaleString("ja-JP") + "ルクス";
+    var rows = "";
+    L.FULL_APERTURES.forEach(function (a) { rows += "<tr><td>" + L.apertureLabel(a) + "</td><td>" + speed(L.seconds(ev, a, iso)) + "</td></tr>"; });
+    $("eq").innerHTML = rows;
+  }
+  $("scene").addEventListener("change", function () { if (this.value !== "") { $("ev").value = this.value; update(); } });
+  $("s16").addEventListener("click", function () {
+    document.querySelector("input[value=shutter]").checked = true; $("ev").value = "15"; $("ap").value = "16"; $("scene").value = "15"; update();
+  });
+  ["ev", "iso", "ap", "sh"].forEach(function (id) { $(id).addEventListener("input", update); $(id).addEventListener("change", update); });
+  document.querySelectorAll("input[name=solve]").forEach(function (r) { r.addEventListener("change", update); });
+  update();
+})();
+</script></body></html>

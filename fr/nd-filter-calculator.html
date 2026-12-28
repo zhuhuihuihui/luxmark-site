@@ -1,0 +1,80 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculateur de filtre ND : temps de pose ND8, ND64, ND1000</title>
+<meta name="description" content="Calculateur de filtre ND gratuit : saisissez votre vitesse et 1 à 20 IL de ND (ND8, ND64, ND1000) pour obtenir la pose longue, avec correction argentique.">
+<meta name="apple-itunes-app" content="app-id=6837139467">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="Calculateur de filtre ND : temps de pose ND8, ND64, ND1000"><meta property="og:description" content="Calculateur de filtre ND gratuit : saisissez votre vitesse et 1 à 20 IL de ND (ND8, ND64, ND1000) pour obtenir la pose longue, avec correction argentique.">
+<meta property="og:url" content="https://scottzhu.com/luxmark-site/fr/nd-filter-calculator.html"><meta property="og:image" content="https://scottzhu.com/luxmark-site/shot.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Calculateur de filtre ND : temps de pose ND8, ND64, ND1000">
+<meta name="twitter:description" content="Calculateur de filtre ND gratuit : saisissez votre vitesse et 1 à 20 IL de ND (ND8, ND64, ND1000) pour obtenir la pose longue, avec correction argentique."><meta name="twitter:image" content="https://scottzhu.com/luxmark-site/shot.png">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/luxmark-site/fr/nd-filter-calculator.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/luxmark-site/nd-filter-calculator.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/luxmark-site/de/nd-filter-calculator.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/luxmark-site/es/nd-filter-calculator.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/luxmark-site/fr/nd-filter-calculator.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/luxmark-site/ja/nd-filter-calculator.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/luxmark-site/ko/nd-filter-calculator.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/luxmark-site/zh-hans/nd-filter-calculator.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/luxmark-site/zh-hant/nd-filter-calculator.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/luxmark-site/nd-filter-calculator.html"><meta property="og:locale" content="fr_FR"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="ko_KR"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="zh_TW"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculateur de filtre ND", "url": "https://scottzhu.com/luxmark-site/fr/nd-filter-calculator.html", "description": "Calcule le temps de pose derrière un filtre ND de 1 à 20 IL, avec correction facultative de l'effet Schwarzschild pour l'argentique.", "applicationCategory": "PhotographyApplication", "operatingSystem": "Any", "browserRequirements": "Nécessite JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type":"Person","name":"Scott Zhu","alternateName":"建慧 朱","url":"https://scottzhu.com/","sameAs":["https://apps.apple.com/us/developer/id1037626265"]}, "inLanguage": "fr"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "fr", "mainEntity": [{"@type": "Question", "name": "Quel temps de pose avec un filtre ND1000 ?", "acceptedAnswer": {"@type": "Answer", "text": "Un ND1000 vaut 10 IL : le temps est multiplié par 1024. 1/125 s devient environ 8 secondes et 1/15 s environ 1 minute 8 secondes."}}, {"@type": "Question", "name": "Que signifient ND8, ND64 et ND1000 ?", "acceptedAnswer": {"@type": "Answer", "text": "Le nombre indique de combien le filtre réduit la lumière : un ND8 laisse passer 1/8 (3 IL), un ND64 1/64 (6 IL) et un ND1000 environ 1/1000 (10 IL). La densité optique, par exemple 0,9, 1,8 ou 3,0, vaut 0,3 par IL."}}, {"@type": "Question", "name": "Faut-il corriger l'effet Schwarzschild avec un filtre ND ?", "acceptedAnswer": {"@type": "Answer", "text": "En argentique, oui, dès que le temps derrière le filtre dépasse environ une seconde. Choisissez votre pellicule dans le calculateur : il applique la correction du fabricant après le filtre."}}, {"@type": "Question", "name": "Peut-on mesurer à travers un filtre ND puissant ?", "acceptedAnswer": {"@type": "Answer", "text": "Souvent pas de façon fiable : un filtre de 10 IL est trop sombre pour beaucoup de posemètres et de viseurs. Mesurez sans le filtre, puis utilisez ce calculateur."}}]}</script>
+</head><body><main>
+<nav><a href="./">Luxmark</a><a href="exposure-calculator.html">Exposition</a><a href="reciprocity-calculator.html">Schwarzschild</a><a href="nd-filter-calculator.html">Filtre ND</a><a href="sunny-16-rule.html">f/16 ensoleillé</a><a href="../support">Assistance</a></nav>
+<p class="k">Outil gratuit · fonctionne dans votre navigateur</p>
+<h1>Calculateur de filtre ND</h1>
+<p>Saisissez la vitesse mesurée sans le filtre et la densité de votre filtre ND. Le calculateur donne le nouveau temps de pose et, en argentique, peut aussi ajouter la correction de l'effet Schwarzschild.</p>
+
+<form class="tool" onsubmit="return false">
+<label for="t">Vitesse sans le filtre</label>
+<input id="t" type="text" inputmode="decimal" value="1/125" aria-describedby="thelp" autocomplete="off">
+<p class="note" id="thelp">Une fraction comme 1/125, des secondes comme 2, ou des minutes comme 1:30.</p>
+<label for="nd">Filtre ND</label><select id="nd"></select>
+<label for="film">Pellicule (facultatif, ajoute la correction Schwarzschild)</label><select id="film"><option value="">Numérique, ou sans correction</option></select>
+<div class="out" aria-live="polite"><p class="big" id="res">–</p><p id="detail"></p></div>
+</form>
+
+<h2 id="tabh">Tous les filtres à cette vitesse</h2>
+<table aria-labelledby="tabh"><thead><tr><th scope="col">Filtre</th><th scope="col">Temps</th></tr></thead><tbody id="tab"></tbody></table>
+
+<h2>Mode d'emploi</h2>
+<ol><li>Mesurez la scène sans le filtre, à l'ouverture voulue. Les filtres ND puissants sont trop sombres pour beaucoup de posemètres et de viseurs.</li>
+<li>Saisissez cette vitesse, puis choisissez votre filtre en IL ou par son nom : ND8 vaut 3 IL, ND64 vaut 6 et ND1000 vaut 10.</li>
+<li>Si vous photographiez en argentique, choisissez la pellicule pour que le temps soit corrigé de l'effet Schwarzschild.</li>
+<li>Montez le filtre, passez l'appareil en pose B et chronométrez la pose avec un déclencheur souple.</li></ol>
+<h2>Ce que signifient les chiffres</h2>
+<p>Chaque IL de ND divise la lumière par deux, donc le temps double : nouveau temps = temps × 2<sup>IL</sup>. Un filtre de 10 IL multiplie par 1024, ce qui transforme 1/125 s en environ 8 secondes. Les filtres sont vendus sous trois noms pour la même chose : en IL (10), en facteur de filtre (ND1000, en réalité 1024) et en densité optique (3,0, soit 0,3 par IL).</p>
+<p>Les temps inférieurs à une seconde s'affichent à la vitesse marquée la plus proche. À partir de 60 secondes, ils s'affichent en temps de pose B : 2′ 08″ signifie 2 minutes 8 secondes et 1h 04′ signifie 1 heure 4 minutes.</p>
+<p>En argentique, le temps obtenu avec le filtre est ensuite corrigé d'après les données de réciprocité publiées par le fabricant de la pellicule, les mêmes que dans le <a href="reciprocity-calculator.html">calculateur de l'effet Schwarzschild</a>. Les capteurs numériques n'ont pas besoin de correction. Les filtres réels sont rarement exacts et certains ajoutent une dominante de couleur : testez le vôtre une fois et faites un bracketing si c'est important.</p>
+
+<h2>Questions fréquentes</h2>
+<h3>Quel temps de pose avec un filtre ND1000 ?</h3>
+<p>Un ND1000 vaut 10 IL : le temps est multiplié par 1024. 1/125 s devient environ 8 secondes et 1/15 s environ 1 minute 8 secondes.</p>
+<h3>Que signifient ND8, ND64 et ND1000 ?</h3>
+<p>Le nombre indique de combien le filtre réduit la lumière : un ND8 laisse passer 1/8 (3 IL), un ND64 1/64 (6 IL) et un ND1000 environ 1/1000 (10 IL). La densité optique, par exemple 0,9, 1,8 ou 3,0, vaut 0,3 par IL.</p>
+<h3>Faut-il corriger l'effet Schwarzschild avec un filtre ND ?</h3>
+<p>En argentique, oui, dès que le temps derrière le filtre dépasse environ une seconde. Choisissez votre pellicule dans le calculateur : il applique la correction du fabricant après le filtre.</p>
+<h3>Peut-on mesurer à travers un filtre ND puissant ?</h3>
+<p>Souvent pas de façon fiable : un filtre de 10 IL est trop sombre pour beaucoup de posemètres et de viseurs. Mesurez sans le filtre, puis utilisez ce calculateur.</p>
+
+<div class="cta"><h2>La version complète sur iPhone</h2>
+<p>Luxmark fait aussi la mesure. Visez la scène avec votre iPhone, réglez votre filtre ND et votre pellicule, et Luxmark Pro affiche le temps de pose B avec la correction de l'effet Schwarzschild déjà appliquée. Le posemètre est gratuit avec une petite bannière publicitaire ; Luxmark Pro est un achat unique, et chaque outil Pro peut être essayé 3 fois gratuitement.</p>
+<p><a class="btn" href="https://apps.apple.com/app/id6837139467?ct=web-luxmark-fr">Télécharger Luxmark dans l'App Store</a></p></div>
+<footer>© 2026 Scott Zhu (nom de développeur sur l'App Store : 建慧 朱) · <a href="../privacy">Confidentialité</a> · <a href="../support">Assistance</a> · <a href="https://scottzhu.com/apps.html">Autres apps</a><!--langs--><br><span class="langs"><a href="../nd-filter-calculator.html" hreflang="en" lang="en">English</a> · <a href="../de/nd-filter-calculator.html" hreflang="de" lang="de">Deutsch</a> · <a href="../es/nd-filter-calculator.html" hreflang="es" lang="es">Español</a> · <span lang="fr" aria-current="page">Français</span> · <a href="../ja/nd-filter-calculator.html" hreflang="ja" lang="ja">日本語</a> · <a href="../ko/nd-filter-calculator.html" hreflang="ko" lang="ko">한국어</a> · <a href="../zh-hans/nd-filter-calculator.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-hant/nd-filter-calculator.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></span><!--/langs--></footer></main>
+<script src="../tools.js"></script>
+<script>
+(function () {
+  var L = window.Lux, $ = function (id) { return document.getElementById(id); };
+  for (var s = 0; s <= 20; s++) { var o = document.createElement("option"); o.value = s; o.textContent = L.ndLabel(s); if (s === 10) o.selected = true; $("nd").appendChild(o); }
+  L.FILMS.forEach(function (f) { var o = document.createElement("option"); o.value = f.id; o.textContent = f.name; $("film").appendChild(o); });
+  function fmt(t) { return t >= 60 ? L.longLabel(t) : t > 30 ? Math.round(t) + "\u2033" : L.shutterLabel(L.nearest(t, L.SHUTTERS)); }
+  function total(base, stops, f) { var t = L.ndSeconds(base, stops); return f ? L.corrected(f, t) : t; }
+  function update() {
+    var base = L.parseTime($("t").value.replace(/,/g, ".")), stops = +$("nd").value, f = L.film($("film").value);
+    if (!(base > 0)) { $("res").textContent = "Saisissez une vitesse"; $("detail").textContent = "Par exemple 1/125, 2 ou 1:30."; $("tab").innerHTML = ""; $("t").setAttribute("aria-invalid", "true"); return; }
+    $("t").removeAttribute("aria-invalid");
+    var nd = L.ndSeconds(base, stops), t = total(base, stops, f);
+    $("res").textContent = (t >= 1 ? "B " : "") + fmt(t);
+    var d = (+t.toPrecision(4)).toLocaleString("fr-FR", { maximumFractionDigits: 6 }) + " s";
+    if (f) d += " · " + fmt(nd) + " avec le filtre, " + fmt(t) + " après correction " + f.name;
+    $("detail").textContent = d;
+    var rows = "";
+    for (var s = 1; s <= 20; s++) rows += "<tr><td>" + L.ndLabel(s) + "</td><td>" + fmt(total(base, s, f)) + "</td></tr>";
+    $("tab").innerHTML = rows;
+  }
+  ["t", "nd", "film"].forEach(function (id) { $(id).addEventListener("input", update); $(id).addEventListener("change", update); });
+  update();
+})();
+</script></body></html>

@@ -1,0 +1,119 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>노출 계산기: EV, 조리개, 셔터, ISO</title>
+<meta name="description" content="무료 노출 계산기. 어떤 ISO에서든 EV를 셔터 속도나 조리개로 바꾸고, 같은 노출 조합과 써니 16 프리셋을 확인하세요. 오프라인에서도 작동합니다.">
+<meta name="apple-itunes-app" content="app-id=6837139467">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="노출 계산기: EV, 조리개, 셔터, ISO"><meta property="og:description" content="무료 노출 계산기. 어떤 ISO에서든 EV를 셔터 속도나 조리개로 바꾸고, 같은 노출 조합과 써니 16 프리셋을 확인하세요. 오프라인에서도 작동합니다.">
+<meta property="og:url" content="https://scottzhu.com/luxmark-site/ko/exposure-calculator.html"><meta property="og:image" content="https://scottzhu.com/luxmark-site/shot.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="노출 계산기: EV, 조리개, 셔터, ISO">
+<meta name="twitter:description" content="무료 노출 계산기. 어떤 ISO에서든 EV를 셔터 속도나 조리개로 바꾸고, 같은 노출 조합과 써니 16 프리셋을 확인하세요. 오프라인에서도 작동합니다."><meta name="twitter:image" content="https://scottzhu.com/luxmark-site/shot.png">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/luxmark-site/ko/exposure-calculator.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/luxmark-site/exposure-calculator.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/luxmark-site/de/exposure-calculator.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/luxmark-site/es/exposure-calculator.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/luxmark-site/fr/exposure-calculator.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/luxmark-site/ja/exposure-calculator.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/luxmark-site/ko/exposure-calculator.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/luxmark-site/zh-hans/exposure-calculator.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/luxmark-site/zh-hant/exposure-calculator.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/luxmark-site/exposure-calculator.html"><meta property="og:locale" content="ko_KR"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="zh_TW"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "노출 계산기", "url": "https://scottzhu.com/luxmark-site/ko/exposure-calculator.html", "description": "어떤 ISO에서든 EV를 셔터 속도나 조리개로 바꾸고, 같은 노출 조합과 써니 16 프리셋을 제공합니다.", "applicationCategory": "PhotographyApplication", "operatingSystem": "Any", "browserRequirements": "JavaScript 필요", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type":"Person","name":"Scott Zhu","alternateName":"建慧 朱","url":"https://scottzhu.com/","sameAs":["https://apps.apple.com/us/developer/id1037626265"]}, "inLanguage": "ko"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ko", "mainEntity": [{"@type": "Question", "name": "사진에서 EV란 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "EV(노출값)는 장면이 얼마나 밝은지를 하나의 숫자로 나타낸 것입니다. EV 15는 강한 햇빛, EV 12는 흐린 날입니다. EV가 1 달라지면 1스톱, 즉 빛이 두 배 또는 절반이 됩니다."}}, {"@type": "Question", "name": "여기서 EV는 ISO 100 기준인가요?", "acceptedAnswer": {"@type": "Answer", "text": "네. EV 칸은 EV100, 즉 ISO 100에서의 장면 노출값으로, 노출계와 EV 표가 쓰는 방식과 같습니다. ISO를 바꾸면 장면 EV가 아니라 셔터 속도나 조리개가 바뀝니다."}}, {"@type": "Question", "name": "셔터 속도가 내 카메라의 속도와 맞지 않는 이유는 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "계산기는 1/125나 1/250처럼 가장 가까운 1/3스톱 눈금의 속도를 보여 주고, 그 아래에 정확한 값을 표시합니다. 1스톱 단위만 있는 오래된 카메라라면 가장 가까운 속도로 반올림해야 할 수 있습니다."}}, {"@type": "Question", "name": "내 장면의 EV는 어떻게 알 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "대략적인 값은 장면 프리셋을 쓰거나, 직접 측광하세요. 노출계나 iPhone용 Luxmark 앱이 장면에서 EV를 직접 읽어 줍니다."}}]}</script>
+</head><body><main>
+<nav><a href="./">Luxmark</a><a href="exposure-calculator.html">노출</a><a href="reciprocity-calculator.html">상반칙 불궤</a><a href="nd-filter-calculator.html">ND 필터</a><a href="sunny-16-rule.html">써니 16</a><a href="../support">지원</a></nav>
+<p class="k">무료 도구 · 브라우저에서 작동</p>
+<h1>노출 계산기</h1>
+<p>EV를 어떤 ISO에서든 카메라에 설정할 셔터 속도나 조리개로 바꾸거나, 지금 설정의 EV를 계산하세요. 모든 계산은 이 페이지 안에서 이루어지며 아무것도 전송되지 않습니다.</p>
+
+<form class="tool" id="calc" onsubmit="return false">
+<fieldset><legend>구할 값</legend><div class="seg">
+<label><input type="radio" name="solve" value="shutter" checked> 셔터 속도</label>
+<label><input type="radio" name="solve" value="aperture"> 조리개</label>
+<label><input type="radio" name="solve" value="ev"> EV</label></div></fieldset>
+<label for="scene">장면(EV를 설정)</label>
+<select id="scene"><option value="">대표적인 장면 선택…</option>
+<option value="16">모래나 눈 위의 강한 햇빛 · EV 16</option><option value="15">강한 햇빛, 짙은 그림자 · EV 15</option>
+<option value="14">옅은 햇빛, 부드러운 그림자 · EV 14</option><option value="13">밝게 흐림, 그림자 없음 · EV 13</option>
+<option value="12">흐린 날 또는 그늘 · EV 12</option><option value="11">짙게 흐림 · EV 11</option>
+<option value="8">밝은 상점이나 사무실 · EV 8</option><option value="6">밤의 실내 · EV 6</option>
+<option value="5">조명이 켜진 밤거리 · EV 5</option><option value="-3">보름달 아래 풍경 · EV −3</option></select>
+<div class="grid">
+<div><label for="ev">EV(ISO 100 기준)</label><input id="ev" type="number" inputmode="decimal" step="0.1" min="-10" max="22" value="15"></div>
+<div><label for="iso">ISO</label><select id="iso"></select></div>
+<div><label for="ap">조리개</label><select id="ap"></select></div>
+<div><label for="sh">셔터 속도</label><select id="sh"></select></div></div>
+<button type="button" id="s16">써니 16 프리셋</button>
+<div class="out" aria-live="polite"><p class="big" id="res">–</p><p id="detail"></p></div>
+</form>
+
+<h2>같은 노출 조합</h2>
+<p>현재 EV와 ISO에서, 1스톱 단위 조리개마다 같은 양의 빛이 되는 셔터 속도입니다.</p>
+<table><thead><tr><th scope="col">조리개</th><th scope="col">셔터 속도</th></tr></thead><tbody id="eq"></tbody></table>
+
+<h2>사용 방법</h2>
+<p>구할 값을 고르세요. 셔터 속도를 구하려면 장면의 EV, 필름이나 센서의 ISO, 원하는 조리개를 설정하면 셔터 속도 칸이 자동으로 채워집니다. 조리개를 구하려면 대신 셔터 속도를 설정하세요. 이미 측광한 장면의 EV를 구하려면 노출계가 알려 준 조리개, 셔터 속도, ISO를 입력하세요.</p>
+<p>EV를 모른다면 장면 프리셋이 전통적인 노출표를 바탕으로 출발점을 알려 줍니다. 어디까지나 대략적인 값입니다. 햇빛 드는 거리도 탁 트인 곳은 EV 15, 건물 그늘은 EV 12일 수 있으니, 중요한 컷은 측광하세요.</p>
+<p><strong>써니 16 프리셋</strong>은 EV 15와 f/16을 설정합니다. 셔터 속도는 약 1/ISO가 됩니다. ISO 100 필름이면 1/125, ISO 400이면 1/400입니다. 이것이 <a href="sunny-16-rule.html">써니 16 법칙</a>입니다.</p>
+<h2>숫자의 의미</h2>
+<p><strong>EV</strong>(노출값)는 장면의 빛을 나타냅니다. 이 페이지는 노출계와 EV 차트처럼 ISO 100 기준 값인 EV100을 씁니다. EV 1은 1스톱이며, EV 14는 EV 15의 절반의 빛입니다.</p>
+<p>공식은 EV = log₂(N² ÷ t) − log₂(ISO ÷ 100)이며, N은 f값, t는 초 단위 시간입니다. ISO를 두 배로, 조리개를 1스톱 열거나, 시간을 두 배로 하면 각각 노출이 1스톱 늘어납니다.</p>
+<p>결과는 실제로 다이얼에 맞출 수 있도록 가장 가까운 1/3스톱 눈금(1/125, 1/160, 1/200, f/5.6, f/6.3, f/7.1)으로 맞추고, 정확한 값은 그 아래에 표시합니다. 30초보다 긴 시간은 2′ 08″ 같은 벌브 시간으로 표시합니다. 필름으로 장노출할 때는 <a href="reciprocity-calculator.html">상반칙 불궤</a>도 보정하고, ND 필터를 쓴다면 <a href="nd-filter-calculator.html">ND 필터 계산기</a>를 참고하세요.</p>
+<p>럭스는 Luxmark 앱과 같은 노출계 상수(2.5 × 2<sup>EV</sup>)로 평균적인 장면을 가정해 표시합니다. 대략적인 참고값이며 입사광 측정값이 아닙니다.</p>
+
+<h2>자주 묻는 질문</h2>
+<h3>사진에서 EV란 무엇인가요?</h3>
+<p>EV(노출값)는 장면이 얼마나 밝은지를 하나의 숫자로 나타낸 것입니다. EV 15는 강한 햇빛, EV 12는 흐린 날입니다. EV가 1 달라지면 1스톱, 즉 빛이 두 배 또는 절반이 됩니다.</p>
+<h3>여기서 EV는 ISO 100 기준인가요?</h3>
+<p>네. EV 칸은 EV100, 즉 ISO 100에서의 장면 노출값으로, 노출계와 EV 표가 쓰는 방식과 같습니다. ISO를 바꾸면 장면 EV가 아니라 셔터 속도나 조리개가 바뀝니다.</p>
+<h3>셔터 속도가 내 카메라의 속도와 맞지 않는 이유는 무엇인가요?</h3>
+<p>계산기는 1/125나 1/250처럼 가장 가까운 1/3스톱 눈금의 속도를 보여 주고, 그 아래에 정확한 값을 표시합니다. 1스톱 단위만 있는 오래된 카메라라면 가장 가까운 속도로 반올림해야 할 수 있습니다.</p>
+<h3>내 장면의 EV는 어떻게 알 수 있나요?</h3>
+<p>대략적인 값은 장면 프리셋을 쓰거나, 직접 측광하세요. 노출계나 iPhone용 Luxmark 앱이 장면에서 EV를 직접 읽어 줍니다.</p>
+
+<div class="cta"><h2>iPhone에서 정식 버전 사용하기</h2>
+<p>이 계산기는 EV를 알아야 쓸 수 있습니다. Luxmark는 EV를 직접 잽니다. iPhone을 장면에 대면 이 페이지와 같은 계산으로 설정할 셔터 속도나 조리개를 알려 줍니다. 노출계는 무료이며 작은 배너 광고 1개가 표시됩니다. Luxmark Pro는 1회 구매로 스팟 측광, 상반칙 불궤 보정이 되는 필름, ND 필터, 노출 기록을 추가합니다.</p>
+<p><a class="btn" href="https://apps.apple.com/app/id6837139467?ct=web-luxmark-ko">App Store에서 Luxmark 다운로드</a></p></div>
+<footer>© 2026 Scott Zhu (App Store 개발자 이름: 建慧 朱) · <a href="../privacy">개인정보 처리방침</a> · <a href="../support">지원</a> · <a href="https://scottzhu.com/apps.html">다른 앱</a><!--langs--><br><span class="langs"><a href="../exposure-calculator.html" hreflang="en" lang="en">English</a> · <a href="../de/exposure-calculator.html" hreflang="de" lang="de">Deutsch</a> · <a href="../es/exposure-calculator.html" hreflang="es" lang="es">Español</a> · <a href="../fr/exposure-calculator.html" hreflang="fr" lang="fr">Français</a> · <a href="../ja/exposure-calculator.html" hreflang="ja" lang="ja">日本語</a> · <span lang="ko" aria-current="page">한국어</span> · <a href="../zh-hans/exposure-calculator.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-hant/exposure-calculator.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></span><!--/langs--></footer></main>
+<script src="../tools.js"></script>
+<script>
+(function () {
+  var L = window.Lux, $ = function (id) { return document.getElementById(id); };
+  function fill(sel, values, label, pick) {
+    values.forEach(function (v) { var o = document.createElement("option"); o.value = v; o.textContent = label(v); if (v === pick) o.selected = true; sel.appendChild(o); });
+  }
+  fill($("iso"), L.ISOS, String, 100);
+  fill($("ap"), L.APERTURES, L.apertureLabel, 16);
+  fill($("sh"), L.SHUTTERS, L.shutterLabel, 1 / 125);
+  function exact(t) { return t >= 1 ? (+t.toPrecision(3)) + "초" : "1/" + (+(1 / t).toPrecision(3)) + "초"; }
+  function speed(t) {
+    if (t < 1 / 8000 / 1.26) return "1/8000보다 빠름";
+    return t > 31 ? "B " + L.longLabel(t) : L.shutterLabel(L.nearest(t, L.SHUTTERS));
+  }
+  function mode() { return document.querySelector("input[name=solve]:checked").value; }
+  function update() {
+    var m = mode(), iso = +$("iso").value, ev = parseFloat($("ev").value), n = +$("ap").value, t = +$("sh").value;
+    $("ev").disabled = m === "ev"; $("ap").disabled = m === "aperture"; $("sh").disabled = m === "shutter";
+    $("scene").disabled = m === "ev";
+    if (m === "ev") { ev = L.ev100(n, t, iso); $("ev").value = ev.toFixed(1); }
+    if (!isFinite(ev)) { $("res").textContent = "EV를 입력하세요"; $("detail").textContent = ""; $("eq").innerHTML = ""; return; }
+    if (m === "shutter") {
+      t = L.seconds(ev, n, iso);
+      $("res").textContent = speed(t) + " · " + L.apertureLabel(n);
+      $("detail").textContent = "정확한 값: " + exact(t) + " · ISO " + iso + " · EV " + ev.toFixed(1) + (t > 31 ? " · 30초보다 길어 벌브 사용" : "");
+      var near = L.nearest(t, L.SHUTTERS); if (t <= 30 && Math.abs(Math.log2(near / t)) < 0.2) $("sh").value = String(near);
+    } else if (m === "aperture") {
+      n = L.aperture(ev, t, iso);
+      var snapped = L.nearest(n, L.APERTURES), out = Math.log2(1 / n) > 1 / 3 ? "f/1.0보다 밝음" : Math.log2(n / 32) > 1 / 3 ? "f/32보다 어두움" : "";
+      $("res").textContent = (out || L.apertureLabel(snapped)) + " · " + L.shutterLabel(t);
+      $("detail").textContent = "정확한 값: f/" + n.toFixed(2) + " · ISO " + iso + " · EV " + ev.toFixed(1) + (out ? " · 셔터 속도나 ISO를 바꾸세요" : "");
+      if (!out) $("ap").value = String(snapped);
+    } else {
+      $("res").textContent = "EV " + ev.toFixed(1);
+      $("detail").textContent = L.apertureLabel(n) + " · " + L.shutterLabel(t) + ", ISO " + iso;
+    }
+    $("detail").textContent += " · 약 " + Math.round(L.lux(ev)).toLocaleString("ko-KR") + "럭스";
+    var rows = "";
+    L.FULL_APERTURES.forEach(function (a) { rows += "<tr><td>" + L.apertureLabel(a) + "</td><td>" + speed(L.seconds(ev, a, iso)) + "</td></tr>"; });
+    $("eq").innerHTML = rows;
+  }
+  $("scene").addEventListener("change", function () { if (this.value !== "") { $("ev").value = this.value; update(); } });
+  $("s16").addEventListener("click", function () {
+    document.querySelector("input[value=shutter]").checked = true; $("ev").value = "15"; $("ap").value = "16"; $("scene").value = "15"; update();
+  });
+  ["ev", "iso", "ap", "sh"].forEach(function (id) { $(id).addEventListener("input", update); $(id).addEventListener("change", update); });
+  document.querySelectorAll("input[name=solve]").forEach(function (r) { r.addEventListener("change", update); });
+  update();
+})();
+</script></body></html>

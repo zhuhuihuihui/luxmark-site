@@ -1,0 +1,79 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>相反則不軌の計算ツール｜Ilford・Kodak・富士</title>
+<meta name="description" content="無料の相反則不軌計算ツール。測光した時間を入力し、HP5、FP4、Delta、Tri-X、T-Max 100、Acros IIを選ぶと、補正後の長時間露光の時間がわかります。">
+<meta name="apple-itunes-app" content="app-id=6837139467">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="相反則不軌の計算ツール｜Ilford・Kodak・富士"><meta property="og:description" content="無料の相反則不軌計算ツール。測光した時間を入力し、HP5、FP4、Delta、Tri-X、T-Max 100、Acros IIを選ぶと、補正後の長時間露光の時間がわかります。">
+<meta property="og:url" content="https://scottzhu.com/luxmark-site/ja/reciprocity-calculator.html"><meta property="og:image" content="https://scottzhu.com/luxmark-site/shot.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="相反則不軌の計算ツール｜Ilford・Kodak・富士">
+<meta name="twitter:description" content="無料の相反則不軌計算ツール。測光した時間を入力し、HP5、FP4、Delta、Tri-X、T-Max 100、Acros IIを選ぶと、補正後の長時間露光の時間がわかります。"><meta name="twitter:image" content="https://scottzhu.com/luxmark-site/shot.png">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/luxmark-site/ja/reciprocity-calculator.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/luxmark-site/reciprocity-calculator.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/luxmark-site/de/reciprocity-calculator.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/luxmark-site/es/reciprocity-calculator.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/luxmark-site/fr/reciprocity-calculator.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/luxmark-site/ja/reciprocity-calculator.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/luxmark-site/ko/reciprocity-calculator.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/luxmark-site/zh-hans/reciprocity-calculator.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/luxmark-site/zh-hant/reciprocity-calculator.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/luxmark-site/reciprocity-calculator.html"><meta property="og:locale" content="ja_JP"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ko_KR"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="zh_TW"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "相反則不軌の計算ツール", "url": "https://scottzhu.com/luxmark-site/ja/reciprocity-calculator.html", "description": "Ilford、Kodak、Fujifilmの11種類のフィルムについて、測光した長時間露光をメーカー公表データにもとづいて相反則不軌補正します。", "applicationCategory": "PhotographyApplication", "operatingSystem": "Any", "browserRequirements": "JavaScriptが必要", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type":"Person","name":"Scott Zhu","alternateName":"建慧 朱","url":"https://scottzhu.com/","sameAs":["https://apps.apple.com/us/developer/id1037626265"]}, "inLanguage": "ja"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ja", "mainEntity": [{"@type": "Question", "name": "相反則不軌の補正はいつ必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "ほとんどのフィルムでは、測光した時間が約1秒を超えたら必要です。Fujifilm Acros IIは120秒まで補正不要です。"}}, {"@type": "Question", "name": "数値の出典は何ですか？", "acceptedAnswer": {"@type": "Answer", "text": "メーカーの技術資料です。Ilfordはフィルムごとに1つの指数（補正後 = 測光値のp乗）、Kodak Tri-X 400、Kodak T-Max 100、Fujifilm Acros IIは公表された表を使い、対数スケールで補間しています。"}}, {"@type": "Question", "name": "NDフィルターの段数は補正の前と後のどちらで加えますか？", "acceptedAnswer": {"@type": "Answer", "text": "前です。まず測光した時間にNDフィルターの分を加え、その結果をフィルムに合わせて補正します。このサイトのNDフィルター計算ツールなら両方を一度に計算できます。"}}, {"@type": "Question", "name": "補正は正確ですか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。メーカーのデータは出発点にすぎず、現像、温度、被写体も影響します。大事な撮影では、1段長めの露出でブラケットしてください。"}}]}</script>
+</head><body><main>
+<nav><a href="./">Luxmark</a><a href="exposure-calculator.html">露出計算</a><a href="reciprocity-calculator.html">相反則不軌</a><a href="nd-filter-calculator.html">NDフィルター</a><a href="sunny-16-rule.html">サニー16</a><a href="../support">サポート</a></nav>
+<p class="k">無料ツール · ブラウザで動作</p>
+<h1>相反則不軌の計算ツール</h1>
+<p>露出計が示した時間を入力し、フィルムを選んでください。Luxmarkアプリと同じフィルムごとのデータを使って、実際に露光すべき時間を計算します。</p>
+
+<form class="tool" onsubmit="return false">
+<label for="film">フィルム</label><select id="film"></select>
+<label for="t">測光した時間</label>
+<input id="t" type="text" inputmode="decimal" value="10" aria-describedby="thelp" autocomplete="off">
+<p class="note" id="thelp">秒数、1/2のような分数、または2mや1:30のような分で入力。</p>
+<div class="out" aria-live="polite"><p class="big" id="res">–</p><p id="detail"></p></div>
+</form>
+
+<h2 id="tabh">補正表</h2>
+<table aria-labelledby="tabh"><thead><tr><th scope="col">測光値</th><th scope="col">露光時間</th><th scope="col">追加の段数</th></tr></thead><tbody id="tab"></tbody></table>
+
+<h2>使い方</h2>
+<ol><li>使いたい絞りで被写体を測光します。NDフィルターを使う場合は、フィルターを付けたときの時間を使ってください（<a href="nd-filter-calculator.html">NDフィルター計算ツール</a>なら両方を加算できます）。</li>
+<li>装填したフィルムを選び、測光した時間を入力します。</li>
+<li>レリーズとタイマーを使い、バルブで補正後の時間だけ露光します。</li></ol>
+<p>時間を延ばせない場合は、代わりに「追加の段数」の分だけ絞りを開けます。たとえばHP5 Plusで測光値が10秒なら約20秒、つまり1段多く必要なので、10秒のままf/16からf/11に開けてもかまいません。</p>
+<h2>計算式</h2>
+<p>Ilfordはフィルムごとに1つの指数pを公表しており、測光値が1秒を超える場合、補正後の時間 = 測光した時間<sup>p</sup>です。ここで使っている指数は、HP5 Plus 1.31、FP4 Plus 1.26、Delta 100 1.26、Delta 400 1.41、Delta 3200 1.33、Pan F Plus 1.33、SFX 200 1.43、XP2 Super 1.31です。</p>
+<p>KodakとFujifilmは表で公表しているため、計算ツールは両対数スケールで点と点の間を補間します。</p>
+<ul><li>Kodak Tri-X 400：1秒 → 2秒、10秒 → 50秒、100秒 → 1200秒。</li>
+<li>Kodak T-Max 100：1秒 → 1.26秒、10秒 → 15秒、100秒 → 200秒。</li>
+<li>Fujifilm Acros II：120秒まで補正不要、それ以降1000秒まで+½段。</li></ul>
+<p>表の最後の点を超えると、アプリと同じく最後の区間をそのまま延長して計算します。非常に長い外挿値は目安として扱ってください。「追加の段数」の列は log₂(補正後 ÷ 測光値) です。背景、グラフ、計算例は<a href="../reciprocity-failure-calculator.html">相反則不軌のガイド（英語）</a>をご覧ください。</p>
+
+<h2>よくある質問</h2>
+<h3>相反則不軌の補正はいつ必要ですか？</h3>
+<p>ほとんどのフィルムでは、測光した時間が約1秒を超えたら必要です。Fujifilm Acros IIは120秒まで補正不要です。</p>
+<h3>数値の出典は何ですか？</h3>
+<p>メーカーの技術資料です。Ilfordはフィルムごとに1つの指数（補正後 = 測光値のp乗）、Kodak Tri-X 400、Kodak T-Max 100、Fujifilm Acros IIは公表された表を使い、対数スケールで補間しています。</p>
+<h3>NDフィルターの段数は補正の前と後のどちらで加えますか？</h3>
+<p>前です。まず測光した時間にNDフィルターの分を加え、その結果をフィルムに合わせて補正します。<a href="nd-filter-calculator.html">NDフィルター計算ツール</a>なら両方を一度に計算できます。</p>
+<h3>補正は正確ですか？</h3>
+<p>いいえ。メーカーのデータは出発点にすぎず、現像、温度、被写体も影響します。大事な撮影では、1段長めの露出でブラケットしてください。</p>
+
+<div class="cta"><h2>iPhoneで完全版を使う</h2>
+<p>LuxmarkはiPhoneのカメラで被写体を測光し、この補正を自動で行います。買い切りのLuxmark Proなら、この11種類のフィルムから1つを選ぶと公称感度が設定され、1〜20段のNDフィルターを加えて補正後のバルブの時間を表示します。シャッター優先では絞りを開けて対応します。露出計そのものは無料で、各Pro機能は3回まで無料で試せます。</p>
+<p><a class="btn" href="https://apps.apple.com/app/id6837139467?ct=web-luxmark-ja">App Store で Luxmark をダウンロード</a></p></div>
+<footer>© 2026 Scott Zhu (App Store のデベロッパ名: 建慧 朱) · <a href="../privacy">プライバシー</a> · <a href="../support">サポート</a> · <a href="https://scottzhu.com/apps.html">その他のアプリ</a><!--langs--><br><span class="langs"><a href="../reciprocity-calculator.html" hreflang="en" lang="en">English</a> · <a href="../de/reciprocity-calculator.html" hreflang="de" lang="de">Deutsch</a> · <a href="../es/reciprocity-calculator.html" hreflang="es" lang="es">Español</a> · <a href="../fr/reciprocity-calculator.html" hreflang="fr" lang="fr">Français</a> · <span lang="ja" aria-current="page">日本語</span> · <a href="../ko/reciprocity-calculator.html" hreflang="ko" lang="ko">한국어</a> · <a href="../zh-hans/reciprocity-calculator.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-hant/reciprocity-calculator.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></span><!--/langs--></footer></main>
+<script src="../tools.js"></script>
+<script>
+(function () {
+  var L = window.Lux, $ = function (id) { return document.getElementById(id); };
+  L.FILMS.forEach(function (f) { var o = document.createElement("option"); o.value = f.id; o.textContent = f.name + "（ISO " + f.iso + "）"; $("film").appendChild(o); });
+  function fmt(t) { return t < 1 ? "1/" + Math.round(1 / t) + " 秒" : t < 60 ? (+t.toPrecision(3)) + " 秒" : L.longLabel(t); }
+  function stops(a, b) { var s = Math.log2(b / a); return s < 0.05 ? "なし" : "+" + s.toFixed(1); }
+  function update() {
+    var f = L.film($("film").value), t = L.parseTime($("t").value);
+    var rows = "";
+    [1, 2, 4, 8, 15, 30, 60, 120, 240, 480].forEach(function (m) { var c = L.corrected(f, m); rows += "<tr><td>" + fmt(m) + "</td><td>" + fmt(c) + "</td><td>" + stops(m, c) + "</td></tr>"; });
+    $("tab").innerHTML = rows;
+    if (!(t > 0)) { $("res").textContent = "時間を入力してください"; $("detail").textContent = "例：10、1/2、2m、1:30。"; $("t").setAttribute("aria-invalid", "true"); return; }
+    $("t").removeAttribute("aria-invalid");
+    var c = L.corrected(f, t);
+    $("res").textContent = fmt(c) + " 露光";
+    $("detail").textContent = f.name + "、測光値 " + fmt(t) + (c / t < 1.035 ? " · 補正不要" : " · 測光値より " + stops(t, c).slice(1) + " 段多く（" + (+c.toFixed(1)) + " 秒）");
+  }
+  $("film").addEventListener("change", update); $("t").addEventListener("input", update);
+  update();
+})();
+</script></body></html>
