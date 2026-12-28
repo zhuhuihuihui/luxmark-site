@@ -1,0 +1,119 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exposure Calculator: EV, Aperture, Shutter and ISO</title>
+<meta name="description" content="Free exposure calculator: convert EV to shutter speed or aperture at any ISO, see equivalent exposures, and use the sunny 16 preset. Works offline.">
+<link rel="canonical" href="https://scottzhu.com/luxmark-site/exposure-calculator.html">
+<meta name="apple-itunes-app" content="app-id=6837139467">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="Exposure Calculator: EV, Aperture, Shutter and ISO"><meta property="og:description" content="Free exposure calculator: convert EV to shutter speed or aperture at any ISO, see equivalent exposures, and use the sunny 16 preset. Works offline.">
+<meta property="og:url" content="https://scottzhu.com/luxmark-site/exposure-calculator.html"><meta property="og:image" content="https://scottzhu.com/luxmark-site/shot.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Exposure Calculator: EV, Aperture, Shutter and ISO">
+<meta name="twitter:description" content="Free exposure calculator: convert EV to shutter speed or aperture at any ISO, see equivalent exposures, and use the sunny 16 preset. Works offline."><meta name="twitter:image" content="https://scottzhu.com/luxmark-site/shot.png">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Exposure Calculator", "url": "https://scottzhu.com/luxmark-site/exposure-calculator.html", "description": "Convert EV to shutter speed or aperture at any ISO, with equivalent exposures and a sunny 16 preset.", "applicationCategory": "PhotographyApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Scott Zhu", "url": "https://scottzhu.com/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is EV in photography?", "acceptedAnswer": {"@type": "Answer", "text": "EV (exposure value) is one number for how bright a scene is. EV 15 is bright sun and EV 12 is overcast. Each step of 1 EV is one stop: twice or half the light."}}, {"@type": "Question", "name": "Is EV here at ISO 100?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The EV field is EV100, the scene's exposure value at ISO 100, which is how light meters and EV tables quote it. Changing the ISO changes the shutter speed or aperture, not the scene EV."}}, {"@type": "Question", "name": "Why does the shutter speed not match a speed on my camera?", "acceptedAnswer": {"@type": "Answer", "text": "The calculator shows the nearest marked third-stop speed, such as 1/125 or 1/250, and the exact value under it. Older cameras with only full stops may need you to round to the nearest speed they have."}}, {"@type": "Question", "name": "How do I know the EV of my scene?", "acceptedAnswer": {"@type": "Answer", "text": "Use the scene presets for a rough value, or meter it. A light meter, or the Luxmark app on iPhone, reads the EV from the scene itself."}}]}</script>
+</head><body><main>
+<nav><a href="./">Luxmark</a><a href="exposure-calculator.html">Exposure</a><a href="reciprocity-calculator.html">Reciprocity</a><a href="nd-filter-calculator.html">ND filter</a><a href="sunny-16-rule.html">Sunny 16</a><a href="support">Support</a></nav>
+<p class="k">Free tool · works in your browser</p>
+<h1>Exposure calculator</h1>
+<p>Turn an EV into the shutter speed or aperture to set on your camera at any ISO, or work out the EV of the settings you have. Everything runs on this page; nothing is sent anywhere.</p>
+
+<form class="tool" id="calc" onsubmit="return false">
+<fieldset><legend>Find</legend><div class="seg">
+<label><input type="radio" name="solve" value="shutter" checked> Shutter speed</label>
+<label><input type="radio" name="solve" value="aperture"> Aperture</label>
+<label><input type="radio" name="solve" value="ev"> EV</label></div></fieldset>
+<label for="scene">Scene (sets the EV)</label>
+<select id="scene"><option value="">Choose a typical scene…</option>
+<option value="16">Bright sun on sand or snow · EV 16</option><option value="15">Bright sun, hard shadows · EV 15</option>
+<option value="14">Hazy sun, soft shadows · EV 14</option><option value="13">Cloudy bright, no shadows · EV 13</option>
+<option value="12">Overcast, or open shade · EV 12</option><option value="11">Heavy overcast · EV 11</option>
+<option value="8">Bright shop or office · EV 8</option><option value="6">Home interior at night · EV 6</option>
+<option value="5">Lit street at night · EV 5</option><option value="-3">Landscape under a full moon · EV −3</option></select>
+<div class="grid">
+<div><label for="ev">EV (at ISO 100)</label><input id="ev" type="number" inputmode="decimal" step="0.1" min="-10" max="22" value="15"></div>
+<div><label for="iso">ISO</label><select id="iso"></select></div>
+<div><label for="ap">Aperture</label><select id="ap"></select></div>
+<div><label for="sh">Shutter speed</label><select id="sh"></select></div></div>
+<button type="button" id="s16">Sunny 16 preset</button>
+<div class="out" aria-live="polite"><p class="big" id="res">–</p><p id="detail"></p></div>
+</form>
+
+<h2>Equivalent exposures</h2>
+<p>The same amount of light at every full-stop aperture, at your EV and ISO.</p>
+<table><thead><tr><th scope="col">Aperture</th><th scope="col">Shutter speed</th></tr></thead><tbody id="eq"></tbody></table>
+
+<h2>How to use it</h2>
+<p>Pick what you want to find. To get a shutter speed, set the scene's EV, your film or sensor ISO and the aperture you want; the shutter speed field is filled in for you. To get an aperture, set the shutter speed instead. To get the EV of a scene you have already metered, enter the aperture, shutter speed and ISO your meter gave you.</p>
+<p>If you don't know the EV, the scene presets give a starting point from the classic exposure tables. They are rough: a sunny street can be EV 15 in the open and EV 12 in the shade of a building, so meter when it matters.</p>
+<p>The <strong>sunny 16 preset</strong> sets EV 15 and f/16. The shutter speed comes out at about 1/ISO: 1/125 for ISO 100 film, 1/400 for ISO 400. That is the <a href="sunny-16-rule.html">sunny 16 rule</a>.</p>
+<h2>What the numbers mean</h2>
+<p><strong>EV</strong> (exposure value) describes the light in the scene. This page uses EV100, the value at ISO 100, the same way light meters and EV charts do. One EV is one stop: EV 14 has half the light of EV 15.</p>
+<p>The formula is EV = log₂(N² ÷ t) − log₂(ISO ÷ 100), where N is the f-number and t the time in seconds. Doubling the ISO, opening the aperture by one stop or doubling the time each gives one more stop of exposure.</p>
+<p>Results are snapped to the nearest marked third stop (1/125, 1/160, 1/200; f/5.6, f/6.3, f/7.1) so they are settings you can actually dial, with the exact value shown underneath. Times longer than 30 seconds are shown as a bulb time such as 2′ 08″. For long exposures on film, also correct for <a href="reciprocity-calculator.html">reciprocity failure</a>, and if you use an ND filter, see the <a href="nd-filter-calculator.html">ND filter calculator</a>.</p>
+<p>Lux is shown for an average scene, using the meter constant the Luxmark app uses (2.5 × 2<sup>EV</sup>). It is a rough guide, not an incident reading.</p>
+
+<h2>FAQ</h2>
+<h3>What is EV in photography?</h3>
+<p>EV (exposure value) is one number for how bright a scene is. EV 15 is bright sun and EV 12 is overcast. Each step of 1 EV is one stop: twice or half the light.</p>
+<h3>Is EV here at ISO 100?</h3>
+<p>Yes. The EV field is EV100, the scene's exposure value at ISO 100, which is how light meters and EV tables quote it. Changing the ISO changes the shutter speed or aperture, not the scene EV.</p>
+<h3>Why does the shutter speed not match a speed on my camera?</h3>
+<p>The calculator shows the nearest marked third-stop speed, such as 1/125 or 1/250, and the exact value under it. Older cameras with only full stops may need you to round to the nearest speed they have.</p>
+<h3>How do I know the EV of my scene?</h3>
+<p>Use the scene presets for a rough value, or meter it. A light meter, or the Luxmark app on iPhone, reads the EV from the scene itself.</p>
+
+<div class="cta"><h2>Get the full version on iPhone</h2>
+<p>This calculator needs you to know the EV. Luxmark measures it: point your iPhone at the scene and it reads the shutter speed or aperture to set, with the same math as this page. The meter is free with one small banner ad. Luxmark Pro, a one-time purchase, adds a spot meter, film stocks with reciprocity correction, ND filters and an exposure log.</p>
+<p><a class="btn" href="https://apps.apple.com/app/id6837139467?ct=web-luxmark-tool">Download Luxmark on the App Store</a></p></div>
+<footer>© 2026 Scott Zhu · <a href="privacy">Privacy</a> · <a href="support">Support</a> · <a href="https://scottzhu.com/apps.html">More apps</a></footer></main>
+<script src="tools.js"></script>
+<script>
+(function () {
+  var L = window.Lux, $ = function (id) { return document.getElementById(id); };
+  function fill(sel, values, label, pick) {
+    values.forEach(function (v) { var o = document.createElement("option"); o.value = v; o.textContent = label(v); if (v === pick) o.selected = true; sel.appendChild(o); });
+  }
+  fill($("iso"), L.ISOS, String, 100);
+  fill($("ap"), L.APERTURES, L.apertureLabel, 16);
+  fill($("sh"), L.SHUTTERS, L.shutterLabel, 1 / 125);
+  function exact(t) { return t >= 1 ? (+t.toPrecision(3)) + " s" : "1/" + (+(1 / t).toPrecision(3)) + " s"; }
+  function speed(t) {
+    if (t < 1 / 8000 / 1.26) return "faster than 1/8000";
+    return t > 31 ? "B " + L.longLabel(t) : L.shutterLabel(L.nearest(t, L.SHUTTERS));
+  }
+  function mode() { return document.querySelector("input[name=solve]:checked").value; }
+  function update() {
+    var m = mode(), iso = +$("iso").value, ev = parseFloat($("ev").value), n = +$("ap").value, t = +$("sh").value;
+    $("ev").disabled = m === "ev"; $("ap").disabled = m === "aperture"; $("sh").disabled = m === "shutter";
+    $("scene").disabled = m === "ev";
+    if (m === "ev") { ev = L.ev100(n, t, iso); $("ev").value = ev.toFixed(1); }
+    if (!isFinite(ev)) { $("res").textContent = "Enter an EV"; $("detail").textContent = ""; $("eq").innerHTML = ""; return; }
+    if (m === "shutter") {
+      t = L.seconds(ev, n, iso);
+      $("res").textContent = speed(t) + " at " + L.apertureLabel(n);
+      $("detail").textContent = "Exact: " + exact(t) + " · ISO " + iso + " · EV " + ev.toFixed(1) + (t > 31 ? " · longer than 30 s, use bulb" : "");
+      var near = L.nearest(t, L.SHUTTERS); if (t <= 30 && Math.abs(Math.log2(near / t)) < 0.2) $("sh").value = String(near);
+    } else if (m === "aperture") {
+      n = L.aperture(ev, t, iso);
+      var snapped = L.nearest(n, L.APERTURES), out = Math.log2(1 / n) > 1 / 3 ? "wider than f/1.0" : Math.log2(n / 32) > 1 / 3 ? "smaller than f/32" : "";
+      $("res").textContent = (out || L.apertureLabel(snapped)) + " at " + L.shutterLabel(t);
+      $("detail").textContent = "Exact: f/" + n.toFixed(2) + " · ISO " + iso + " · EV " + ev.toFixed(1) + (out ? " · change the shutter speed or ISO" : "");
+      if (!out) $("ap").value = String(snapped);
+    } else {
+      $("res").textContent = "EV " + ev.toFixed(1);
+      $("detail").textContent = L.apertureLabel(n) + " at " + L.shutterLabel(t) + ", ISO " + iso;
+    }
+    $("detail").textContent += " · about " + Math.round(L.lux(ev)).toLocaleString("en-US") + " lux";
+    var rows = "";
+    L.FULL_APERTURES.forEach(function (a) { rows += "<tr><td>" + L.apertureLabel(a) + "</td><td>" + speed(L.seconds(ev, a, iso)) + "</td></tr>"; });
+    $("eq").innerHTML = rows;
+  }
+  $("scene").addEventListener("change", function () { if (this.value !== "") { $("ev").value = this.value; update(); } });
+  $("s16").addEventListener("click", function () {
+    document.querySelector("input[value=shutter]").checked = true; $("ev").value = "15"; $("ap").value = "16"; $("scene").value = "15"; update();
+  });
+  ["ev", "iso", "ap", "sh"].forEach(function (id) { $(id).addEventListener("input", update); $(id).addEventListener("change", update); });
+  document.querySelectorAll("input[name=solve]").forEach(function (r) { r.addEventListener("change", update); });
+  update();
+})();
+</script></body></html>
